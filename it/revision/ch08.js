@@ -4,11 +4,11 @@ window.REVISION[8] = {
   sections: {
     "1": {
       summary: [
-        "La maggior parte delle gastroenteriti acute è <b>virale</b>: <b>norovirus</b> a tutte le età, <b>rotavirus</b> nei lattanti non vaccinati.",
+        "La maggior parte delle gastroenteriti acute è virale: <b>norovirus</b> a tutte le età, rotavirus nei lattanti non vaccinati.",
         "Batteri: <i>Campylobacter</i>, <i>Salmonella</i> non tifoidea, <i>Shigella</i>, <b>STEC</b>, ETEC (diarrea del viaggiatore), <i>Vibrio</i>.",
         "Tossine preformate: <i>S. aureus</i>, <i>B. cereus</i> (vomito entro poche ore), <i>C. perfringens</i>.",
         "Parassiti: <i>Giardia</i>, <i>Cryptosporidium</i>, <i>Cyclospora</i>, <i>E. histolytica</i>: pensarci quando la diarrea dura &gt;1–2 settimane.",
-        "<b><i>C. difficile</i></b>: bacillo gram-positivo anaerobio sporigeno; la malattia è causata dalle <b>tossine A e B</b>; le spore resistono all’alcol."
+        "<i>C. difficile</i>: bacillo gram-positivo anaerobio sporigeno; la malattia è causata dalle <b>tossine A e B</b>; le spore resistono all’alcol."
       ],
       visuals: [
         { type: "cards", title: "Chi causa la diarrea", items: [
@@ -24,9 +24,9 @@ window.REVISION[8] = {
     "2": {
       summary: [
         "L’anamnesi espositiva orienta verso il patogeno: cibo, viaggi, animali, asilo nido, antibiotici, ospedale.",
-        "CDI per esordio: <b>a esordio in struttura sanitaria</b> (&gt;3 giorni dopo il ricovero), <b>a esordio comunitario associata all’assistenza</b> (entro 12 settimane dalla dimissione), <b>comunitaria</b>.",
-        "<b>Recidiva</b> = nuovo episodio entro <b>8 settimane</b> dal precedente; colpisce circa <b>1 paziente su 4</b>.",
-        "Principali fattori di rischio per CDI: <b>antibiotici</b> (clindamicina, fluorochinoloni, cefalosporine, carbapenemi), <b>età &gt;65 anni</b>, ospedalizzazione, IPP, immunosoppressione, MICI."
+        "CDI per esordio: a esordio in struttura sanitaria (&gt;3 giorni dopo il ricovero), <b>a esordio comunitario associata all’assistenza</b> (entro 12 settimane dalla dimissione), comunitaria.",
+        "Recidiva = nuovo episodio entro 8 settimane dal precedente; colpisce circa <b>1 paziente su 4</b>.",
+        "Principali fattori di rischio per CDI: antibiotici (clindamicina, fluorochinoloni, cefalosporine, carbapenemi), <b>età &gt;65 anni</b>, ospedalizzazione, IPP, immunosoppressione, MICI."
       ],
       visuals: [
         { type: "table", title: "Indizi dall’esposizione", head: ["Esposizione", "Pensare a"], rows: [
@@ -53,8 +53,8 @@ window.REVISION[8] = {
     },
     "3": {
       summary: [
-        "<b>Secretoria</b> (tossine, intestino tenue): feci acquose abbondanti, senza febbre. <b>Infiammatoria</b> (invasione del colon): febbre, sangue, scariche piccole. <b>Penetrante</b> (<i>S.</i> Typhi, <i>Yersinia</i>): malattia sistemica.",
-        "<b>SEU</b> dopo STEC: <b>anemia emolitica + piastrinopenia + danno renale acuto</b>, 5–10 giorni dopo l’inizio della diarrea, soprattutto nei bambini.",
+        "Secretoria (tossine, intestino tenue): feci acquose abbondanti, senza febbre. <b>Infiammatoria</b> (invasione del colon): febbre, sangue, scariche piccole. Penetrante (<i>S.</i> Typhi, <i>Yersinia</i>): malattia sistemica.",
+        "SEU dopo STEC: <b>anemia emolitica + piastrinopenia + danno renale acuto</b>, 5–10 giorni dopo l’inizio della diarrea, soprattutto nei bambini.",
         "La sindrome di Guillain-Barré può seguire <i>Campylobacter</i>; l’artrite reattiva segue le enteriti invasive.",
         "CDI: gli antibiotici alterano il microbiota → le spore germinano → le <b>tossine A/B</b> danneggiano il colon → colite, pseudomembrane."
       ],
@@ -75,7 +75,7 @@ window.REVISION[8] = {
     },
     "4": {
       summary: [
-        "Il <b>periodo di incubazione</b> suggerisce la causa: vomito entro 1–6 h = <b>tossina preformata</b>.",
+        "Il <b>periodo di incubazione</b> suggerisce la causa: vomito entro 1–6 h = tossina preformata.",
         "Diarrea ematica con febbre scarsa o assente: pensare a <b>STEC</b>.",
         "Valutare la <b>disidratazione</b>: sete, mucose secche, riduzione della diuresi, tachicardia, ipotensione.",
         "CDI: diarrea acquosa, dolore addominale, febbre, leucocitosi. <b>L’ileo può mascherare la diarrea</b> nei casi gravi."
@@ -102,9 +102,9 @@ window.REVISION[8] = {
       summary: [
         "La maggior parte delle diarree acquose acute <b>non richiede esami delle feci</b>.",
         "Testare se: <b>feci ematiche, febbre, malattia grave, immunocompromissione, focolaio, diarrea &gt;7 giorni</b>, alimentaristi.",
-        "Test per CDI solo se <b>≥3 scariche non formate in 24 h</b> e <b>nessun lassativo nelle ultime 48 h</b>.",
-        "In due fasi: <b>GDH o NAAT</b> (sensibile) → <b>EIA per le tossine</b> (specifico). Nessun <b>test di guarigione</b>; non testare i lattanti &lt;1 anno.",
-        "CDI grave: <b>GB ≥15 × 10⁹/l</b> o <b>creatinina &gt;1,5 mg/dl</b>. Fulminante: ipotensione, shock, ileo, megacolon."
+        "Test per CDI solo se ≥3 scariche non formate in 24 h e <b>nessun lassativo nelle ultime 48 h</b>.",
+        "In due fasi: GDH o NAAT (sensibile) → <b>EIA per le tossine</b> (specifico). Nessun test di guarigione; non testare i lattanti &lt;1 anno.",
+        "CDI grave: GB ≥15 × 10⁹/l o <b>creatinina &gt;1,5 mg/dl</b>. Fulminante: ipotensione, shock, ileo, megacolon."
       ],
       visuals: [
         { type: "algo", title: "Test per <i>C. difficile</i>", nodes: [
@@ -133,16 +133,16 @@ window.REVISION[8] = {
     },
     "6": {
       summary: [
-        "Pilastro: la <b>reidratazione</b>, idealmente con <b>soluzione reidratante orale</b>; zinco nei bambini nei contesti a basso reddito.",
+        "Pilastro: la reidratazione, idealmente con <b>soluzione reidratante orale</b>; zinco nei bambini nei contesti a basso reddito.",
         "Loperamide: solo negli adulti <b>senza febbre né sangue</b>.",
         "Antibiotici non di routine. <b>Mai nelle STEC</b> (più SEU). <i>Salmonella</i> non tifoidea: solo ad alto rischio. Trattare <i>Shigella</i>, febbre enterica, <i>Campylobacter</i> grave (azitromicina).",
-        "CDI: <b>sospendere l’antibiotico scatenante</b>. Primo episodio: <b>fidaxomicina</b> (alternativa vancomicina orale). Metronidazolo solo per forme non gravi se non c’è altro.",
-        "Fulminante: <b>vancomicina orale + metronidazolo e.v.</b> ± vancomicina per via rettale, consulenza chirurgica. <b>La vancomicina e.v. non raggiunge il colon</b>.",
+        "CDI: <b>sospendere l’antibiotico scatenante</b>. Primo episodio: fidaxomicina (alternativa vancomicina orale). Metronidazolo solo per forme non gravi se non c’è altro.",
+        "Fulminante: vancomicina orale + metronidazolo e.v. ± vancomicina per via rettale, consulenza chirurgica. <b>La vancomicina e.v. non raggiunge il colon</b>.",
         "Recidiva: fidaxomicina o vancomicina a scalare/pulsata. <b>≥2 recidive: trapianto di microbiota fecale</b>."
       ],
       visuals: [
         { type: "table", title: "Antibiotici nella gastroenterite", head: ["Patogeno", "Antibiotico?"], rows: [
-          ["STEC", "<b>No</b>: aumenta il rischio di SEU"],
+          ["STEC", "No: aumenta il rischio di SEU"],
           ["<i>Salmonella</i> non tifoidea", "Solo se ad alto rischio (lattanti, &gt;50 anni con vasculopatia, immunocompromessi)"],
           ["<i>Shigella</i>", "Sì (secondo antibiogramma)"],
           ["<i>Campylobacter</i>", "Se grave o ad alto rischio: azitromicina"],
@@ -164,7 +164,7 @@ window.REVISION[8] = {
       summary: [
         "La maggior parte delle gastroenteriti si risolve in pochi giorni; diarrea &gt;2 settimane → cercare parassiti o cause non infettive.",
         "Dopo STEC: sorvegliare la <b>SEU</b> (emocromo, creatinina, diuresi).",
-        "CDI: risposta in <b>3–5 giorni</b>; <b>nessun test di guarigione</b>; la recidiva entro <b>8 settimane</b> è frequente."
+        "CDI: risposta in 3–5 giorni; <b>nessun test di guarigione</b>; la recidiva entro 8 settimane è frequente."
       ],
       visuals: [
         { type: "timeline", title: "Dopo la terapia", points: [
@@ -176,9 +176,9 @@ window.REVISION[8] = {
     },
     "8": {
       summary: [
-        "Vaccini: <b>rotavirus</b> (lattanti), <b>antitifico coniugato</b>, <b>anticolerico orale</b>.",
+        "Vaccini: rotavirus (lattanti), <b>antitifico coniugato</b>, anticolerico orale.",
         "<b>WASH</b>: acqua sicura, servizi igienici, igiene delle mani, sicurezza alimentare.",
-        "Norovirus e spore di <i>C. difficile</i> <b>non sono uccisi dall’alcol</b>: lavare con <b>acqua e sapone</b>, pulire con <b>cloro</b>.",
+        "Norovirus e spore di <i>C. difficile</i> <b>non sono uccisi dall’alcol</b>: lavare con acqua e sapone, pulire con cloro.",
         "Gli alimentaristi restano a casa fino a <b>48 h</b> dalla risoluzione dei sintomi.",
         "CDI: <b>antimicrobial stewardship</b>, precauzioni da contatto fino a ≥48 h dalla risoluzione della diarrea, disinfezione sporicida."
       ],

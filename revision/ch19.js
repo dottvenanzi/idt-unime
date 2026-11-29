@@ -4,12 +4,12 @@ window.REVISION[19] = {
   sections: {
     "1": {
       summary: [
-        "<b><i>Aspergillus</i></b>: environmental <b>mould</b>; inhaled conidia (2–3 µm); <b>narrow septate hyphae, 45° branching</b>.",
+        "<i>Aspergillus</i>: environmental mould; inhaled conidia (2–3 µm); <b>narrow septate hyphae, 45° branching</b>.",
         "<i>A. fumigatus</i> most common; <b><i>A. terreus</i> resistant to amphotericin B</b>; cryptic species often azole-resistant.",
-        "Same fungus, different diseases: <b>ABPA</b> (asthma), <b>aspergilloma</b> (cavity), <b>IPA</b> (immunocompromised).",
-        "<b>Mucorales</b>: broad, ribbon-like, pauci-septate, 90° branching; <b>voriconazole inactive</b>.",
+        "Same fungus, different diseases: ABPA (asthma), <b>aspergilloma</b> (cavity), IPA (immunocompromised).",
+        "Mucorales: broad, ribbon-like, pauci-septate, 90° branching; <b>voriconazole inactive</b>.",
         "<b><i>Candida</i></b>: yeasts of our own flora. <i>C. albicans</i> most common.",
-        "<i>C. glabrata</i> reduced fluconazole susceptibility; <b><i>C. krusei</i> fluconazole-resistant</b>; <i>C. parapsilosis</i> catheters; <b><i>C. auris</i> MDR, outbreaks</b>."
+        "<i>C. glabrata</i> reduced fluconazole susceptibility; <b><i>C. krusei</i> fluconazole-resistant</b>; <i>C. parapsilosis</i> catheters; <i>C. auris</i> MDR, outbreaks."
       ],
       visuals: [
         { type: "compare", title: "Hyphae under the microscope", cols: [
@@ -21,8 +21,8 @@ window.REVISION[19] = {
           ["<i>C. glabrata</i>", "Reduced fluconazole susceptibility; older patients"],
           ["<i>C. parapsilosis</i>", "Skin, hands, catheters, TPN, neonates"],
           ["<i>C. tropicalis</i>", "Neutropenia"],
-          ["<i>C. krusei</i>", "<b>Intrinsically fluconazole-resistant</b>"],
-          ["<i>C. auris</i>", "<b>Multidrug-resistant</b>, surfaces, outbreaks"]
+          ["<i>C. krusei</i>", "Intrinsically fluconazole-resistant"],
+          ["<i>C. auris</i>", "Multidrug-resistant, surfaces, outbreaks"]
         ]},
         { type: "compare", title: "<i>Aspergillus</i>: one fungus, three diseases", cols: [
           { h: "ABPA", items: ["Asthma, cystic fibrosis", "Hypersensitivity"] },
@@ -33,7 +33,7 @@ window.REVISION[19] = {
     },
     "2": {
       summary: [
-        "IPA hosts: <b>prolonged neutropenia</b> (&gt;10 days), AML/MDS, <b>allogeneic HSCT + GVHD</b>, steroids, BTK inhibitors, lung transplant, CGD.",
+        "IPA hosts: prolonged neutropenia (&gt;10 days), AML/MDS, <b>allogeneic HSCT + GVHD</b>, steroids, BTK inhibitors, lung transplant, CGD.",
         "ICU without classic factors: <b>COPD on steroids, cirrhosis, severe influenza, COVID-19</b>.",
         "Azole-resistant <i>A. fumigatus</i> (<b>TR34/L98H</b>) selected by agricultural fungicides → found in azole-naïve patients.",
         "<i>Candida</i>: a top cause of hospital bloodstream infection; mortality ~30–40%; shift to non-<i>albicans</i>.",
@@ -56,10 +56,10 @@ window.REVISION[19] = {
     "3": {
       summary: [
         "IPA: <b>macrophages kill conidia, neutrophils kill hyphae</b>.",
-        "Neutropenia → <b>angioinvasion</b> → infarct = nodule + hemorrhage = <b>halo sign</b>; neutrophil recovery → <b>air crescent</b>.",
+        "Neutropenia → <b>angioinvasion</b> → infarct = nodule + hemorrhage = halo sign; neutrophil recovery → air crescent.",
         "Non-neutropenic: airway-invasive, less angioinvasive → <b>serum GM often negative</b>.",
         "Influenza/COVID-19 damage airway epithelium → tracheobronchitis.",
-        "<i>Candida</i> enters blood from the <b>gut</b> (damaged mucosa) or <b>skin via the catheter</b> (biofilm).",
+        "<i>Candida</i> enters blood from the gut (damaged mucosa) or <b>skin via the catheter</b> (biofilm).",
         "Neutrophils protect against invasive candidiasis; Th17 against mucosal (thrush in T-cell defects).",
         "Seeding: <b>eye</b>, kidney, liver/spleen, valves, bones."
       ],
@@ -100,10 +100,10 @@ window.REVISION[19] = {
     "5": {
       summary: [
         "IPA: <b>host factor + CT + mycology</b> → proven / probable / possible.",
-        "<b>Chest CT</b>, not X-ray. <b>Halo early, air crescent late; reversed halo → mucormycosis</b>.",
-        "<b>Galactomannan</b>: serum best in neutropenia; <b>BAL GM more sensitive</b>; prophylaxis lowers sensitivity.",
+        "Chest CT, not X-ray. <b>Halo early, air crescent late; reversed halo → mucormycosis</b>.",
+        "Galactomannan: serum best in neutropenia; <b>BAL GM more sensitive</b>; prophylaxis lowers sensitivity.",
         "β-D-glucan is pan-fungal: not a criterion for IPA.",
-        "IC: blood cultures detect only <b>~50%</b>; <b>β-D-glucan has high NPV</b> (false + with dialysis, albumin, IVIG, gauze); T2Candida.",
+        "IC: blood cultures detect only ~50%; <b>β-D-glucan has high NPV</b> (false + with dialysis, albumin, IVIG, gauze); T2Candida.",
         "Species ID + susceptibility for every blood isolate."
       ],
       visuals: [
@@ -113,9 +113,9 @@ window.REVISION[19] = {
           { h: "Proven", p: "Histology with tissue damage, or culture from a sterile site", tone: "warn" }
         ]},
         { type: "table", title: "CT signs", head: ["Sign", "Meaning"], rows: [
-          ["<b>Halo</b>", "Nodule + ground-glass; early, neutropenic"],
-          ["<b>Air crescent</b>", "Late, at neutrophil recovery"],
-          ["<b>Reversed halo</b>", "Think <b>mucormycosis</b>"]
+          ["Halo", "Nodule + ground-glass; early, neutropenic"],
+          ["Air crescent", "Late, at neutrophil recovery"],
+          ["Reversed halo", "Think mucormycosis"]
         ]},
         { type: "compare", title: "Fungal biomarkers", cols: [
           { h: "Galactomannan", tone: "accent", items: ["<i>Aspergillus</i>-specific", "Serum: neutropenic patients", "BAL: more sensitive, ICU", "Less sensitive on prophylaxis"] },
@@ -125,11 +125,11 @@ window.REVISION[19] = {
     },
     "6": {
       summary: [
-        "<b>IPA first-line: voriconazole, isavuconazole or posaconazole</b>; alternative <b>liposomal amphotericin B</b>.",
-        "<b>TDM</b> for voriconazole and posaconazole; many CYP3A4 interactions. <b>Fluconazole has no anti-<i>Aspergillus</i> activity</b>.",
+        "<b>IPA first-line: voriconazole, isavuconazole or posaconazole</b>; alternative liposomal amphotericin B.",
+        "TDM for voriconazole and posaconazole; many CYP3A4 interactions. <b>Fluconazole has no anti-<i>Aspergillus</i> activity</b>.",
         "Reduce immunosuppression; neutrophil recovery is the strongest predictor. Duration ≥6–12 weeks.",
-        "<b>Candidemia first-line: echinocandin</b>; step down to <b>fluconazole after 5–7 days</b> if stable, susceptible, cultures negative.",
-        "<b>Remove the CVC</b>; drain collections. <b>14 days after first negative culture</b>.",
+        "<b>Candidemia first-line: echinocandin</b>; step down to fluconazole after 5–7 days if stable, susceptible, cultures negative.",
+        "Remove the CVC; drain collections. <b>14 days after first negative culture</b>.",
         "<b>Echinocandins don't reach eye or urine</b> → fluconazole for endophthalmitis and cystitis.",
         "No routine empiric antifungals in ICU."
       ],
@@ -140,7 +140,7 @@ window.REVISION[19] = {
         ]},
         { type: "table", title: "Antifungal classes", head: ["Class", "Agents", "Remember"], rows: [
           ["Mould-active triazoles", "Voriconazole, isavuconazole, posaconazole", "CYP3A4 interactions; vori: vision, liver, skin"],
-          ["Fluconazole", "", "Yeasts only; <b>no <i>Aspergillus</i></b>"],
+          ["Fluconazole", "", "Yeasts only; no <i>Aspergillus</i>"],
           ["Polyenes", "Liposomal amphotericin B", "Also Mucorales; kidneys, K⁺, Mg²⁺"],
           ["Echinocandins", "Caspofungin, micafungin, anidulafungin, rezafungin", "Candidemia; poor eye/urine penetration"]
         ]},

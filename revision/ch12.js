@@ -4,9 +4,9 @@ window.REVISION[12] = {
   sections: {
     "1": {
       summary: [
-        "Small <b>gram-negative coccobacilli</b>, <b>facultative intracellular</b>.",
+        "Small <b>gram-negative coccobacilli</b>, facultative intracellular.",
         "Each species has its animal host; <b><i>B. melitensis</i></b> (goats, sheep) is the most common and virulent in humans.",
-        "<b>Most common laboratory-acquired infection</b>: cultures need <b>BSL-3</b>. Warn the lab."
+        "<b>Most common laboratory-acquired infection</b>: cultures need BSL-3. Warn the lab."
       ],
       visuals: [
         { type: "cards", title: "Species and animal hosts", items: [
@@ -38,8 +38,8 @@ window.REVISION[12] = {
     },
     "3": {
       summary: [
-        "Taken up by phagocytes, <b>survives and replicates inside them</b>, spreads to the <b>reticuloendothelial system</b>.",
-        "This explains <b>hepatosplenomegaly and lymphadenopathy</b>, why <b>bone marrow culture</b> is more sensitive, and why treatment needs <b>intracellular drugs, in combination, for a long time</b>.",
+        "Taken up by phagocytes, <b>survives and replicates inside them</b>, spreads to the reticuloendothelial system.",
+        "This explains hepatosplenomegaly and lymphadenopathy, why bone marrow culture is more sensitive, and why treatment needs <b>intracellular drugs, in combination, for a long time</b>.",
         "Focal disease in about 30%; relapse usually within 6 months."
       ],
       visuals: [
@@ -54,11 +54,11 @@ window.REVISION[12] = {
     "4": {
       summary: [
         "Incubation <b>2–4 weeks</b> (up to months).",
-        "Insidious <b>fever, malaise, night sweats</b> (\"moldy\" odor), <b>arthralgias</b>.",
+        "Insidious <b>fever, malaise, night sweats</b> (\"moldy\" odor), arthralgias.",
         "Labs: raised transaminases, anemia, leukopenia with <b>relative lymphocytosis</b>, thrombocytopenia.",
-        "<b>Osteoarticular</b> = most common focal form: <b>sacroiliitis</b> (young, unilateral), <b>spondylitis</b> (older, lumbar).",
+        "<b>Osteoarticular</b> = most common focal form: sacroiliitis (young, unilateral), spondylitis (older, lumbar).",
         "Epididymo-orchitis, neurobrucellosis.",
-        "<b>Endocarditis</b> (0.3–2%, aortic) = <b>main cause of death</b>. Overall mortality &lt;0.5%.",
+        "Endocarditis (0.3–2%, aortic) = <b>main cause of death</b>. Overall mortality &lt;0.5%.",
         "Chronic: symptoms &gt;1 year after diagnosis."
       ],
       visuals: [
@@ -79,9 +79,9 @@ window.REVISION[12] = {
       summary: [
         "Suspect: <b>prolonged fever + sweats + arthralgia + exposure</b> (dairy, animals, job).",
         "Order <b>blood cultures + serology</b>, CBC, liver tests.",
-        "<b>Definitive</b>: culture, or <b>≥4-fold titer rise</b> ≥2 weeks apart. <b>Presumptive</b>: <b>SAT ≥1:160</b> or PCR.",
+        "Definitive: culture, or <b>≥4-fold titer rise</b> ≥2 weeks apart. Presumptive: SAT ≥1:160 or PCR.",
         "<b>Bone marrow culture</b> is more sensitive and less affected by antibiotics.",
-        "Use <b>two serologic tests</b>. SAT can be <b>falsely negative in chronic disease</b> (non-agglutinating antibodies): Coombs, 2-ME, ELISA IgG."
+        "Use two serologic tests. SAT can be <b>falsely negative in chronic disease</b> (non-agglutinating antibodies): Coombs, 2-ME, ELISA IgG."
       ],
       visuals: [
         { type: "compare", title: "Diagnosis", cols: [
@@ -96,10 +96,10 @@ window.REVISION[12] = {
     },
     "6": {
       summary: [
-        "Three rules: <b>combination</b>, <b>intracellular activity</b>, <b>long duration</b>.",
+        "Three rules: combination, <b>intracellular activity</b>, long duration.",
         "<b>Never monotherapy, never &lt;6 weeks</b>: relapses.",
-        "Uncomplicated: <b>doxycycline + aminoglycoside</b> (fewer relapses) or doxycycline + rifampin; <b>6 weeks</b>.",
-        "Spondylitis: doxy + rifampin + aminoglycoside, <b>≥12 weeks</b>. Neurobrucellosis: <b>ceftriaxone</b> + rifampin + doxy. Endocarditis: + aminoglycoside first month; <b>surgical consult for all</b>."
+        "Uncomplicated: <b>doxycycline + aminoglycoside</b> (fewer relapses) or doxycycline + rifampin; 6 weeks.",
+        "Spondylitis: doxy + rifampin + aminoglycoside, ≥12 weeks. Neurobrucellosis: ceftriaxone + rifampin + doxy. Endocarditis: + aminoglycoside first month; <b>surgical consult for all</b>."
       ],
       visuals: [
         { type: "table", title: "Regimens", head: ["Form", "Regimen", "Duration"], rows: [

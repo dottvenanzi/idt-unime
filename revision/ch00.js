@@ -5,9 +5,9 @@ window.REVISION[0] = {
     "1": {
       summary: [
         "Every prescription answers the same questions: <b>infection? bacterial? where? which pathogens? how sick? MDR risk? host factors? source control? which drug, how, for how long?</b>",
-        "<b>Empirical</b> therapy starts before the pathogen is known; <b>targeted</b> therapy follows identification and susceptibility; <b>definitive</b> therapy is the narrowest, ideally oral, regimen.",
-        "<b>Cultures before the first dose</b>: at least <b>two sets of blood cultures</b> plus samples from the site. One dose can sterilize blood and CSF within hours.",
-        "In <b>septic shock</b> or <b>meningitis</b>, cultures must <b>never delay</b> the antibiotic.",
+        "Empirical therapy starts before the pathogen is known; targeted therapy follows identification and susceptibility; <b>definitive</b> therapy is the narrowest, ideally oral, regimen.",
+        "<b>Cultures before the first dose</b>: at least two sets of blood cultures plus samples from the site. One dose can sterilize blood and CSF within hours.",
+        "In <b>septic shock</b> or meningitis, cultures must never delay the antibiotic.",
         "<b>Diagnostic stewardship</b>: do not culture patients without symptoms (e.g. urine of asymptomatic patients)."
       ],
       visuals: [
@@ -30,11 +30,11 @@ window.REVISION[0] = {
     },
     "2": {
       summary: [
-        "Targets: <b>cell wall</b> (β-lactams, glycopeptides, fosfomycin), <b>membrane</b> (daptomycin, polymyxins), <b>30S</b> (aminoglycosides, tetracyclines), <b>50S</b> (macrolides, clindamycin, linezolid), <b>nucleic acids</b> (fluoroquinolones, rifamycins, metronidazole), <b>folate</b> (TMP-SMX).",
+        "Targets: cell wall (β-lactams, glycopeptides, fosfomycin), membrane (daptomycin, polymyxins), 30S (aminoglycosides, tetracyclines), 50S (macrolides, clindamycin, linezolid), <b>nucleic acids</b> (fluoroquinolones, rifamycins, metronidazole), folate (TMP-SMX).",
         "Bactericidal vs bacteriostatic matters mainly where defenses are weak: <b>endocarditis, meningitis, febrile neutropenia</b>.",
         "Learn the <b>holes</b> of each class: they explain most treatment failures.",
         "<b>Intrinsic resistance</b> (EUCAST expected phenotypes) is reported as R without testing.",
-        "EUCAST <b>\"I\" = susceptible, increased exposure</b>, not \"intermediate\". Compare each MIC with <b>its own breakpoint</b>.",
+        "EUCAST <b>\"I\" = susceptible, increased exposure</b>, not \"intermediate\". Compare each MIC with its own breakpoint.",
         "WHO <b>AWaRe</b>: Access, Watch, Reserve. Target: ≥70% of use from Access by 2030."
       ],
       visuals: [
@@ -114,7 +114,7 @@ window.REVISION[0] = {
     },
     "4": {
       summary: [
-        "<b>Severity decides timing and breadth</b>: septic shock or probable sepsis → broad therapy <b>within 1 hour</b>; possible sepsis without shock → assess rapidly, antibiotics within 3 h if still suspected.",
+        "<b>Severity decides timing and breadth</b>: septic shock or probable sepsis → broad therapy within 1 hour; possible sepsis without shock → assess rapidly, antibiotics within 3 h if still suspected.",
         "Stable, localized infection → there is <b>time</b> to sample and choose a narrow drug.",
         "Host factors: age, immunosuppression, <b>antibiotics in the last 90 days</b> (choose another class), kidney and liver function, pregnancy, allergy, QT, interactions, devices.",
         "<b>Never reduce the loading dose</b> for renal impairment.",
@@ -145,7 +145,7 @@ window.REVISION[0] = {
     },
     "5": {
       summary: [
-        "<b>MDR</b> = non-susceptible to ≥1 agent in ≥3 categories; <b>XDR</b> = all but ≤2; <b>PDR</b> = all; <b>DTR</b> = resistant to all first-line β-lactams and fluoroquinolones.",
+        "<b>MDR</b> = non-susceptible to ≥1 agent in ≥3 categories; XDR = all but ≤2; PDR = all; DTR = resistant to all first-line β-lactams and fluoroquinolones.",
         "Strongest predictor of an MDR infection: <b>previous colonization or infection with that organism</b>. Also antibiotics in the last 90 days, healthcare contact, devices, local prevalence.",
         "<b>Italy</b>: among the highest EU rates of carbapenem-resistant <i>K. pneumoniae</i> and <i>A. baumannii</i>.",
         "ESBL bacteremia → <b>carbapenem</b> (piperacillin-tazobactam not preferred).",
@@ -179,12 +179,12 @@ window.REVISION[0] = {
     },
     "6": {
       summary: [
-        "<b>PK</b>: what the body does to the drug. <b>PD</b>: what the drug does to the bacterium, relative to the <b>MIC</b>.",
+        "PK: what the body does to the drug. PD: what the drug does to the bacterium, relative to the <b>MIC</b>.",
         "Only the <b>free fraction</b> is active. Hydrophilic drugs (β-lactams, aminoglycosides, glycopeptides) stay extracellular and are renally cleared; lipophilic drugs enter cells.",
-        "<b>β-lactams: time-dependent</b> (%fT&gt;MIC) → frequent doses, <b>prolonged infusion</b>.",
+        "<b>β-lactams: time-dependent</b> (%fT&gt;MIC) → frequent doses, prolonged infusion.",
         "<b>Aminoglycosides, fluoroquinolones: concentration-dependent</b> (Cmax/MIC, AUC/MIC) → high dose once daily.",
         "<b>Vancomycin: AUC/MIC</b> 400–600 → AUC-guided TDM.",
-        "In sepsis: <b>↑ volume of distribution</b> and <b>augmented renal clearance</b> → underdosing. Give a full loading dose."
+        "In sepsis: ↑ volume of distribution and <b>augmented renal clearance</b> → underdosing. Give a full loading dose."
       ],
       visuals: [
         { type: "pkpd" },
@@ -214,7 +214,7 @@ window.REVISION[0] = {
         "<b>IV → oral</b> when improving, afebrile, stable, gut working and a bioavailable active drug exists.",
         "<b>Shorter is usually better</b>: each extra day adds adverse events.",
         "Long courses are still needed for <b>endocarditis, <i>S. aureus</i> bacteremia, bone and joint, prosthetic infection, TB, brucellosis</b>, undrained abscesses.",
-        "<b>Procalcitonin</b> helps to <b>stop</b> antibiotics, not to decide to start them in suspected sepsis.",
+        "<b>Procalcitonin</b> helps to stop antibiotics, not to decide to start them in suspected sepsis.",
         "Collateral damage: adverse events in ~20% of inpatients on antibiotics, <i>C. difficile</i>, selection of resistance, <i>Candida</i>."
       ],
       visuals: [

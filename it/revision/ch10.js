@@ -5,9 +5,9 @@ window.REVISION[10] = {
     "1": {
       summary: [
         "Prima domanda: <b>purulenta o non purulenta?</b>",
-        "<b>Non purulenta</b> (erisipela, cellulite): <b>streptococchi β-emolitici</b> (A, B, C, G).",
-        "<b>Purulenta</b> (ascesso, foruncolo, favo): <b><i>S. aureus</i></b>, compreso CA-MRSA (spesso PVL+).",
-        "NSTI <b>tipo I</b>: polimicrobica (anaerobi + Enterobacterales), diabetici, perineo (Fournier). <b>Tipo II</b>: SBEA ± <i>S. aureus</i>, ospiti sani.",
+        "Non purulenta (erisipela, cellulite): <b>streptococchi β-emolitici</b> (A, B, C, G).",
+        "<b>Purulenta</b> (ascesso, foruncolo, favo): <i>S. aureus</i>, compreso CA-MRSA (spesso PVL+).",
+        "NSTI tipo I: polimicrobica (anaerobi + Enterobacterales), diabetici, perineo (Fournier). <b>Tipo II</b>: SBEA ± <i>S. aureus</i>, ospiti sani.",
         "Gangrena gassosa: <i>C. perfringens</i> (traumi); <b><i>C. septicum</i> → pensare a cancro del colon, neutropenia</b>.",
         "Indizi espositivi: acqua di mare + cirrosi → <i>Vibrio vulnificus</i>; morso di cane + asplenia → <i>Capnocytophaga</i>."
       ],
@@ -36,7 +36,7 @@ window.REVISION[10] = {
       summary: [
         "<b>ABSSSI</b> è una definizione regolatoria (lesione ≥75 cm²): cellulite/erisipela, infezione di ferita, ascesso maggiore.",
         "Esclude piede diabetico, morsi, ustioni, osteomielite, NSTI.",
-        "Gravità: <b>lieve</b> (nessun segno sistemico), <b>moderata</b> (segni sistemici), <b>grave</b> (ipotensione, disfunzione d’organo, immunocompromissione, infezione più profonda, fallimento di incisione e drenaggio).",
+        "Gravità: lieve (nessun segno sistemico), <b>moderata</b> (segni sistemici), grave (ipotensione, disfunzione d’organo, immunocompromissione, infezione più profonda, fallimento di incisione e drenaggio).",
         "Fattori di rischio per cellulite: <b>tinea pedis / intertrigine</b>, linfedema, insufficienza venosa, obesità, cellulite pregressa.",
         "CA-MRSA epidemico negli USA; in Italia l’MRSA è per lo più associato all’assistenza sanitaria.",
         "La recidiva è frequente: circa <b>1 su 3 entro un anno</b> dopo ≥2 episodi."
@@ -59,7 +59,7 @@ window.REVISION[10] = {
         "<b>La profondità definisce la sindrome</b>: erisipela = derma superficiale + linfatici (margine netto); cellulite = derma profondo + tessuto adiposo.",
         "Ascesso: delimitato dalla fibrina → gli antibiotici penetrano male → <b>drenare</b>.",
         "SBEA: proteina M, <b>superantigeni</b> → shock tossico.",
-        "La NSTI si diffonde lungo la fascia, <b>trombosi dei vasi perforanti</b> → cute ischemica, bolle, <b>anestesia</b>; i tessuti profondi sono peggio di quanto suggerisca la cute.",
+        "La NSTI si diffonde lungo la fascia, <b>trombosi dei vasi perforanti</b> → cute ischemica, bolle, anestesia; i tessuti profondi sono peggio di quanto suggerisca la cute.",
         "Clostridi: tossina α → mionecrosi, emolisi, gas."
       ],
       visuals: [
@@ -81,7 +81,7 @@ window.REVISION[10] = {
     },
     "4": {
       summary: [
-        "<b>Erisipela</b>: margine rilevato e netto, rosso vivo, esordio brusco con febbre alta. <b>Cellulite</b>: piana, mal delimitata.",
+        "<b>Erisipela</b>: margine rilevato e netto, rosso vivo, esordio brusco con febbre alta. Cellulite: piana, mal delimitata.",
         "Cercare la <b>porta d’ingresso</b> (tra le dita dei piedi).",
         "Ascesso: nodulo fluttuante; ascessi ricorrenti in famiglia → CA-MRSA.",
         "<b>Indizio precoce di NSTI: dolore sproporzionato</b>, edema teso oltre l’eritema, rapida progressione, tossicità sistemica.",
@@ -97,7 +97,7 @@ window.REVISION[10] = {
           { h: "Tardiva (evidente)", tone: "warn", items: ["Bolle emorragiche", "Necrosi, cute violacea", "Crepitio", "Anestesia", "Shock, sindrome da shock tossico"] }
         ]},
         { type: "table", title: "Simulatrici (pseudocellulite)", head: ["Simulatrice", "Indizio"], rows: [
-          ["Dermatite da stasi", "<b>Bilaterale</b>, cronica, pruriginosa, senza febbre"],
+          ["Dermatite da stasi", "Bilaterale, cronica, pruriginosa, senza febbre"],
           ["Trombosi venosa profonda", "Edema di tutto l’arto; ecografia"],
           ["Gotta", "Centrata sull’articolazione, molto dolorosa"],
           ["Dermatite da contatto", "Prurito, vescicole, forma geometrica"]
@@ -106,11 +106,11 @@ window.REVISION[10] = {
     },
     "5": {
       summary: [
-        "La diagnosi è <b>clinica</b>. <b>Segnare il margine</b> con data e ora.",
-        "<b>Coltura del pus</b> degli ascessi. <b>Emocolture non di routine</b> nella cellulite tipica.",
+        "La diagnosi è clinica. <b>Segnare il margine</b> con data e ora.",
+        "Coltura del pus degli ascessi. <b>Emocolture non di routine</b> nella cellulite tipica.",
         "Emocolture in: chemioterapia, neutropenia, immunodeficienza, lesioni da immersione, morsi di animale, sepsi, NSTI.",
         "L’ecografia individua gli ascessi occulti. TC/RM per le infezioni profonde, ma <b>l’imaging non deve mai ritardare la chirurgia</b>.",
-        "NSTI: <b>l’esplorazione chirurgica è il gold standard</b>. LRINEC ≥6 è suggestivo; <b>un punteggio basso non esclude</b>."
+        "NSTI: <b>l’esplorazione chirurgica è il gold standard</b>. LRINEC ≥6 è suggestivo; un punteggio basso non esclude."
       ],
       visuals: [
         { type: "table", title: "Quale esame, quando", head: ["Esame", "Quando"], rows: [
@@ -128,11 +128,11 @@ window.REVISION[10] = {
       summary: [
         "<b>Prima il controllo della fonte</b>: drenare gli ascessi, sbrigliare la NSTI. Sollevare l’arto, trattare tinea ed edema.",
         "<b>Ascesso: incisione e drenaggio</b>; aggiungere un antistafilococcico orale dà un beneficio modesto.",
-        "<b>Non purulenta: β-lattamico antistreptococcico</b> (penicillina, amoxicillina, cefalexina, flucloxacillina). <b>Nessuna copertura di routine per MRSA</b>.",
+        "<b>Non purulenta: β-lattamico antistreptococcico</b> (penicillina, amoxicillina, cefalexina, flucloxacillina). Nessuna copertura di routine per MRSA.",
         "Coprire l’MRSA nelle forme non purulente solo con trauma penetrante, uso di droghe e.v., colonizzazione da MRSA, malattia grave.",
         "Cotrimossazolo e doxiciclina sono deboli sugli streptococchi.",
         "<b>5–6 giorni</b> se migliora; più a lungo nelle forme gravi.",
-        "<b>NSTI: sbrigliamento urgente</b> + anti-MRSA + piperacillina-tazobactam/carbapenemico + <b>clindamicina</b> (soppressione delle tossine, effetto Eagle)."
+        "<b>NSTI: sbrigliamento urgente</b> + anti-MRSA + piperacillina-tazobactam/carbapenemico + clindamicina (soppressione delle tossine, effetto Eagle)."
       ],
       visuals: [
         { type: "algo", title: "Scelta dell’antibiotico", nodes: [
@@ -181,8 +181,8 @@ window.REVISION[10] = {
     },
     "8": {
       summary: [
-        "<b>Nessun vaccino</b> per SBEA o <i>S. aureus</i>. Verificare il <b>tetano</b>; rabbia dopo morsi di animale.",
-        "Cellulite ricorrente: trattare la tinea, <b>compressione</b> per l’edema, <b>profilassi con penicillina</b> (il beneficio svanisce dopo la sospensione).",
+        "<b>Nessun vaccino</b> per SBEA o <i>S. aureus</i>. Verificare il tetano; rabbia dopo morsi di animale.",
+        "Cellulite ricorrente: trattare la tinea, compressione per l’edema, <b>profilassi con penicillina</b> (il beneficio svanisce dopo la sospensione).",
         "Ascessi ricorrenti: <b>decolonizzazione</b> (mupirocina nasale, clorexidina), igiene, conviventi."
       ],
       visuals: [

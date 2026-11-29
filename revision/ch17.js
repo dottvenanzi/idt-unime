@@ -4,11 +4,11 @@ window.REVISION[17] = {
   sections: {
     "1": {
       summary: [
-        "<b>Retrovirus</b> (<i>Lentivirus</i>): 2 copies of (+) ssRNA, <b>reverse transcriptase</b>, <b>integrase</b>, protease.",
+        "Retrovirus (<i>Lentivirus</i>): 2 copies of (+) ssRNA, <b>reverse transcriptase</b>, integrase, protease.",
         "<i>gag</i> (p24 capsid), <i>pol</i> (enzymes), <i>env</i> (gp120 binds CD4 + co-receptor; gp41 fusion).",
         "Error-prone RT → <b>quasispecies</b>, resistance, immune escape.",
         "Each replication step is a <b>drug target</b>.",
-        "<b>HIV-2</b>: West Africa, slower, less transmissible; <b>resistant to NNRTIs</b>, not measured by HIV-1 viral load."
+        "HIV-2: West Africa, slower, less transmissible; <b>resistant to NNRTIs</b>, not measured by HIV-1 viral load."
       ],
       visuals: [
         { type: "flow", title: "Replication cycle and drug targets", steps: [
@@ -26,18 +26,13 @@ window.REVISION[17] = {
     },
     "2": {
       summary: [
-        "2025: <b>41 million</b> living with HIV, <b>1.2 million</b> new infections, <b>570,000</b> deaths.",
+        "2025: 41 million living with HIV, <b>1.2 million</b> new infections, 570,000 deaths.",
         "95-95-95 cascade: 88% know, 78% treated, 74% suppressed.",
-        "Italy 2024: <b>2,379</b> diagnoses; mostly sexual (MSM 42%); <b>~60% late presenters</b> (CD4 &lt;350); PCP the most common AIDS-defining illness.",
+        "Italy 2024: 2,379 diagnoses; mostly sexual (MSM 42%); <b>~60% late presenters</b> (CD4 &lt;350); PCP the most common AIDS-defining illness.",
         "Highest per-act risk: transfusion, then <b>receptive anal sex</b> (~1.4%).",
         "Transmission rises with high viral load (<b>acute HIV</b>), STIs, receptive anal sex. Mother-to-child 15–45% → &lt;1–2% with ART."
       ],
       visuals: [
-        { type: "stats", items: [
-          { v: "41 M", l: "living with HIV" },
-          { v: "1.2 M", l: "new infections / year" },
-          { v: "~60%", l: "late presenters in Italy" }
-        ]},
         { type: "bars", title: "Per-act transmission risk (untreated source)", unit: "%", max: 1.4, rows: [
           { label: "Receptive anal", v: 1.4, t: "1.4%", tone: "warn" },
           { label: "Needle-sharing", v: 0.6, t: "0.6%" },
@@ -55,7 +50,7 @@ window.REVISION[17] = {
         "Acute: huge viremia, <b>gut CD4 depletion (GALT)</b>, reservoir seeded.",
         "<b>Set point</b> at ~6 months predicts progression; CD4 falls 50–100/µL per year; AIDS in ~10 years untreated.",
         "<b>Chronic immune activation</b> (microbial translocation) → non-AIDS comorbidities.",
-        "<b>Latent reservoir</b> in resting memory CD4 cells → ART is <b>lifelong</b>."
+        "<b>Latent reservoir</b> in resting memory CD4 cells → ART is lifelong."
       ],
       visuals: [
         { type: "timeline", title: "Natural history (untreated)", points: [
@@ -72,7 +67,7 @@ window.REVISION[17] = {
     },
     "4": {
       summary: [
-        "<b>Acute HIV</b> (2–4 weeks): <b>mononucleosis-like</b>: fever, pharyngitis, rash, nodes, <b>mucocutaneous ulcers</b>.",
+        "Acute HIV (2–4 weeks): mononucleosis-like: fever, pharyngitis, rash, nodes, <b>mucocutaneous ulcers</b>.",
         "Mono-like illness with negative EBV test → <b>test for acute HIV</b>.",
         "Chronic phase: often silent; <b>indicator conditions</b> (zoster, seborrheic dermatitis, oral candidiasis, STIs, hepatitis, TB, lymphoma).",
         "<b>AIDS</b> = CD4 &lt;200 or AIDS-defining illness.",
@@ -86,9 +81,9 @@ window.REVISION[17] = {
           { h: "&lt; 50", p: "<b>CMV retinitis</b>, <b>disseminated MAC</b>, primary CNS lymphoma", tone: "warn" }
         ]},
         { type: "table", title: "Key OI features", head: ["Disease", "Clues"], rows: [
-          ["PCP", "Subacute dyspnea, <b>desaturation on exertion</b>, high LDH, ground-glass"],
-          ["Cerebral toxoplasmosis", "Multiple <b>ring-enhancing</b> lesions, basal ganglia"],
-          ["Cryptococcal meningitis", "Subacute headache, <b>very high opening pressure</b>, CrAg"],
+          ["PCP", "Subacute dyspnea, desaturation on exertion, high LDH, ground-glass"],
+          ["Cerebral toxoplasmosis", "Multiple ring-enhancing lesions, basal ganglia"],
+          ["Cryptococcal meningitis", "Subacute headache, very high opening pressure, CrAg"],
           ["CMV retinitis", "Floaters, \"pizza pie\" fundus"],
           ["PML", "White-matter lesions, no mass effect, JC virus PCR"]
         ]}
@@ -98,9 +93,9 @@ window.REVISION[17] = {
       summary: [
         "Test everyone 13–64 at least once; yearly if at risk; every pregnancy; all indicator conditions; before PrEP/PEP.",
         "Window: <b>RNA (10–33 d) → p24 (18–45 d) → antibodies (23–90 d)</b>.",
-        "Algorithm: <b>4th-generation Ag/Ab</b> → differentiation assay → RNA if discordant. <b>No Western blot</b>.",
+        "Algorithm: <b>4th-generation Ag/Ab</b> → differentiation assay → RNA if discordant. No Western blot.",
         "Infants &lt;18 months: <b>NAT</b> (maternal antibodies).",
-        "Baseline: CD4, viral load, <b>resistance genotype</b>, <b>HLA-B*57:01</b>, HBV/HCV, STIs, toxo IgG, TB screening, <b>CrAg if CD4 &lt;100</b>."
+        "Baseline: CD4, viral load, <b>resistance genotype</b>, HLA-B*57:01, HBV/HCV, STIs, toxo IgG, TB screening, CrAg if CD4 &lt;100."
       ],
       visuals: [
         { type: "ranges", title: "When markers become positive (days after exposure)", max: 90, ticks: [0, 10, 30, 45, 90], rows: [
@@ -123,9 +118,9 @@ window.REVISION[17] = {
     "6": {
       summary: [
         "<b>ART for everyone, any CD4, ideally same day</b>.",
-        "Exceptions: <b>cryptococcal meningitis</b> (defer 4–6 weeks) and <b>TB meningitis</b>. TB: ART within 2 weeks (CD4 low) or 8 weeks.",
+        "Exceptions: <b>cryptococcal meningitis</b> (defer 4–6 weeks) and TB meningitis. TB: ART within 2 weeks (CD4 low) or 8 weeks.",
         "First line: <b>INSTI + 2 NRTIs</b> (BIC/TAF/FTC, DTG + TDF/TAF + FTC/3TC). DTG/3TC not if HBV or unknown resistance.",
-        "<b>HBV coinfection → tenofovir</b> must be in the regimen. <b>HLA-B*57:01 before abacavir</b>.",
+        "<b>HBV coinfection → tenofovir</b> must be in the regimen. HLA-B*57:01 before abacavir.",
         "Interactions: rilpivirine + PPI, INSTI + cations, <b>boosters</b> (CYP3A4).",
         "<b>IRIS</b>: worsening after ART → continue ART.",
         "Prophylaxis: <b>TMP-SMX if CD4 &lt;200</b> (PCP, and toxo if &lt;100 + IgG+); CrAg screen → fluconazole."
@@ -133,7 +128,7 @@ window.REVISION[17] = {
       visuals: [
         { type: "table", title: "Drug classes", head: ["Class", "Examples", "Watch out"], rows: [
           ["NRTIs", "Tenofovir, emtricitabine, lamivudine, abacavir", "TDF kidney/bone; abacavir HLA-B*57:01"],
-          ["INSTIs", "Dolutegravir, bictegravir, cabotegravir", "<b>Preferred anchor</b>; cations; weight gain"],
+          ["INSTIs", "Dolutegravir, bictegravir, cabotegravir", "Preferred anchor; cations; weight gain"],
           ["NNRTIs", "Doravirine, rilpivirine", "Low barrier; rilpivirine + PPI"],
           ["Boosted PIs", "Darunavir/r or /c", "CYP3A4 interactions"],
           ["Capsid inhibitor", "Lenacapavir", "Every 6 months; MDR, PrEP"],
@@ -156,7 +151,7 @@ window.REVISION[17] = {
     "7": {
       summary: [
         "Viral load 2–8 weeks after start, then until <b>&lt;50 copies/mL</b> (within 24 weeks), then every 3–6 months.",
-        "<b>Blip</b> (isolated low value) ≠ failure. <b>Failure</b>: confirmed &gt;200 (or &gt;50): adherence, interactions, <b>genotype on the failing regimen</b>.",
+        "Blip (isolated low value) ≠ failure. Failure: confirmed &gt;200 (or &gt;50): adherence, interactions, <b>genotype on the failing regimen</b>.",
         "Near-normal life expectancy: focus on <b>cardiovascular</b> (statins), renal, bone, cancer screening (anal, cervical), mental health.",
         "Pregnancy: ART for all, undetectable before delivery → transmission &lt;1%."
       ],
@@ -170,9 +165,9 @@ window.REVISION[17] = {
     "8": {
       summary: [
         "<b>No HIV vaccine</b>: combination prevention.",
-        "<b>U = U</b>: durably undetectable (&lt;200) = <b>no sexual transmission</b>.",
-        "<b>PrEP</b>: TDF/FTC daily or on-demand 2-1-1 (MSM); injectable cabotegravir every 2 months; <b>lenacapavir every 6 months</b>. Test HIV + STI every 3 months.",
-        "<b>PEP</b>: start within <b>72 h</b> (ideally 24 h), for <b>28 days</b>; INSTI-based. Not needed if the source is undetectable.",
+        "U = U: durably undetectable (&lt;200) = <b>no sexual transmission</b>.",
+        "PrEP: TDF/FTC daily or on-demand 2-1-1 (MSM); injectable cabotegravir every 2 months; <b>lenacapavir every 6 months</b>. Test HIV + STI every 3 months.",
+        "PEP: start within 72 h (ideally 24 h), for <b>28 days</b>; INSTI-based. Not needed if the source is undetectable.",
         "Vaccines: HBV, HAV, pneumococcal, influenza, HPV, zoster (recombinant). <b>No live vaccines if CD4 &lt;200</b>."
       ],
       visuals: [

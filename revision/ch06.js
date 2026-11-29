@@ -5,9 +5,9 @@ window.REVISION[6] = {
     "1": {
       summary: [
         "All three are <b>enveloped RNA viruses</b> with winter epidemics.",
-        "<b>Influenza</b>: −ssRNA, <b>8 segments</b>; HA binds sialic acid, NA releases virions. <b>Drift</b> (point mutations) → yearly epidemics; <b>shift</b> (reassortment, influenza A only) → pandemics.",
-        "<b>SARS-CoV-2</b>: +ssRNA, ≈30 kb; spike binds <b>ACE2</b>, primed by <b>TMPRSS2</b>. Omicron descendants escape antibodies.",
-        "<b>RSV</b>: −ssRNA; <b>F protein</b> (prefusion shape) is the target of all vaccines and monoclonals; G attaches.",
+        "Influenza: −ssRNA, <b>8 segments</b>; HA binds sialic acid, NA releases virions. Drift (point mutations) → yearly epidemics; shift (reassortment, influenza A only) → pandemics.",
+        "<b>SARS-CoV-2</b>: +ssRNA, ≈30 kb; spike binds ACE2, primed by TMPRSS2. Omicron descendants escape antibodies.",
+        "RSV: −ssRNA; <b>F protein</b> (prefusion shape) is the target of all vaccines and monoclonals; G attaches.",
         "Avian A(H5N1) 2.3.4.4b: birds, mammals, US dairy cattle; rare human cases, no sustained spread."
       ],
       visuals: [
@@ -28,7 +28,7 @@ window.REVISION[6] = {
       summary: [
         "Viruses cause <b>¼–⅓ of adult CAP</b>.",
         "Influenza: ≈<b>290,000–650,000</b> respiratory deaths per year. COVID-19: &gt;7 million reported deaths; now endemic. RSV: ≈100,000 deaths in children &lt;5 (2019).",
-        "Incubation: influenza <b>1–4 days</b>, SARS-CoV-2 <b>2–14 (≈3 with Omicron)</b>, RSV <b>2–8</b>.",
+        "Incubation: influenza 1–4 days, SARS-CoV-2 <b>2–14 (≈3 with Omicron)</b>, RSV 2–8.",
         "Italy: influenza Dec–Mar; <b>RSV Oct/Nov–Mar, peaking earlier</b>; COVID-19 waves all year.",
         "In older and high-risk adults RSV is about as heavy as non-pandemic influenza."
       ],
@@ -52,12 +52,12 @@ window.REVISION[6] = {
     },
     "3": {
       summary: [
-        "<b>Human influenza</b> binds α2,6 sialic acid (upper airway: spreads well); <b>avian</b> binds α2,3 (lower airway: rare but severe).",
+        "<b>Human influenza</b> binds α2,6 sialic acid (upper airway: spreads well); avian binds α2,3 (lower airway: rare but severe).",
         "<b>Cap-snatching</b> by viral polymerase (baloxavir target); NA releases virions (oseltamivir target).",
         "<b>COVID-19 has two phases</b>: viral (week 1, antivirals) → inflammatory (week 2, steroids and immunomodulators). Endothelial damage → thrombosis.",
         "<b>Silent hypoxemia</b>: measure saturation.",
         "<b>RSV</b>: syncytia; bronchiolitis from necrosis, mucus plugs and narrow infant airways. Reinfection lifelong.",
-        "Influenza damages epithelium → <b>secondary bacterial pneumonia</b> (pneumococcus, <i>S. aureus</i>/MRSA). ICU: <b>IAPA/CAPA</b>."
+        "Influenza damages epithelium → <b>secondary bacterial pneumonia</b> (pneumococcus, <i>S. aureus</i>/MRSA). ICU: IAPA/CAPA."
       ],
       visuals: [
         { type: "flow", dir: "row", title: "COVID-19: two phases, two kinds of drug", steps: [
@@ -77,8 +77,8 @@ window.REVISION[6] = {
     },
     "4": {
       summary: [
-        "Influenza: <b>abrupt</b> high fever, myalgia, prostration, dry cough. COVID-19: gradual or abrupt; pneumonia in the <b>second week</b>. RSV: rhinorrhea, cough, <b>wheeze</b>.",
-        "Influenza pneumonia: <b>primary viral</b> (first days, ARDS), <b>secondary bacterial</b> (biphasic, days 4–14), or mixed.",
+        "Influenza: abrupt high fever, myalgia, prostration, dry cough. COVID-19: gradual or abrupt; pneumonia in the <b>second week</b>. RSV: rhinorrhea, cough, wheeze.",
+        "Influenza pneumonia: primary viral (first days, ARDS), <b>secondary bacterial</b> (biphasic, days 4–14), or mixed.",
         "MI risk ≈<b>6×</b> in the first 7 days after influenza.",
         "COVID-19 severity (WHO): <b>severe = SpO₂ &lt;90%, RR &gt;30 or respiratory distress</b>; critical = ARDS, sepsis, ventilation.",
         "Children: MIS-C 2–6 weeks after COVID-19. Infants with RSV: bronchiolitis, <b>apnea</b> may be first sign."
@@ -91,8 +91,8 @@ window.REVISION[6] = {
         ]},
         { type: "table", title: "WHO COVID-19 severity", head: ["Category", "Definition"], rows: [
           ["Non-severe", "None of the below (can include pneumonia without hypoxemia)"],
-          ["<b>Severe</b>", "SpO₂ &lt;90% room air, or RR &gt;30, or severe respiratory distress"],
-          ["<b>Critical</b>", "ARDS, sepsis, shock, ventilation (invasive or non-invasive), vasopressors"]
+          ["Severe", "SpO₂ &lt;90% room air, or RR &gt;30, or severe respiratory distress"],
+          ["Critical", "ARDS, sepsis, shock, ventilation (invasive or non-invasive), vasopressors"]
         ]}
       ]
     },
@@ -122,7 +122,7 @@ window.REVISION[6] = {
     "6": {
       summary: [
         "Oxygen, HFNO/NIV, awake prone (COVID-19), lung-protective ventilation. Antibiotics only if bacterial co-infection suspected. <b>No aspirin in children</b>.",
-        "<b>Influenza → oseltamivir ASAP</b>, without waiting for tests; hospitalized and severe <b>regardless of time since onset</b>. Baloxavir for non-severe. <b>No corticosteroids</b>.",
+        "Influenza → oseltamivir ASAP, without waiting for tests; hospitalized and severe <b>regardless of time since onset</b>. Baloxavir for non-severe. No corticosteroids.",
         "<b>COVID-19 non-severe high-risk → nirmatrelvir-ritonavir within 5 days</b> (check interactions!); remdesivir 3 days as alternative.",
         "<b>Severe/critical COVID-19 → dexamethasone + tocilizumab/sarilumab or baricitinib</b>. No steroids without oxygen need.",
         "RSV: <b>supportive</b>. Infant bronchiolitis: no salbutamol, no adrenaline, no steroids, no antibiotics. Palivizumab and nirsevimab prevent, they don't treat."
@@ -162,16 +162,16 @@ window.REVISION[6] = {
     },
     "8": {
       summary: [
-        "Isolation: <b>influenza droplet</b>; <b>SARS-CoV-2 airborne + contact</b>; <b>RSV contact + droplet</b>; avian: airborne + contact + eyes.",
-        "Influenza vaccine <b>every year</b> (drift); now <b>trivalent</b> (B/Yamagata gone). LAIV is live: not in pregnancy or immunosuppression. <b>Egg allergy is not a contraindication</b>.",
+        "Isolation: influenza droplet; <b>SARS-CoV-2 airborne + contact</b>; RSV contact + droplet; avian: airborne + contact + eyes.",
+        "Influenza vaccine every year (drift); now trivalent (B/Yamagata gone). LAIV is live: not in pregnancy or immunosuppression. <b>Egg allergy is not a contraindication</b>.",
         "Chemoprophylaxis (oseltamivir/baloxavir) for very high-risk contacts and <b>all residents</b> in LTCF outbreaks.",
         "COVID-19: annual updated booster for ≥60 and high-risk; protects mainly against severe disease.",
-        "RSV: vaccines for adults <b>≥60</b>; <b>maternal vaccine</b> at 24–36 weeks; <b>nirsevimab one dose for all infants</b> in their first season."
+        "RSV: vaccines for adults ≥60; maternal vaccine at 24–36 weeks; <b>nirsevimab one dose for all infants</b> in their first season."
       ],
       visuals: [
         { type: "table", title: "Hospital precautions", head: ["Virus", "Precautions"], rows: [
           ["Influenza", "Droplet (surgical mask); FFP2 for aerosol-generating procedures"],
-          ["SARS-CoV-2", "<b>Airborne + contact</b>: FFP2, eye protection, gown, gloves"],
+          ["SARS-CoV-2", "Airborne + contact: FFP2, eye protection, gown, gloves"],
           ["RSV", "Contact + droplet; hand hygiene; cohort infants"],
           ["Avian / novel influenza", "Airborne + contact + eye protection; notify"]
         ]},
@@ -184,7 +184,7 @@ window.REVISION[6] = {
           ["Inactivated standard", "Everyone ≥6 months, including pregnancy"],
           ["Adjuvanted / high-dose", "Older adults"],
           ["Recombinant HA", "Adults; egg-free"],
-          ["Live attenuated (nasal)", "Children ≥2 years; <b>not</b> immunocompromised, pregnant, aspirin-treated"]
+          ["Live attenuated (nasal)", "Children ≥2 years; not immunocompromised, pregnant, aspirin-treated"]
         ]}
       ]
     }

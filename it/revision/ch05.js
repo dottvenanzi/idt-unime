@@ -4,9 +4,9 @@ window.REVISION[5] = {
   sections: {
     "1": {
       summary: [
-        "I più frequenti: <b><i>S. aureus</i> (compreso MRSA)</b> e <b><i>P. aeruginosa</i></b>.",
+        "I più frequenti: <b><i>S. aureus</i> (compreso MRSA)</b> e <i>P. aeruginosa</i>.",
         "Altri gram-negativi: <i>E. coli</i>, <i>Klebsiella</i>, <i>Enterobacter</i>, <i>Acinetobacter</i>: fonti di ESBL e carbapenemasi.",
-        "Spesso <b>polimicrobiche</b> e da <b>MDR</b>.",
+        "Spesso <b>polimicrobiche</b> e da MDR.",
         "All'inizio del ricovero, senza rischio di MDR: flora simile alla CAP (pneumococco, <i>H. influenzae</i>, MSSA). <b>Più lungo il ricovero, più MDR</b>.",
         "I virus contano nei reparti di degenza ordinaria; virus e funghi negli immunocompromessi."
       ],
@@ -26,8 +26,8 @@ window.REVISION[5] = {
     },
     "2": {
       summary: [
-        "<b>HAP</b>: ≥48 h dopo il ricovero, non in incubazione al momento del ricovero. <b>VAP</b>: ventilato da &gt;48 h, <b>o entro 48 h dall'estubazione</b>.",
-        "<b>NV-HAP</b>: paziente non ventilato. <b>VHAP</b>: NV-HAP che poi richiede ventilazione (esiti peggiori).",
+        "HAP: ≥48 h dopo il ricovero, non in incubazione al momento del ricovero. VAP: ventilato da &gt;48 h, <b>o entro 48 h dall'estubazione</b>.",
+        "<b>NV-HAP</b>: paziente non ventilato. VHAP: NV-HAP che poi richiede ventilazione (esiti peggiori).",
         "&lt;48 h dopo il ricovero = <b>CAP</b>.",
         "Tre fattori di rischio per MDR: <b>colonizzazione nota da MDR, ricovero ≥5 giorni, antibiotici negli ultimi 90 giorni</b>.",
         "VAP nel 5–15% dei pazienti ventilati, rischio massimo nei primi giorni. La NV-HAP è più frequente in numeri assoluti."
@@ -54,7 +54,7 @@ window.REVISION[5] = {
         "Via principale: <b>microaspirazione</b> della flora orofaringea (e gastrointestinale).",
         "In ospedale l'orofaringe viene rapidamente <b>colonizzato da gram-negativi e <i>S. aureus</i></b>.",
         "Sedazione, disfagia e <b>posizione supina</b> favoriscono l'aspirazione.",
-        "<b>Tubo endotracheale</b>: bypassa le difese, le secrezioni filtrano attorno alla cuffia, il <b>biofilm</b> sul tubo è un serbatoio."
+        "<b>Tubo endotracheale</b>: bypassa le difese, le secrezioni filtrano attorno alla cuffia, il biofilm sul tubo è un serbatoio."
       ],
       visuals: [
         { type: "flow", title: "Perché i pazienti ventilati sviluppano polmonite", steps: [
@@ -106,8 +106,8 @@ window.REVISION[5] = {
     "6": {
       summary: [
         "Scegliere la terapia empirica in base a: <b>colture precedenti, antibiotici recenti (usare un'altra classe), antibiogramma locale</b>, gravità, colorazione di Gram, rischio di MDR, tossicità.",
-        "<b>Malattia grave</b> = shock settico di nuova insorgenza (VAP o NV-HAP) o nuovo supporto ventilatorio (NV-HAP) → <b>coprire MRSA + gram-negativi MDR</b>.",
-        "MRSA: <b>vancomicina o linezolid</b>. Gram-negativi: <b>β-lattamico antipseudomonas</b>; aggiungere una seconda classe (FQ o aminoglicoside) se grave o ad alto rischio di MDR.",
+        "Malattia grave = shock settico di nuova insorgenza (VAP o NV-HAP) o nuovo supporto ventilatorio (NV-HAP) → <b>coprire MRSA + gram-negativi MDR</b>.",
+        "MRSA: vancomicina o linezolid. Gram-negativi: <b>β-lattamico antipseudomonas</b>; aggiungere una seconda classe (FQ o aminoglicoside) se grave o ad alto rischio di MDR.",
         "Resistenti ai carbapenemi: nuovi farmaci con test di sensibilità e parere dell'infettivologo.",
         "<b>7 giorni</b> per la maggior parte; più a lungo per <i>S. aureus</i> batteriemico, ascesso, empiema, risposta lenta, immunocompromissione."
       ],
@@ -143,9 +143,9 @@ window.REVISION[5] = {
     "8": {
       summary: [
         "Nessun vaccino: <b>controllo delle infezioni</b>.",
-        "Tutti i pazienti: evitare intubazione e reintubazione, mobilizzazione precoce, <b>testata del letto a 30–45°</b>, <b>spazzolamento dei denti senza clorexidina</b>.",
+        "Tutti i pazienti: evitare intubazione e reintubazione, mobilizzazione precoce, testata del letto a 30–45°, <b>spazzolamento dei denti senza clorexidina</b>.",
         "Ventilati: <b>ridurre al minimo la sedazione</b>, interruzione quotidiana della sedazione + prove di respiro spontaneo, sostituire i circuiti solo se sporchi.",
-        "Principio: <b>ridurre l'esposizione al tubo</b> e <b>ridurre l'aspirazione</b>."
+        "Principio: <b>ridurre l'esposizione al tubo</b> e ridurre l'aspirazione."
       ],
       visuals: [
         { type: "compare", title: "Bundle di prevenzione", cols: [

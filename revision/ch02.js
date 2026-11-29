@@ -4,18 +4,18 @@ window.REVISION[2] = {
   sections: {
     "1": {
       summary: [
-        "Adults: <b><i>S. pneumoniae</i></b> and <b><i>N. meningitidis</i></b>. Neonates: <b>GBS, <i>E. coli</i>, <i>Listeria</i></b>.",
-        "<b><i>Listeria</i></b> (gram-positive bacillus, food-borne): neonates, <b>&gt;50 years</b>, pregnancy, immunosuppression. <b>Resistant to all cephalosporins</b>.",
+        "Adults: <i>S. pneumoniae</i> and <i>N. meningitidis</i>. Neonates: <b>GBS, <i>E. coli</i>, <i>Listeria</i></b>.",
+        "<i>Listeria</i> (gram-positive bacillus, food-borne): neonates, &gt;50 years, pregnancy, immunosuppression. <b>Resistant to all cephalosporins</b>.",
         "After neurosurgery, shunts, drains: <b><i>S. aureus</i>, CoNS, gram-negatives incl. <i>Pseudomonas</i></b>.",
         "Pneumococcus has <b>lower meningitis breakpoints</b> (EUCAST): always check them.",
-        "Main differentials: <b>viral</b> (enteroviruses most common, HSV-2, VZV, Toscana, TBE, West Nile), <b>tuberculous</b>, <b>cryptococcal</b>."
+        "Main differentials: viral (enteroviruses most common, HSV-2, VZV, Toscana, TBE, West Nile), tuberculous, <b>cryptococcal</b>."
       ],
       visuals: [
         { type: "table", title: "Who causes it, by age and setting", head: ["Patient", "Main pathogens"], rows: [
           ["Neonate &lt;1 month", "GBS, <i>E. coli</i>, <i>Listeria</i>"],
           ["1–23 months", "Pneumococcus, meningococcus, GBS, <i>H. influenzae</i>, <i>E. coli</i>"],
-          ["2–50 years", "<b>Meningococcus, pneumococcus</b>"],
-          ["&gt;50 years / immunocompromised", "Pneumococcus, meningococcus, <b><i>Listeria</i></b>, gram-negatives"],
+          ["2–50 years", "Meningococcus, pneumococcus"],
+          ["&gt;50 years / immunocompromised", "Pneumococcus, meningococcus, <i>Listeria</i>, gram-negatives"],
           ["Skull fracture, CSF leak", "Pneumococcus, <i>H. influenzae</i>, group A strep"],
           ["Neurosurgery, shunt, drain", "<i>S. aureus</i>, CoNS, gram-negatives incl. <i>Pseudomonas</i>, <i>C. acnes</i>"]
         ]},
@@ -29,7 +29,7 @@ window.REVISION[2] = {
     },
     "2": {
       summary: [
-        "WHO: about <b>1 in 6</b> patients with bacterial meningitis dies; <b>1 in 5</b> survivors has severe sequelae.",
+        "WHO: about <b>1 in 6</b> patients with bacterial meningitis dies; 1 in 5 survivors has severe sequelae.",
         "Conjugate vaccines (Hib, pneumococcal, meningococcal) cut incidence; median age has risen; pneumococcal <b>serotype replacement</b> partly offsets the gain.",
         "Mortality: <b>pneumococcal ≈30%</b> vs meningococcal ≈7%.",
         "Europe: meningococcal disease is rare, <b>serogroup B</b> dominates; peaks in infants and adolescents.",
@@ -55,7 +55,7 @@ window.REVISION[2] = {
         "Other routes: contiguous ENT infection, CSF leak, neurosurgery; <i>Listeria</i> from the gut.",
         "CSF has little complement and immunoglobulin: bacteria <b>multiply freely</b>.",
         "<b>Inflammation causes the damage</b> (worse after antibiotic-induced lysis): edema, raised ICP, vasculitis and infarcts, hydrocephalus, cochlear injury.",
-        "This is why <b>dexamethasone</b> is given <b>before or with</b> the first antibiotic dose."
+        "This is why dexamethasone is given <b>before or with</b> the first antibiotic dose."
       ],
       visuals: [
         { type: "flow", title: "Five steps to meningitis", steps: [
@@ -74,12 +74,12 @@ window.REVISION[2] = {
     },
     "4": {
       summary: [
-        "<b>Classic triad</b> (fever, neck stiffness, altered mental status) in only <b>44%</b>, but <b>95%</b> have <b>2 of 4</b>: headache, fever, neck stiffness, altered mental status.",
+        "<b>Classic triad</b> (fever, neck stiffness, altered mental status) in only 44%, but 95% have 2 of 4: headache, fever, neck stiffness, altered mental status.",
         "Kernig and Brudzinski: specific, <b>not sensitive</b>.",
         "<b>Non-blanching petechial or purpuric rash</b> = meningococcus until proven otherwise.",
         "Infants: fever or hypothermia, irritability, poor feeding, <b>bulging fontanelle</b>; neck stiffness often absent.",
         "Confusion, behavior change, seizures or focal signs → think <b>encephalitis</b> (HSV-1) → aciclovir.",
-        "<b>TB</b>: subacute over 1–3 weeks, cranial nerve palsies (VI). <b>Cryptococcus</b>: insidious headache in advanced HIV, very high pressure."
+        "TB: subacute over 1–3 weeks, cranial nerve palsies (VI). <b>Cryptococcus</b>: insidious headache in advanced HIV, very high pressure."
       ],
       visuals: [
         { type: "bars", title: "How often the classic signs are present (adults)", unit: "%", max: 100, rows: [
@@ -107,7 +107,7 @@ window.REVISION[2] = {
         "If LP is delayed: <b>blood cultures → dexamethasone + antibiotics → CT → LP</b>.",
         "CSF: opening pressure, cells, <b>CSF/blood glucose ratio</b>, protein, Gram stain, culture, PCR.",
         "Bacterial: <b>&gt;1,000 neutrophils, ratio ≤0.4, protein &gt;1 g/L</b>. Viral: lymphocytes, normal glucose.",
-        "TB: Xpert Ultra, large CSF volume, MRI basal enhancement. Cryptococcus: <b>CrAg</b>. <b>HIV test for everyone</b>."
+        "TB: Xpert Ultra, large CSF volume, MRI basal enhancement. Cryptococcus: CrAg. <b>HIV test for everyone</b>."
       ],
       visuals: [
         { type: "algo", title: "Suspected bacterial meningitis", nodes: [
@@ -118,10 +118,10 @@ window.REVISION[2] = {
           ]}
         ], caption: "After antibiotics, CSF cells, biochemistry and PCR stay informative for some hours; culture yield falls." },
         { type: "table", title: "CSF patterns", head: ["", "Bacterial", "Viral", "Tuberculous", "Cryptococcal"], rows: [
-          ["Opening pressure", "↑", "Normal / ↑", "↑", "<b>Markedly ↑</b>"],
-          ["White cells /µL", "<b>&gt;1,000, neutrophils</b>", "10–500, lymphocytes", "50–500, lymphocytes", "Low–moderate, lymphocytes"],
-          ["CSF:blood glucose", "<b>≤0.4</b>", "Normal", "<b>Very low</b>", "Normal / low"],
-          ["Protein g/L", "<b>&gt;1</b>", "Normal / mild ↑", "<b>1–5</b>", "↑"],
+          ["Opening pressure", "↑", "Normal / ↑", "↑", "Markedly ↑"],
+          ["White cells /µL", "&gt;1,000, neutrophils", "10–500, lymphocytes", "50–500, lymphocytes", "Low–moderate, lymphocytes"],
+          ["CSF:blood glucose", "≤0.4", "Normal", "Very low", "Normal / low"],
+          ["Protein g/L", "&gt;1", "Normal / mild ↑", "1–5", "↑"],
           ["Key test", "Gram, culture, PCR", "Enterovirus, HSV, VZV PCR", "Xpert MTB/RIF Ultra, culture", "CrAg, India ink"]
         ], caption: "Normal: pressure &lt;20 cmH₂O, &lt;5 cells, ratio ≥0.6, protein &lt;0.45 g/L. Early viral can be neutrophilic; partially treated bacterial can look aseptic." }
       ]
@@ -132,7 +132,7 @@ window.REVISION[2] = {
         "1 month–50 years: <b>ceftriaxone/cefotaxime ± vancomycin</b> (where resistant pneumococci occur).",
         "&gt;50 years, immunocompromised, pregnant, alcohol: <b>+ ampicillin/amoxicillin</b> for <i>Listeria</i>.",
         "Healthcare-associated: <b>vancomycin + cefepime, ceftazidime or meropenem</b>; remove infected devices.",
-        "<b>Dexamethasone</b> before or with the first dose, 4 days; benefit mainly in <b>pneumococcal</b> meningitis in high-income settings. Not in neonates; <b>never in cryptococcal</b> meningitis.",
+        "Dexamethasone before or with the first dose, 4 days; benefit mainly in pneumococcal meningitis in high-income settings. Not in neonates; <b>never in cryptococcal</b> meningitis.",
         "TB meningitis: 2 months HRZE + 10 months HR, with corticosteroids. Cryptococcal: liposomal amphotericin + flucytosine, therapeutic LPs, delay ART.",
         "Droplet precautions for the first 24 h; notify public health."
       ],
@@ -159,10 +159,10 @@ window.REVISION[2] = {
     },
     "7": {
       summary: [
-        "Expect improvement within <b>48 h</b>. If not: <b>repeat LP</b> and image. No routine end-of-treatment LP.",
+        "Expect improvement within 48 h. If not: <b>repeat LP</b> and image. No routine end-of-treatment LP.",
         "Imaging for deterioration: hydrocephalus, infarct, venous thrombosis, subdural empyema, abscess. Treat ENT source.",
         "<b>Hearing test for every survivor</b>, early after pneumococcal meningitis (cochlear ossification can prevent an implant).",
-        "Recurrent pneumococcal → look for <b>CSF leak</b>, Ig deficiency, asplenia. Recurrent meningococcal or rare serogroups → <b>complement</b> (CH50, AH50). HIV test in all."
+        "Recurrent pneumococcal → look for CSF leak, Ig deficiency, asplenia. Recurrent meningococcal or rare serogroups → <b>complement</b> (CH50, AH50). HIV test in all."
       ],
       visuals: [
         { type: "timeline", title: "Follow-up", points: [
@@ -177,7 +177,7 @@ window.REVISION[2] = {
       summary: [
         "Vaccines: <b>Hib, PCV, MenC/MenACWY, MenB</b>; Men5CV for the meningitis belt; BCG for TB meningitis in children.",
         "<b>Eculizumab/ravulizumab</b>: MenACWY + MenB, and sometimes antibiotic prophylaxis.",
-        "Meningococcal <b>close contacts</b>: chemoprophylaxis within 24 h: <b>ciprofloxacin</b> single dose, rifampicin 2 days, or <b>ceftriaxone</b> (pregnancy).",
+        "Meningococcal <b>close contacts</b>: chemoprophylaxis within 24 h: ciprofloxacin single dose, rifampicin 2 days, or ceftriaxone (pregnancy).",
         "Hib: rifampicin for households with unvaccinated young children. <b>Pneumococcus: no contact prophylaxis</b>.",
         "Intrapartum prophylaxis prevents early-onset GBS; food safety prevents <i>Listeria</i>; CrAg screening in advanced HIV."
       ],
@@ -190,7 +190,7 @@ window.REVISION[2] = {
         { type: "table", title: "Vaccines", head: ["Vaccine", "Who"], rows: [
           ["Hib conjugate", "All infants (hexavalent)"],
           ["Pneumococcal conjugate", "Infants; adults by age and risk (asplenia, cochlear implant, CSF leak)"],
-          ["MenACWY", "Adolescents; travelers to the belt; <b>Hajj/Umrah</b>; asplenia, complement deficiency or inhibitors"],
+          ["MenACWY", "Adolescents; travelers to the belt; Hajj/Umrah; asplenia, complement deficiency or inhibitors"],
           ["MenB", "Infants in Italy; high-risk groups; outbreaks"],
           ["Men5CV (ACWYX)", "African meningitis belt"],
           ["BCG", "Young children: TB meningitis, miliary TB"]

@@ -4,10 +4,10 @@ window.REVISION[18] = {
   sections: {
     "1": {
       summary: [
-        "<b><i>T. pallidum</i></b>: spirochete, <b>cannot be cultured</b>, not seen on Gram stain.",
-        "<b><i>N. gonorrhoeae</i></b>: intracellular gram-negative diplococci; great at acquiring <b>resistance</b>.",
-        "<b><i>C. trachomatis</i></b>: obligate intracellular; serovars D–K genital, <b>L1–L3 LGV</b>.",
-        "<b><i>M. genitalium</i></b>: <b>no cell wall</b> (β-lactams useless), NAAT only, macrolide resistance.",
+        "<i>T. pallidum</i>: spirochete, <b>cannot be cultured</b>, not seen on Gram stain.",
+        "<b><i>N. gonorrhoeae</i></b>: intracellular gram-negative diplococci; great at acquiring resistance.",
+        "<b><i>C. trachomatis</i></b>: obligate intracellular; serovars D–K genital, L1–L3 LGV.",
+        "<b><i>M. genitalium</i></b>: no cell wall (β-lactams useless), NAAT only, macrolide resistance.",
         "<b><i>T. vaginalis</i></b>: most common curable STI.",
         "HPV: types 6/11 warts; <b>16/18</b> cancers. Mpox: orthopoxvirus (clade IIb 2022)."
       ],
@@ -27,7 +27,7 @@ window.REVISION[18] = {
       summary: [
         "WHO 2020: <b>374 million</b> new curable STIs (trichomoniasis &gt; chlamydia &gt; gonorrhea &gt; syphilis).",
         "Syphilis in pregnancy: &gt;390,000 adverse birth outcomes a year.",
-        "EU/EEA 2023: gonorrhea ~100,000 (<b>+31%</b>), syphilis 41,051 (<b>+13%</b>), chlamydia &gt;230,000.",
+        "EU/EEA 2023: gonorrhea ~100,000 (<b>+31%</b>), syphilis 41,051 (+13%), chlamydia &gt;230,000.",
         "Risk: age 15–24, new partners, MSM, sex work, previous STI, HIV or PrEP, chemsex.",
         "<b>Gonococcal resistance</b>: sporadic ceftriaxone-resistant strains."
       ],
@@ -37,11 +37,6 @@ window.REVISION[18] = {
           { label: "Chlamydia", v: 129 },
           { label: "Gonorrhea", v: 82, tone: "warn" },
           { label: "Syphilis", v: 7.1, tone: "warn" }
-        ]},
-        { type: "stats", items: [
-          { v: "+31%", l: "gonorrhea in EU/EEA, 2023 vs 2022" },
-          { v: "+13%", l: "syphilis in EU/EEA, 2023 vs 2022" },
-          { v: "374 M", l: "new curable STIs, 2020" }
         ]}
       ]
     },
@@ -72,16 +67,16 @@ window.REVISION[18] = {
         "<b>Painless indurated ulcer = syphilis</b> until proven otherwise; painful multiple = herpes.",
         "<b>Rash on palms and soles</b> → secondary syphilis.",
         "Gonorrhea: purulent discharge in men; <b>rectal and pharyngeal mostly silent</b>; DGI (arthritis-dermatitis).",
-        "Chlamydia: mostly silent; LGV: <b>buboes</b>, hemorrhagic <b>proctitis</b> in MSM.",
+        "Chlamydia: mostly silent; LGV: buboes, hemorrhagic <b>proctitis</b> in MSM.",
         "Trichomoniasis: frothy yellow-green discharge, strawberry cervix, pH &gt;4.5.",
         "HPV warts vs <b>condylomata lata</b> (syphilis). Mpox: umbilicated pustules, painful proctitis."
       ],
       visuals: [
         { type: "table", title: "Genital ulcers", head: ["", "Lesion", "Pain", "Nodes"], rows: [
-          ["<b>Syphilis</b>", "Single, <b>indurated</b>, clean", "<b>Painless</b>", "Firm, painless"],
-          ["<b>Herpes</b>", "Multiple vesicles → shallow ulcers", "<b>Painful</b>", "Tender"],
+          ["Syphilis", "Single, indurated, clean", "Painless", "Firm, painless"],
+          ["Herpes", "Multiple vesicles → shallow ulcers", "Painful", "Tender"],
           ["Chancroid", "Deep, ragged, purulent", "Painful", "Tender, suppurate"],
-          ["LGV", "Small, transient", "Painless", "<b>Painful buboes</b>"],
+          ["LGV", "Small, transient", "Painless", "Painful buboes"],
           ["Mpox", "Umbilicated pustules, crusts", "Often painful", "Tender"]
         ], caption: "Clinical picture is unreliable: test every ulcer." },
         { type: "table", title: "Syndromes", head: ["Syndrome", "Causes"], rows: [
@@ -96,9 +91,9 @@ window.REVISION[18] = {
       summary: [
         "Test symptomatic people and partners; screen by risk (women &lt;25, MSM every 3–6 months, <b>all pregnancies</b>: syphilis, HIV, HBV).",
         "<b>One STI → test HIV and syphilis</b>.",
-        "<b>NAAT</b> for gonorrhea, chlamydia, trichomonas, <i>M. genitalium</i>; <b>every exposed site</b>.",
+        "NAAT for gonorrhea, chlamydia, trichomonas, <i>M. genitalium</i>; <b>every exposed site</b>.",
         "Gram stain of urethral pus: intracellular diplococci. <b>Culture + susceptibility</b> if failure.",
-        "Syphilis: <b>treponemal</b> (positive for life) + <b>nontreponemal</b> (RPR/VDRL titer = activity).",
+        "Syphilis: treponemal (positive for life) + <b>nontreponemal</b> (RPR/VDRL titer = activity).",
         "LP if neurologic signs; <b>negative CSF-VDRL doesn't exclude</b>. Ocular/otic = neurosyphilis.",
         "PID is a <b>clinical diagnosis</b>: low threshold to treat."
       ],
@@ -115,8 +110,8 @@ window.REVISION[18] = {
     "6": {
       summary: [
         "Treat the same day; empiric if symptomatic; abstain ≥7 days; treat partners.",
-        "<b>Gonorrhea: ceftriaxone IM</b> (+ doxycycline if chlamydia not excluded). <b>No empiric FQ or tetracyclines</b>.",
-        "<b>Chlamydia: doxycycline 7 days</b> (azithromycin in pregnancy). <b>LGV: 21 days</b>.",
+        "Gonorrhea: ceftriaxone IM (+ doxycycline if chlamydia not excluded). <b>No empiric FQ or tetracyclines</b>.",
+        "<b>Chlamydia: doxycycline 7 days</b> (azithromycin in pregnancy). LGV: 21 days.",
         "<b>Syphilis: benzathine penicillin</b>: 1 dose early, 3 weekly doses late; neurosyphilis IV penicillin 10–14 d.",
         "<b>Pregnancy + allergy → desensitize</b>. Azithromycin no longer for syphilis.",
         "Jarisch–Herxheimer within 24 h: <b>not an allergy</b>.",
@@ -141,7 +136,7 @@ window.REVISION[18] = {
       summary: [
         "Gonorrhea: test of cure (pharyngeal in US, all in Europe); retest at <b>3 months</b>. Chlamydia: TOC only in pregnancy.",
         "Don't use NAAT for TOC too early (dead organism DNA).",
-        "Syphilis: <b>same RPR/VDRL</b> at 6 and 12 months; adequate = <b>fourfold fall</b>. Fourfold rise = failure/reinfection. Serofast ≠ failure.",
+        "Syphilis: <b>same RPR/VDRL</b> at 6 and 12 months; adequate = fourfold fall. Fourfold rise = failure/reinfection. Serofast ≠ failure.",
         "Partners: 60 days (gonorrhea, chlamydia); syphilis by stage; treat early-syphilis partners presumptively."
       ],
       visuals: [
@@ -157,7 +152,7 @@ window.REVISION[18] = {
         "<b>HPV vaccine</b> (9-valent) for all adolescents before sexual debut (Italy 11–12 y).",
         "HBV, HAV, <b>mpox</b> (MVA-BN) vaccines; HIV PrEP; condoms.",
         "4CMenB gives only partial cross-protection against gonorrhea.",
-        "<b>Doxy-PEP</b>: one dose within 72 h after condomless sex; for <b>MSM and transgender women with a bacterial STI in the past year</b>; cuts chlamydia and syphilis much more than gonorrhea; concern: <b>resistance</b>."
+        "Doxy-PEP: one dose within 72 h after condomless sex; for <b>MSM and transgender women with a bacterial STI in the past year</b>; cuts chlamydia and syphilis much more than gonorrhea; concern: resistance."
       ],
       visuals: [
         { type: "bars", title: "Doxy-PEP: reduction in PrEP users", unit: "%", max: 100, rows: [

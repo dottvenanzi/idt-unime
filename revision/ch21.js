@@ -4,12 +4,12 @@ window.REVISION[21] = {
   sections: {
     "1": {
       summary: [
-        "All are <b>enveloped RNA viruses</b>: <b>flaviviruses</b> (dengue, Zika, West Nile, yellow fever, JE), <b>alphavirus</b> (chikungunya), <b>bunyaviruses</b> (Toscana, Oropouche).",
-        "Flavivirus <b>E protein</b> → neutralizing antibodies and <b>cross-reactivity</b>; <b>NS1</b> secreted → diagnostic antigen.",
+        "All are <b>enveloped RNA viruses</b>: flaviviruses (dengue, Zika, West Nile, yellow fever, JE), alphavirus (chikungunya), bunyaviruses (Toscana, Oropouche).",
+        "Flavivirus E protein → neutralizing antibodies and <b>cross-reactivity</b>; NS1 secreted → diagnostic antigen.",
         "Dengue: <b>4 serotypes</b>; lifelong immunity only to the same one.",
         "Chikungunya <b>E1-A226V</b> mutation adapted it to <i>Ae. albopictus</i>.",
-        "<i>Aedes</i> (day biters): dengue, chikungunya, Zika, urban YF. <i>Culex</i> (night): <b>West Nile</b>, JE. <b>Sandflies</b>: Toscana.",
-        "Humans are <b>dead-end hosts</b> for WNV, JEV, Toscana; <b>amplifying hosts</b> for dengue, chikungunya, Zika (a viremic traveller can start a local outbreak)."
+        "<i>Aedes</i> (day biters): dengue, chikungunya, Zika, urban YF. <i>Culex</i> (night): <b>West Nile</b>, JE. Sandflies: Toscana.",
+        "Humans are dead-end hosts for WNV, JEV, Toscana; <b>amplifying hosts</b> for dengue, chikungunya, Zika (a viremic traveller can start a local outbreak)."
       ],
       visuals: [
         { type: "table", title: "Viruses and vectors", head: ["Virus", "Vector", "Reservoir", "Humans"], rows: [
@@ -17,9 +17,9 @@ window.REVISION[21] = {
           ["Chikungunya", "<i>Aedes</i>", "Humans", "Amplifying"],
           ["Zika", "<i>Aedes</i> (+ sexual, vertical)", "Humans", "Amplifying"],
           ["Yellow fever", "<i>Aedes</i>, <i>Haemagogus</i>", "Primates", "Amplifying (urban)"],
-          ["West Nile", "<i>Culex pipiens</i>", "<b>Birds</b>", "<b>Dead-end</b>"],
+          ["West Nile", "<i>Culex pipiens</i>", "Birds", "Dead-end"],
           ["Japanese encephalitis", "<i>Culex</i> (rice fields)", "Pigs, wading birds", "Dead-end"],
-          ["Toscana", "<b>Sandflies</b>", "Unclear", "Dead-end"],
+          ["Toscana", "Sandflies", "Unclear", "Dead-end"],
           ["Oropouche", "Biting midges", "Sloths, primates", "Amplifying"]
         ]},
         { type: "compare", title: "When they bite", cols: [
@@ -30,12 +30,12 @@ window.REVISION[21] = {
     },
     "2": {
       summary: [
-        "<b>Dengue</b> = most common arbovirus: ~390 million infections/year; <b>2024 record &gt;14 million cases</b>.",
+        "Dengue = most common arbovirus: ~390 million infections/year; <b>2024 record &gt;14 million cases</b>.",
         "Yellow fever: Africa and South America, <b>not Asia</b>. JE: rural Asia, children.",
         "Drivers: climate change, urbanization, travel; <i>Ae. albopictus</i> established in Italy.",
-        "<b>Italy 2025</b>: chikungunya 384 autochthonous; <b>West Nile 779 local cases, 72 deaths</b> (Lazio, Campania); Toscana 113; dengue mostly imported.",
+        "Italy 2025: chikungunya 384 autochthonous; <b>West Nile 779 local cases, 72 deaths</b> (Lazio, Campania); Toscana 113; dengue mostly imported.",
         "First temperate-country chikungunya outbreak: <b>Italy 2007</b>.",
-        "Risk season in Italy: <b>June–November</b>. Febrile traveller: <b>exclude malaria first</b>."
+        "Risk season in Italy: June–November. Febrile traveller: <b>exclude malaria first</b>."
       ],
       visuals: [
         { type: "bars", title: "Italy 2025: locally acquired cases", max: 779, rows: [
@@ -43,22 +43,17 @@ window.REVISION[21] = {
           { label: "Chikungunya", v: 384, t: "384" },
           { label: "Toscana virus", v: 112, t: "112" },
           { label: "Dengue", v: 4, t: "4 (213 imported)" }
-        ]},
-        { type: "stats", items: [
-          { v: "&gt;14 M", l: "dengue cases reported, 2024" },
-          { v: "Jun–Nov", l: "local transmission season in Italy" },
-          { v: "2007", l: "first chikungunya outbreak in Italy" }
         ]}
       ]
     },
     "3": {
       summary: [
-        "Bite → skin dendritic cells → lymph nodes → <b>viremia</b> → organ by <b>tropism</b>.",
-        "Dengue: <b>antibody-dependent enhancement</b> in a <b>second, different serotype</b> → more virus, cytokines.",
-        "<b>Plasma leakage</b> (NS1, cytokines damage glycocalyx): transient 24–48 h, <b>around defervescence</b>.",
+        "Bite → skin dendritic cells → lymph nodes → <b>viremia</b> → organ by tropism.",
+        "Dengue: <b>antibody-dependent enhancement</b> in a second, different serotype → more virus, cytokines.",
+        "Plasma leakage (NS1, cytokines damage glycocalyx): transient 24–48 h, <b>around defervescence</b>.",
         "Chikungunya: virus persists in synovial macrophages → <b>chronic arthritis</b>.",
         "Zika: fetal <b>neural progenitors</b> → microcephaly; persists in semen.",
-        "West Nile, JE: neurons incl. <b>anterior horn</b> → flaccid paralysis. Yellow fever: <b>midzonal hepatic necrosis</b> (Councilman bodies)."
+        "West Nile, JE: neurons incl. anterior horn → flaccid paralysis. Yellow fever: <b>midzonal hepatic necrosis</b> (Councilman bodies)."
       ],
       visuals: [
         { type: "flow", title: "Why secondary dengue is more dangerous", steps: [
@@ -78,13 +73,13 @@ window.REVISION[21] = {
     },
     "4": {
       summary: [
-        "<b>Dengue</b>: fever, <b>retro-orbital pain</b>, myalgia, rash, leukopenia, thrombocytopenia.",
+        "Dengue: fever, <b>retro-orbital pain</b>, myalgia, rash, leukopenia, thrombocytopenia.",
         "Phases: <b>febrile → critical (around defervescence, 24–48 h) → recovery</b>.",
-        "<b>Warning signs</b>: abdominal pain, persistent vomiting, fluid accumulation, mucosal bleeding, lethargy, liver &gt;2 cm, <b>rising haematocrit + falling platelets</b>.",
+        "Warning signs: abdominal pain, persistent vomiting, fluid accumulation, mucosal bleeding, lethargy, liver &gt;2 cm, <b>rising haematocrit + falling platelets</b>.",
         "Shock may start with <b>normal BP</b>: narrow pulse pressure, tachycardia.",
-        "<b>Chikungunya</b>: sudden high fever + <b>disabling symmetric polyarthralgia</b>; chronic in 30–60%.",
-        "<b>Zika</b>: mild, itchy rash, <b>conjunctivitis</b>; congenital syndrome, GBS.",
-        "<b>West Nile</b>: 80% silent; &lt;1% neuroinvasive (elderly, immunocompromised). Yellow fever: Faget sign, toxic phase. <b>Toscana</b>: summer meningitis in central Italy."
+        "Chikungunya: sudden high fever + <b>disabling symmetric polyarthralgia</b>; chronic in 30–60%.",
+        "Zika: mild, itchy rash, <b>conjunctivitis</b>; congenital syndrome, GBS.",
+        "<b>West Nile</b>: 80% silent; &lt;1% neuroinvasive (elderly, immunocompromised). Yellow fever: Faget sign, toxic phase. Toscana: summer meningitis in central Italy."
       ],
       visuals: [
         { type: "timeline", title: "Dengue: three phases", points: [
@@ -97,19 +92,19 @@ window.REVISION[21] = {
         ]},
         { type: "table", title: "Febrile traveller", head: ["", "Dengue", "Chikungunya", "Zika", "Malaria"], rows: [
           ["Fever", "High", "Very high", "Low / absent", "High"],
-          ["Joint pain", "Moderate", "<b>Disabling</b>", "Mild", "No"],
-          ["Rash", "Common", "Common", "<b>Itchy</b>", "Rare"],
-          ["Conjunctivitis", "Rare", "Rare", "<b>Common</b>", "No"],
-          ["Platelets", "<b>Very low</b>", "Mildly low", "Normal", "Low"],
+          ["Joint pain", "Moderate", "Disabling", "Mild", "No"],
+          ["Rash", "Common", "Common", "Itchy", "Rare"],
+          ["Conjunctivitis", "Rare", "Rare", "Common", "No"],
+          ["Platelets", "Very low", "Mildly low", "Normal", "Low"],
           ["Key risk", "Leakage", "Chronic arthritis", "Pregnancy", "Death if missed"]
         ]}
       ]
     },
     "5": {
       summary: [
-        "Suspect: fever after tropics (after <b>malaria</b>), fever + rash/arthralgia in Italian summer, <b>summer meningitis/encephalitis</b> (WNV, Toscana).",
-        "<b>First week: RT-PCR</b> (+ <b>NS1</b> for dengue); <b>from day 4–5: IgM</b>.",
-        "Flavivirus serology <b>cross-reacts</b> (incl. after vaccines) → confirm with <b>PRNT</b>.",
+        "Suspect: fever after tropics (after malaria), fever + rash/arthralgia in Italian summer, <b>summer meningitis/encephalitis</b> (WNV, Toscana).",
+        "<b>First week: RT-PCR</b> (+ NS1 for dengue); from day 4–5: IgM.",
+        "Flavivirus serology <b>cross-reacts</b> (incl. after vaccines) → confirm with PRNT.",
         "<b>CSF IgM diagnoses WNV/JE neuroinvasive disease</b>.",
         "Dengue: leukopenia, thrombocytopenia, <b>haematocrit ≥20% rise</b>, tourniquet test.",
         "Notify: a viremic case in summer triggers <b>vector control</b> around the home."
@@ -127,9 +122,9 @@ window.REVISION[21] = {
     "6": {
       summary: [
         "<b>No antivirals</b>: supportive care.",
-        "<b>Paracetamol</b>; <b>no NSAIDs or aspirin</b> (until dengue excluded). <b>No paracetamol in yellow fever</b> liver failure.",
+        "Paracetamol; no NSAIDs or aspirin (until dengue excluded). <b>No paracetamol in yellow fever</b> liver failure.",
         "<b>No corticosteroids, no prophylactic platelets</b>; crystalloids not colloids.",
-        "Dengue groups: <b>A home</b> (oral fluids), <b>B hospital</b> (warning signs, comorbidities), <b>C emergency</b> (severe).",
+        "Dengue groups: A home (oral fluids), B hospital (warning signs, comorbidities), <b>C emergency</b> (severe).",
         "Fluids to keep perfusion; <b>reduce as leakage ends</b> (overload in recovery). Falling haematocrit + instability → bleeding → transfuse.",
         "Chronic chikungunya arthritis: NSAIDs, short steroids, <b>methotrexate</b>."
       ],
@@ -167,7 +162,7 @@ window.REVISION[21] = {
       summary: [
         "Bite prevention: <b>DEET</b>, icaridin, IR3535; long clothes; permethrin; screens. <i>Aedes</i> by day; <i>Culex</i>, sandflies at night.",
         "Vector control: <b>empty standing water</b>, larvicides; <i>Wolbachia</i> reduces dengue.",
-        "Vaccines: <b>yellow fever</b> (live, one dose for life), <b>JE</b> (inactivated, 2 doses), <b>dengue TAK-003</b> (live, from age 4), <b>chikungunya</b> (VLP Vimkunya; live Ixchiq restricted).",
+        "Vaccines: yellow fever (live, one dose for life), JE (inactivated, 2 doses), <b>dengue TAK-003</b> (live, from age 4), chikungunya (VLP Vimkunya; live Ixchiq restricted).",
         "<b>Dengvaxia only for seropositive</b> people.",
         "Yellow fever vaccine contraindicated: infants &lt;6 months, thymus disease, severe immunosuppression.",
         "No vaccine for Zika, West Nile, Toscana, Oropouche."
@@ -177,7 +172,7 @@ window.REVISION[21] = {
           ["Yellow fever 17D", "Live", "One dose for life; not in severe immunosuppression"],
           ["Japanese encephalitis", "Inactivated", "2 doses; rural Asia travellers"],
           ["Dengue TAK-003", "Live, tetravalent", "EU from age 4, 2 doses"],
-          ["Dengue CYD-TDV", "Live", "<b>Only if previous dengue</b>"],
+          ["Dengue CYD-TDV", "Live", "Only if previous dengue"],
           ["Chikungunya VLP", "Non-live", "Single dose from 12 y"],
           ["Zika, WNV, Toscana, Oropouche", "—", "None"]
         ]},

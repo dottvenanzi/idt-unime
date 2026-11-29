@@ -5,18 +5,13 @@ window.REVISION[4] = {
   sections: {
     "1": {
       summary: [
-        "In about <b>half</b> of hospitalized patients <b>no pathogen is found</b>, even with extensive testing.",
+        "In about half of hospitalized patients <b>no pathogen is found</b>, even with extensive testing.",
         "<b><i>S. pneumoniae</i></b> is the most common bacterial cause.",
-        "<b>Atypical bacteria</b> (<i>Mycoplasma</i>, <i>Chlamydia</i>, <i>Legionella</i>) are not seen on Gram stain and are <b>not covered by β-lactams</b>.",
+        "Atypical bacteria (<i>Mycoplasma</i>, <i>Chlamydia</i>, <i>Legionella</i>) are not seen on Gram stain and are <b>not covered by β-lactams</b>.",
         "<b>Respiratory viruses</b> are found in about a quarter to a third of cases and can be followed by bacterial superinfection.",
-        "<i>S. aureus</i> (including CA-MRSA) typically follows <b>influenza</b> and causes <b>necrotizing/cavitary</b> pneumonia."
+        "<i>S. aureus</i> (including CA-MRSA) typically follows influenza and causes <b>necrotizing/cavitary</b> pneumonia."
       ],
       visuals: [
-        { type: "stats", items: [
-          { v: "≈ 1/2", l: "hospitalized CAP with no pathogen identified" },
-          { v: "1/4 – 1/3", l: "cases with a respiratory virus" },
-          { v: "#1", l: "<i>S. pneumoniae</i>: most common bacterial cause" }
-        ]},
         { type: "cards", title: "Pathogen groups and the clue that points to each", items: [
           { h: "Typical bacteria", p: "<i>S. pneumoniae</i>, <i>H. influenzae</i>, <i>M. catarrhalis</i>", tag: "COPD, smokers" },
           { h: "Atypical bacteria", p: "<i>Mycoplasma</i>, <i>Chlamydia pneumoniae</i>, <i>Legionella</i>", tag: "No β-lactam cover" },
@@ -34,9 +29,9 @@ window.REVISION[4] = {
     },
     "2": {
       summary: [
-        "CAP is acquired <b>outside the hospital</b>. Pneumonia starting <b>≥48 h after admission</b> is HAP, with more resistant gram-negatives and MRSA.",
+        "CAP is acquired outside the hospital. Pneumonia starting <b>≥48 h after admission</b> is HAP, with more resistant gram-negatives and MRSA.",
         "A leading cause of hospitalization and death from infection; incidence and mortality <b>rise with age</b>.",
-        "Viral CAP peaks in <b>winter</b>; <i>Legionella</i> in <b>summer</b> and in water-related <b>outbreaks</b>."
+        "Viral CAP peaks in winter; <i>Legionella</i> in summer and in water-related <b>outbreaks</b>."
       ],
       visuals: [
         { type: "timeline", title: "Where the pneumonia started decides the category", points: [
@@ -52,9 +47,9 @@ window.REVISION[4] = {
     },
     "3": {
       summary: [
-        "Defenses: <b>cough reflex</b>, <b>mucociliary clearance</b>, secretory IgA, <b>alveolar macrophages</b>.",
+        "Defenses: cough reflex, <b>mucociliary clearance</b>, secretory IgA, alveolar macrophages.",
         "<b>Microaspiration</b> of oropharyngeal flora is the most common route; inhalation and hematogenous spread are the others.",
-        "The inflammatory exudate filling the alveoli produces the <b>consolidation</b> on imaging and the <b>systemic signs</b>.",
+        "The inflammatory exudate filling the alveoli produces the consolidation on imaging and the <b>systemic signs</b>.",
         "Severe CAP = uncontrolled host response: <b>sepsis, septic shock, ARDS</b>."
       ],
       visuals: [
@@ -79,7 +74,7 @@ window.REVISION[4] = {
       summary: [
         "Compatible syndrome: <b>fever, dyspnea, cough, sputum</b>; also pleuritic pain, chills, myalgias.",
         "Over the consolidation: <b>crackles, bronchial breath sounds, dullness, increased fremitus, egophony</b>.",
-        "<b>Older adults</b> may present with confusion, falls or functional decline, sometimes <b>without fever</b>.",
+        "Older adults may present with confusion, falls or functional decline, sometimes <b>without fever</b>.",
         "\"Typical\" vs \"atypical\" presentations <b>overlap too much</b> to predict the pathogen."
       ],
       visuals: [
@@ -96,10 +91,10 @@ window.REVISION[4] = {
     },
     "5": {
       summary: [
-        "Diagnosis = <b>opacity on chest imaging</b> + <b>compatible clinical syndrome</b>. Imaging cannot tell the pathogen.",
-        "Next step: <b>severity and site of care</b>. Clinical judgment, supported by <b>PSI (preferred)</b> or CURB-65.",
+        "Diagnosis = opacity on chest imaging + <b>compatible clinical syndrome</b>. Imaging cannot tell the pathogen.",
+        "Next step: <b>severity and site of care</b>. Clinical judgment, supported by PSI (preferred) or CURB-65.",
         "New <b>SpO₂ &lt;92% on room air</b> (no underlying lung disease) supports admission.",
-        "ICU: <b>1 major</b> criterion (mechanical ventilation or vasopressors) or <b>≥3 minor</b> criteria.",
+        "ICU: 1 major criterion (mechanical ventilation or vasopressors) or <b>≥3 minor</b> criteria.",
         "Microbiological testing is <b>tiered by severity</b>: almost none for outpatients, cultures and antigens on the ward and in the ICU.",
         "<b>Cavitation</b> → also test for TB (airborne isolation), fungi, <i>Nocardia</i>."
       ],
@@ -142,10 +137,10 @@ window.REVISION[4] = {
       summary: [
         "Outpatient therapy targets <b><i>S. pneumoniae</i>, <i>H. influenzae</i> and atypicals</b>.",
         "<b>Comorbidities or recent antibiotics</b> → broaden to some gram-negatives and MSSA.",
-        "Hospitalized: <b>β-lactam + macrolide</b> or a <b>respiratory fluoroquinolone</b>; β-lactams alone miss atypicals.",
-        "Add <b>anti-MRSA</b> or <b>antipseudomonal</b> drugs only with risk factors; <b>oseltamivir</b> for influenza.",
-        "At least <b>5 days</b> and until <b>clinically stable</b>; switch IV → oral when stable.",
-        "<b>Hydrocortisone</b> in selected <b>severe</b> CAP; not in non-severe CAP or influenza."
+        "Hospitalized: β-lactam + macrolide or a <b>respiratory fluoroquinolone</b>; β-lactams alone miss atypicals.",
+        "Add anti-MRSA or <b>antipseudomonal</b> drugs only with risk factors; oseltamivir for influenza.",
+        "At least 5 days and until <b>clinically stable</b>; switch IV → oral when stable.",
+        "<b>Hydrocortisone</b> in selected severe CAP; not in non-severe CAP or influenza."
       ],
       visuals: [
         { type: "ladder", title: "Empiric regimens by setting (adapt to local resistance)", steps: [

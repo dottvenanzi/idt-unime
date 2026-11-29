@@ -4,11 +4,11 @@ window.REVISION[15] = {
   sections: {
     "1": {
       summary: [
-        "Eight human herpesviruses: enveloped <b>dsDNA</b>, all establish <b>lifelong latency</b> and can reactivate.",
+        "Eight human herpesviruses: enveloped dsDNA, all establish <b>lifelong latency</b> and can reactivate.",
         "Envelope = fragile: spread needs <b>close contact</b> (VZV also airborne).",
-        "<b>Alpha</b> (HSV-1, HSV-2, VZV): latent in <b>sensory ganglia</b>, vesicles.",
-        "<b>Beta</b> (CMV, HHV-6, HHV-7): latent in myeloid / lymphoid cells; CMV gives <b>\"owl's eye\" inclusions</b>.",
-        "<b>Gamma</b> (EBV, HHV-8): latent in <b>B cells</b>, <b>oncogenic</b>.",
+        "Alpha (HSV-1, HSV-2, VZV): latent in <b>sensory ganglia</b>, vesicles.",
+        "Beta (CMV, HHV-6, HHV-7): latent in myeloid / lymphoid cells; CMV gives <b>\"owl's eye\" inclusions</b>.",
+        "Gamma (EBV, HHV-8): latent in B cells, <b>oncogenic</b>.",
         "Most antivirals target the <b>viral DNA polymerase</b> (not letermovir, maribavir)."
       ],
       visuals: [
@@ -21,12 +21,12 @@ window.REVISION[15] = {
     },
     "2": {
       summary: [
-        "HSV-1: ~2/3 of people &lt;50; growing share of <b>genital</b> first episodes. HSV-2: sexual, mostly during <b>asymptomatic shedding</b>; triples HIV risk.",
+        "HSV-1: ~2/3 of people &lt;50; growing share of genital first episodes. HSV-2: sexual, mostly during <b>asymptomatic shedding</b>; triples HIV risk.",
         "VZV: airborne; zoster lifetime risk <b>~1 in 3</b>, rising with age.",
         "EBV: saliva, ~90% of adults. CMV: saliva, <b>children's urine</b>, breast milk, transplacental, transplant; congenital in ~0.6% of births.",
         "HHV-8: intermediate prevalence in the <b>Mediterranean</b> (Italy).",
         "At risk: neonates, pregnancy, <b>impaired cell-mediated immunity</b>.",
-        "CMV transplant risk: <b>SOT D+/R−</b>; <b>HSCT R+</b>."
+        "CMV transplant risk: <b>SOT D+/R−</b>; HSCT R+."
       ],
       visuals: [
         { type: "bars", title: "Adults infected (approx.)", unit: "%", max: 100, rows: [
@@ -43,11 +43,11 @@ window.REVISION[15] = {
     },
     "3": {
       summary: [
-        "Cycle: primary infection → spread to latency site (<b>retrograde along axons</b> for alpha) → latency kept by <b>CD8 T cells</b> → reactivation.",
+        "Cycle: primary infection → spread to latency site (<b>retrograde along axons</b> for alpha) → latency kept by CD8 T cells → reactivation.",
         "HSV encephalitis: <b>temporal and orbitofrontal</b> hemorrhagic necrosis.",
         "Neonatal HSV: highest risk with <b>primary maternal infection near term</b>.",
         "VZV: two viremias, incubation <b>10–21 days</b>; zoster inflames ganglion → pain, PHN.",
-        "EBV infects B cells via <b>CD21</b>; symptoms come from the <b>CD8 response</b> (atypical lymphocytes); PTLD if T-cell control fails.",
+        "EBV infects B cells via CD21; symptoms come from the <b>CD8 response</b> (atypical lymphocytes); PTLD if T-cell control fails.",
         "CMV: direct damage + <b>indirect effects</b> on transplant. HHV-8: angiogenesis → Kaposi."
       ],
       visuals: [
@@ -69,11 +69,11 @@ window.REVISION[15] = {
     "4": {
       summary: [
         "HSV: grouped vesicles on red base; genital first episode severe; keratitis (dendritic); <b>encephalitis</b> (behavior change, seizures, ~70% mortality untreated); neonatal forms.",
-        "Varicella: centripetal rash, <b>all stages at once</b>; contagious until all crusted. Adults/pregnancy: <b>pneumonia</b>.",
-        "Zoster: dermatomal, <b>doesn't cross midline</b>; <b>Hutchinson sign</b> → eye; Ramsay Hunt → facial palsy; <b>PHN</b> most common complication.",
-        "EBV: fever, exudative pharyngitis, <b>posterior cervical nodes</b>, splenomegaly; <b>amoxicillin rash</b>; splenic rupture.",
-        "CMV: mono-like (heterophile negative), transplant disease, <b>retinitis in AIDS</b>, congenital (calcifications, <b>hearing loss</b>).",
-        "HHV-6B: <b>exanthema subitum</b> (rash as fever falls). HHV-8: <b>Kaposi sarcoma</b> (classic in older Mediterranean men)."
+        "Varicella: centripetal rash, <b>all stages at once</b>; contagious until all crusted. Adults/pregnancy: pneumonia.",
+        "Zoster: dermatomal, <b>doesn't cross midline</b>; Hutchinson sign → eye; Ramsay Hunt → facial palsy; PHN most common complication.",
+        "EBV: fever, exudative pharyngitis, <b>posterior cervical nodes</b>, splenomegaly; amoxicillin rash; splenic rupture.",
+        "CMV: mono-like (heterophile negative), transplant disease, <b>retinitis in AIDS</b>, congenital (calcifications, hearing loss).",
+        "HHV-6B: <b>exanthema subitum</b> (rash as fever falls). HHV-8: Kaposi sarcoma (classic in older Mediterranean men)."
       ],
       visuals: [
         { type: "compare", title: "Varicella vs zoster", cols: [
@@ -100,10 +100,10 @@ window.REVISION[15] = {
       summary: [
         "Vesicle / ulcer: <b>PCR of unroofed lesion</b>. Tzanck smear can't tell HSV from VZV.",
         "HSV serology: type-specific IgG only; <b>IgM useless</b>; low-positive HSV-2 needs confirmation; no general screening.",
-        "HSV encephalitis: <b>CSF PCR</b>; may be <b>negative in first 72 h → repeat</b>. MRI temporal lobe.",
+        "HSV encephalitis: CSF PCR; may be <b>negative in first 72 h → repeat</b>. MRI temporal lobe.",
         "EBV: <b>Monospot</b> + atypical lymphocytes &gt;10%; negative early and in children &lt;4 → EBV serology.",
-        "CMV in transplant: <b>quantitative PCR (IU/mL)</b>, same assay; <b>GI disease may have negative blood PCR → biopsy</b>.",
-        "Pregnancy: CMV IgG/IgM + <b>avidity</b>. Newborn: <b>urine/saliva PCR within 21 days</b>."
+        "CMV in transplant: quantitative PCR (IU/mL), same assay; <b>GI disease may have negative blood PCR → biopsy</b>.",
+        "Pregnancy: CMV IgG/IgM + avidity. Newborn: <b>urine/saliva PCR within 21 days</b>."
       ],
       visuals: [
         { type: "table", title: "Test of choice", head: ["Question", "Test"], rows: [
@@ -112,14 +112,14 @@ window.REVISION[15] = {
           ["Mononucleosis", "Heterophile test + blood film"],
           ["CMV after transplant", "Quantitative PCR in blood"],
           ["Tissue-invasive CMV", "Biopsy, histology"],
-          ["Primary CMV in pregnancy", "IgG, IgM, <b>low avidity</b>"],
+          ["Primary CMV in pregnancy", "IgG, IgM, low avidity"],
           ["Congenital CMV", "Urine / saliva PCR ≤21 days"],
           ["Kaposi sarcoma", "Biopsy, HHV-8 LANA"]
         ]},
         { type: "table", title: "Reading EBV serology", head: ["Pattern", "VCA IgM", "VCA IgG", "EBNA IgG"], rows: [
           ["Never infected", "−", "−", "−"],
-          ["<b>Acute infection</b>", "<b>+</b>", "+", "<b>−</b>"],
-          ["Past infection", "−", "+", "<b>+</b>"]
+          ["Acute infection", "+", "+", "−"],
+          ["Past infection", "−", "+", "+"]
         ]}
       ]
     },
@@ -127,7 +127,7 @@ window.REVISION[15] = {
       summary: [
         "<b>Acyclovir/valacyclovir/famciclovir</b>: need viral TK; HSV, VZV; kidneys.",
         "<b>Brivudine + 5-FU/capecitabine can kill</b> (DPD inhibition).",
-        "<b>Ganciclovir/valganciclovir</b>: CMV; <b>neutropenia</b>. <b>Foscarnet, cidofovir</b>: <b>kidneys</b>. Letermovir: CMV <b>prophylaxis only</b>, no HSV/VZV activity.",
+        "<b>Ganciclovir/valganciclovir</b>: CMV; neutropenia. Foscarnet, cidofovir: kidneys. Letermovir: CMV prophylaxis only, no HSV/VZV activity.",
         "HSV encephalitis: <b>IV acyclovir immediately</b>, 14–21 days. Genital herpes: treat all first episodes; episodic or suppressive.",
         "Zoster: antivirals <b>within 72 h</b>; IV if disseminated, CNS, ophthalmic.",
         "EBV: <b>no antivirals</b>; steroids only for airway obstruction, hemolysis.",
@@ -136,10 +136,10 @@ window.REVISION[15] = {
       visuals: [
         { type: "table", title: "Antivirals", head: ["Drug", "Use", "Watch out"], rows: [
           ["Acyclovir, valacyclovir, famciclovir", "HSV, VZV", "Crystal nephropathy"],
-          ["Brivudine", "Zoster", "<b>Fatal with fluoropyrimidines</b>"],
-          ["Ganciclovir, valganciclovir", "CMV", "<b>Neutropenia</b>"],
-          ["Foscarnet", "Resistant CMV / HSV", "<b>Kidneys</b>, electrolytes"],
-          ["Cidofovir", "Resistant CMV / HSV", "<b>Kidneys</b>"],
+          ["Brivudine", "Zoster", "Fatal with fluoropyrimidines"],
+          ["Ganciclovir, valganciclovir", "CMV", "Neutropenia"],
+          ["Foscarnet", "Resistant CMV / HSV", "Kidneys, electrolytes"],
+          ["Cidofovir", "Resistant CMV / HSV", "Kidneys"],
           ["Letermovir", "CMV prophylaxis", "No HSV/VZV cover"],
           ["Maribavir", "Refractory CMV", "Antagonizes ganciclovir"]
         ]},
@@ -172,11 +172,11 @@ window.REVISION[15] = {
     "8": {
       summary: [
         "<b>Varicella vaccine</b>: live, 2 doses (MMRV in Italy); not in pregnancy or severe immunosuppression.",
-        "<b>Recombinant zoster vaccine</b>: <b>non-live</b>, 2 doses; usable in <b>immunocompromised</b>; Italy: 65 y and at-risk from 18 y.",
+        "<b>Recombinant zoster vaccine</b>: non-live, 2 doses; usable in immunocompromised; Italy: 65 y and at-risk from 18 y.",
         "No vaccine for HSV, CMV, EBV, HHV-8.",
-        "Varicella exposure: <b>vaccine within 3–5 days</b> (immunocompetent); <b>VZIG within 10 days</b> (immunocompromised, pregnant, at-risk newborns).",
+        "Varicella exposure: <b>vaccine within 3–5 days</b> (immunocompetent); VZIG within 10 days (immunocompromised, pregnant, at-risk newborns).",
         "Airborne + contact precautions for varicella and disseminated zoster.",
-        "CMV: universal prophylaxis or pre-emptive therapy in SOT; <b>letermovir</b> in R+ HSCT. Congenital CMV: <b>hygiene</b>; valacyclovir for first-trimester primary infection."
+        "CMV: universal prophylaxis or pre-emptive therapy in SOT; <b>letermovir</b> in R+ HSCT. Congenital CMV: hygiene; valacyclovir for first-trimester primary infection."
       ],
       visuals: [
         { type: "compare", title: "Varicella vs zoster vaccines", cols: [

@@ -5,10 +5,10 @@ window.REVISION[14] = {
   sections: {
     "1": {
       summary: [
-        "Protozoa of the genus <b><i>Plasmodium</i></b>, transmitted by the <b>female <i>Anopheles</i></b> mosquito, mostly <b>dusk to dawn</b>.",
+        "Protozoa of the genus <i>Plasmodium</i>, transmitted by the <b>female <i>Anopheles</i></b> mosquito, mostly dusk to dawn.",
         "<b><i>P. falciparum</i></b> causes almost all severe disease and deaths; it invades red cells of any age.",
-        "<b><i>P. vivax</i> and <i>P. ovale</i></b> leave dormant liver <b>hypnozoites</b> → relapses.",
-        "<b>Liver stage</b> = asymptomatic, accounts for the incubation. <b>Blood stage</b> = symptoms. <b>Gametocytes</b> = transmission."
+        "<b><i>P. vivax</i> and <i>P. ovale</i></b> leave dormant liver hypnozoites → relapses.",
+        "<b>Liver stage</b> = asymptomatic, accounts for the incubation. Blood stage = symptoms. Gametocytes = transmission."
       ],
       visuals: [
         { type: "lifecycle" },
@@ -23,17 +23,16 @@ window.REVISION[14] = {
     },
     "2": {
       summary: [
-        "Most cases and deaths: <b>sub-Saharan Africa</b>, <b>children under 5</b> and <b>pregnant women</b>.",
+        "Most cases and deaths: <b>sub-Saharan Africa</b>, children under 5 and pregnant women.",
         "Repeated infection gives <b>partial immunity</b>: adults in endemic areas have mild or no symptoms.",
         "<b>Travelers</b> have no immunity and are at very high risk of severe falciparum malaria.",
-        "In Italy: <b>imported malaria</b>, especially migrants <b>visiting friends and relatives</b> who skip prophylaxis.",
+        "In Italy: imported malaria, especially migrants <b>visiting friends and relatives</b> who skip prophylaxis.",
         "Partial immunity or inadequate prophylaxis can <b>prolong the incubation</b>."
       ],
       visuals: [
         { type: "stats", items: [
           { v: "≈ 250 M", l: "cases per year (WHO estimate)" },
-          { v: "≈ 600,000", l: "deaths per year" },
-          { v: "< 5 y", l: "children carry most severe disease" }
+          { v: "≈ 600,000", l: "deaths per year" }
         ]},
         { type: "compare", title: "Who gets severe disease", cols: [
           { h: "Living in an endemic area", items: ["Partial immunity after repeated infections", "Adults: mild or no symptoms", "Young children and pregnant women most at risk"] },
@@ -46,10 +45,10 @@ window.REVISION[14] = {
     },
     "3": {
       summary: [
-        "<b>Fever</b>: schizont rupture releases parasite products → cytokines (TNF). Periodicity is <b>not reliable</b> for diagnosis.",
-        "<b>Cytoadherence</b> (<i>P. falciparum</i>): PfEMP1 on red-cell knobs binds endothelium → <b>sequestration</b> in brain, kidney, lung, gut, placenta.",
+        "Fever: schizont rupture releases parasite products → cytokines (TNF). Periodicity is <b>not reliable</b> for diagnosis.",
+        "<b>Cytoadherence</b> (<i>P. falciparum</i>): PfEMP1 on red-cell knobs binds endothelium → sequestration in brain, kidney, lung, gut, placenta.",
         "Sequestered parasites escape the spleen, so the <b>peripheral smear can underestimate</b> the parasite burden.",
-        "<b>Anemia</b>: destruction of infected and uninfected cells, splenic clearance, low marrow output. Massive hemolysis → <b>blackwater fever</b>.",
+        "Anemia: destruction of infected and uninfected cells, splenic clearance, low marrow output. Massive hemolysis → <b>blackwater fever</b>.",
         "<b>Hypoglycemia</b>: parasite consumption, impaired gluconeogenesis, insulin release with quinine."
       ],
       visuals: [
@@ -69,8 +68,8 @@ window.REVISION[14] = {
     },
     "4": {
       summary: [
-        "Incubation of <i>P. falciparum</i>: <b>12–14 days</b> (range 7–30). <i>Vivax</i>/<i>ovale</i> can present <b>weeks to months</b> later.",
-        "Symptoms are <b>nonspecific</b>: fever with chills and sweats, headache, myalgias, GI symptoms. The <b>travel history</b> is the key.",
+        "Incubation of <i>P. falciparum</i>: 12–14 days (range 7–30). <i>Vivax</i>/<i>ovale</i> can present <b>weeks to months</b> later.",
+        "Symptoms are nonspecific: fever with chills and sweats, headache, myalgias, GI symptoms. The <b>travel history</b> is the key.",
         "Labs: <b>thrombocytopenia</b>, anemia, raised bilirubin and transaminases. Splenomegaly is common.",
         "<b>Uncomplicated</b>: can swallow, positive test, parasitemia &lt;4%, no severe features.",
         "<b>Severe malaria</b> = organ dysfunction and/or hyperparasitemia (≥4–10%). It needs immediate treatment."
@@ -99,7 +98,7 @@ window.REVISION[14] = {
         "Suspect malaria with <b>fever ≥37.5 °C + residence in or travel to an endemic area</b>, even weeks to months after return.",
         "Definitive diagnosis = compatible symptoms <b>+ positive test</b>. Confirm parasites whenever possible.",
         "<b>Microscopy</b> is the standard: thick smear detects, thin smear identifies the species and counts parasitemia.",
-        "<b>RDTs</b> (HRP2, pLDH, aldolase): 15–20 min, easy, but <b>no quantification</b>. HRP2 tests miss <i>pfhrp2/3</i>-deleted parasites (Peruvian Amazon, Eritrea).",
+        "RDTs (HRP2, pLDH, aldolase): 15–20 min, easy, but <b>no quantification</b>. HRP2 tests miss <i>pfhrp2/3</i>-deleted parasites (Peruvian Amazon, Eritrea).",
         "Negative but still suspected → <b>repeat daily for two more days</b>. PCR is mainly for reference labs and research."
       ],
       visuals: [
@@ -114,7 +113,7 @@ window.REVISION[14] = {
         { type: "table", title: "Microscopy vs RDT", head: ["", "Microscopy", "RDT"], rows: [
           ["Role", "Standard tool", "When quality microscopy is not available"],
           ["Species", "Yes", "Limited, depends on the test"],
-          ["Parasitemia", "<b>Yes</b>", "<b>No</b>"],
+          ["Parasitemia", "Yes", "No"],
           ["Speed / skill", "Slower; trained staff", "15–20 min; easy"],
           ["Pitfall", "Misses very low parasitemia (&lt;5–10/µL)", "False negatives with <i>pfhrp2/3</i> deletions"]
         ]},
@@ -126,11 +125,11 @@ window.REVISION[14] = {
     },
     "6": {
       summary: [
-        "<b>Uncomplicated falciparum</b> → <b>ACT</b> (artemisinin combination therapy).",
+        "<b>Uncomplicated falciparum</b> → ACT (artemisinin combination therapy).",
         "Malaria while on prophylaxis → treat with a <b>different drug</b>.",
-        "<b>Severe malaria</b> → parenteral therapy: <b>IV artesunate</b> rather than IV quinine.",
+        "<b>Severe malaria</b> → parenteral therapy: IV artesunate rather than IV quinine.",
         "Severe malaria also needs <b>blood cultures + empiric ceftriaxone</b> (gram-negatives incl. <i>Salmonella</i>) and intensive supportive care.",
-        "<b>Vivax/ovale</b>: add <b>primaquine or tafenoquine</b> (radical cure) after excluding <b>G6PD deficiency</b> and pregnancy."
+        "Vivax/ovale: add <b>primaquine or tafenoquine</b> (radical cure) after excluding G6PD deficiency and pregnancy."
       ],
       visuals: [
         { type: "algo", title: "Treatment decision", nodes: [
@@ -153,8 +152,8 @@ window.REVISION[14] = {
     },
     "7": {
       summary: [
-        "Follow-up smears should show <b>falling parasitemia</b>, usually cleared in <b>48–72 h</b>.",
-        "<b>Positive smear on day 3</b> → suspect partial <b>artemisinin resistance</b>: expert advice, longer treatment, daily smears.",
+        "Follow-up smears should show <b>falling parasitemia</b>, usually cleared in 48–72 h.",
+        "<b>Positive smear on day 3</b> → suspect partial artemisinin resistance: expert advice, longer treatment, daily smears.",
         "After IV artesunate: check <b>hemoglobin at 7, 14 and 30 days</b> (post-artesunate delayed hemolysis).",
         "After vivax/ovale: warn about <b>relapses</b> if no radical cure was given."
       ],
@@ -171,8 +170,8 @@ window.REVISION[14] = {
     "8": {
       summary: [
         "Population level: <b>vector control, chemoprevention, vaccination</b>, plus early diagnosis and treatment (which also cuts transmission).",
-        "Vaccines <b>RTS,S/AS01</b> and <b>R21/Matrix-M</b>: for <b>children in endemic areas</b>, partly protective, <b>not for travelers</b>.",
-        "Travelers: <b>bite avoidance</b> for all, <b>chemoprophylaxis</b> for those at risk (drug chosen by itinerary and patient).",
+        "Vaccines RTS,S/AS01 and R21/Matrix-M: for <b>children in endemic areas</b>, partly protective, not for travelers.",
+        "Travelers: bite avoidance for all, <b>chemoprophylaxis</b> for those at risk (drug chosen by itinerary and patient).",
         "<b>Fever during or after travel needs urgent evaluation, even if prophylaxis was taken.</b>"
       ],
       visuals: [

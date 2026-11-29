@@ -5,7 +5,7 @@ window.REVISION[7] = {
     "1": {
       summary: [
         "<b><i>M. tuberculosis</i></b> complex (also <i>M. bovis</i>, from unpasteurized milk, and BCG).",
-        "Aerobic, non-motile bacillus; <b>mycolic acids</b> → <b>acid-fast</b> (Ziehl-Neelsen, auramine).",
+        "Aerobic, non-motile bacillus; <b>mycolic acids</b> → acid-fast (Ziehl-Neelsen, auramine).",
         "<b>Very slow growth</b> (doubling 15–20 h): liquid culture 1–3 weeks, solid 3–8 weeks.",
         "Obligate human pathogen. <b>AFB on smear may be NTM</b>: confirm with culture or NAAT.",
         "<b>MDR</b> = isoniazid + rifampin resistant; pre-XDR + fluoroquinolone; XDR + bedaquiline or linezolid."
@@ -25,17 +25,12 @@ window.REVISION[7] = {
     "2": {
       summary: [
         "Spread by <b>droplet nuclei</b> from TB of lungs or airways.",
-        "About <b>¼ of the world</b> infected; <b>&gt;10 million</b> cases and <b>&gt;1 million</b> deaths per year.",
+        "About <b>¼ of the world</b> infected; &gt;10 million cases and &gt;1 million deaths per year.",
         "Most cases: South-East Asia, Africa, Western Pacific. Italy &lt;10/100,000: often people born in high-incidence countries and vulnerable groups.",
-        "Most infectious: untreated <b>pulmonary or laryngeal</b> TB, <b>cavitary</b>, <b>smear-positive</b>. Smear-negative culture-positive patients can transmit too.",
+        "Most infectious: untreated <b>pulmonary or laryngeal</b> TB, cavitary, smear-positive. Smear-negative culture-positive patients can transmit too.",
         "Progression risk: <b>HIV, anti-TNF, steroids, transplant</b>, extremes of age, recent infection (&lt;2 y), diabetes, silicosis, CKD, malnutrition."
       ],
       visuals: [
-        { type: "stats", items: [
-          { v: "≈ 1/4", l: "of the world population with TB infection" },
-          { v: "&gt; 10 M", l: "new cases of TB disease per year" },
-          { v: "&gt; 1 M", l: "deaths per year" }
-        ]},
         { type: "compare", title: "Two different risks", cols: [
           { h: "Risk of new infection", items: ["Contacts of untreated respiratory TB", "Travel to or residence in endemic areas", "Health care, prisons, shelters"] },
           { h: "Risk of progression to disease", tone: "warn", items: ["HIV", "Anti-TNF, corticosteroids, transplant drugs", "Young children, elderly", "Infection in the last 2 years", "Diabetes, silicosis, CKD, malnutrition"] }
@@ -44,10 +39,10 @@ window.REVISION[7] = {
     },
     "3": {
       summary: [
-        "After inhalation: <b>no infection</b>, <b>TB infection</b> (TST/IGRA positive, no symptoms), <b>primary disease</b> (&lt;2 years), or <b>reactivation</b> (years later).",
+        "After inhalation: no infection, TB infection (TST/IGRA positive, no symptoms), <b>primary disease</b> (&lt;2 years), or reactivation (years later).",
         "Lifetime reactivation risk <b>5–10%</b> without risk factors; much higher with immunosuppression.",
         "Alveolar macrophages → hilar nodes → small blood-borne spread (basis of extrapulmonary TB).",
-        "At 2–8 weeks: <b>Th1 + IFN-γ</b> activate macrophages; <b>TNF</b> builds the <b>granuloma</b> (caseous necrosis). TST/IGRA turn positive.",
+        "At 2–8 weeks: <b>Th1 + IFN-γ</b> activate macrophages; TNF builds the granuloma (caseous necrosis). TST/IGRA turn positive.",
         "Reactivation prefers <b>upper lobes</b> (high O₂). Cavities hold huge numbers of bacilli → highly infectious."
       ],
       visuals: [
@@ -60,7 +55,7 @@ window.REVISION[7] = {
         ]},
         { type: "table", title: "Four possible outcomes", head: ["Outcome", "Meaning"], rows: [
           ["No infection", "Cleared; TST/IGRA negative"],
-          ["TB infection", "TST and/or IGRA positive, <b>no symptoms</b>"],
+          ["TB infection", "TST and/or IGRA positive, no symptoms"],
           ["Primary TB disease", "Within 2 years; young children, immunocompromised"],
           ["Reactivation TB disease", "Years later; 5–10% lifetime risk"]
         ]}
@@ -68,8 +63,8 @@ window.REVISION[7] = {
     },
     "4": {
       summary: [
-        "<b>Reactivation</b>: apical/posterior upper lobes, <b>insidious</b>: cough &gt;2–3 weeks, weight loss, fever, <b>night sweats</b>, hemoptysis; cavitation.",
-        "<b>Primary</b>: fever, chest pain, exam often normal; <b>hilar lymphadenopathy</b>, effusion.",
+        "<b>Reactivation</b>: apical/posterior upper lobes, insidious: cough &gt;2–3 weeks, weight loss, fever, night sweats, hemoptysis; cavitation.",
+        "Primary: fever, chest pain, exam often normal; <b>hilar lymphadenopathy</b>, effusion.",
         "Endobronchial TB: barking cough.",
         "HIV: more extrapulmonary and disseminated TB; <b>IRIS</b> after ART = paradoxical worsening.",
         "Some patients are <b>asymptomatic</b> (incidental X-ray)."
@@ -84,11 +79,11 @@ window.REVISION[7] = {
     "5": {
       summary: [
         "Suspect: <b>cough &gt;2–3 weeks + fever, night sweats, weight loss + epidemiologic risk</b>.",
-        "Chest X-ray first, then <b>3 sputum samples ≥8 h apart</b> (one early morning) for <b>smear, culture, NAAT</b>. Bronchoscopy/BAL if needed.",
-        "Definitive: <b>culture</b>. A positive <b>NAAT</b> in an untreated at-risk patient is sufficient. Xpert MTB/RIF also detects <b>rifampin resistance</b>.",
+        "Chest X-ray first, then <b>3 sputum samples ≥8 h apart</b> (one early morning) for smear, culture, NAAT. Bronchoscopy/BAL if needed.",
+        "Definitive: culture. A positive NAAT in an untreated at-risk patient is sufficient. Xpert MTB/RIF also detects <b>rifampin resistance</b>.",
         "Smear needs ~10,000 bacilli/mL; cannot tell <i>M. tuberculosis</i> from NTM.",
         "<b>IGRA/TST can neither confirm nor exclude active TB</b>.",
-        "TB infection: test only people at risk who would benefit; <b>IGRA preferred</b> after BCG. <b>Always exclude TB disease before preventive treatment</b>."
+        "TB infection: test only people at risk who would benefit; IGRA preferred after BCG. <b>Always exclude TB disease before preventive treatment</b>."
       ],
       visuals: [
         { type: "algo", title: "Suspected pulmonary TB", nodes: [
@@ -102,7 +97,7 @@ window.REVISION[7] = {
         { type: "table", title: "Three tests", head: ["Test", "Strength", "Limit"], rows: [
           ["AFB smear", "Fast; positive = most infectious", "~10,000 bacilli/mL needed; cannot exclude NTM"],
           ["NAAT", "Fast identification; rifampin resistance", "Detects dead bacilli: not for follow-up"],
-          ["Culture", "<b>Definitive</b>; species; susceptibility", "Weeks"]
+          ["Culture", "Definitive; species; susceptibility", "Weeks"]
         ]},
         { type: "compare", title: "IGRA vs TST", cols: [
           { h: "IGRA", tone: "accent", items: ["ESAT-6, CFP-10: absent from BCG and most NTM", "Preferred after BCG or if the patient may not return", "One visit"] },
@@ -113,7 +108,7 @@ window.REVISION[7] = {
     },
     "6": {
       summary: [
-        "<b>2 months HRZE</b> (isoniazid, rifampin, pyrazinamide, ethambutol) then <b>≥4 months HR</b>.",
+        "<b>2 months HRZE</b> (isoniazid, rifampin, pyrazinamide, ethambutol) then ≥4 months HR.",
         "4-month <b>rifapentine-moxifloxacin</b> regimen for selected patients.",
         "<b>DOT</b> and case management to ensure adherence and prevent resistance.",
         "<b>Multiple drugs</b> because a big population (cavity) always contains resistant mutants.",
@@ -128,10 +123,10 @@ window.REVISION[7] = {
           { label: "Ethambutol", from: 0, to: 2, tone: "warn" }
         ], caption: "Intensive phase 2 months (HRZE), continuation ≥4 months (HR). Extend to 9 months in total if cavitary and culture still positive at 2 months." },
         { type: "table", title: "Side effects to know", head: ["Drug", "Watch for"], rows: [
-          ["Isoniazid", "Hepatitis; <b>peripheral neuropathy</b> → pyridoxine"],
-          ["Rifampin", "Hepatitis; <b>orange body fluids</b>; <b>enzyme inducer</b> (pill, anticoagulants, ART)"],
-          ["Pyrazinamide", "<b>Most hepatotoxic</b>; hyperuricemia, gout"],
-          ["Ethambutol", "<b>Optic neuritis</b>: acuity, red-green vision"]
+          ["Isoniazid", "Hepatitis; peripheral neuropathy → pyridoxine"],
+          ["Rifampin", "Hepatitis; orange body fluids; enzyme inducer (pill, anticoagulants, ART)"],
+          ["Pyrazinamide", "Most hepatotoxic; hyperuricemia, gout"],
+          ["Ethambutol", "Optic neuritis: acuity, red-green vision"]
         ]}
       ]
     },
@@ -153,9 +148,9 @@ window.REVISION[7] = {
     },
     "8": {
       summary: [
-        "<b>BCG</b> protects young children from <b>miliary TB and TB meningitis</b>; poor protection against adult lung TB. Not routine in Italy; live → not in immunocompromised.",
-        "Preventive treatment after excluding disease: <b>3HP</b> (weekly isoniazid + rifapentine 3 months), <b>4R</b>, <b>3HR</b>; or 6–9 months isoniazid.",
-        "Suspected TB in hospital: <b>airborne isolation room</b> (negative pressure), <b>N95/FFP2-3 for staff</b>, <b>surgical mask for the patient</b> outside the room.",
+        "BCG protects young children from <b>miliary TB and TB meningitis</b>; poor protection against adult lung TB. Not routine in Italy; live → not in immunocompromised.",
+        "Preventive treatment after excluding disease: <b>3HP</b> (weekly isoniazid + rifapentine 3 months), 4R, 3HR; or 6–9 months isoniazid.",
+        "Suspected TB in hospital: airborne isolation room (negative pressure), N95/FFP2-3 for staff, <b>surgical mask for the patient</b> outside the room.",
         "Stop isolation when TB is excluded, or after <b>≥2 weeks of effective therapy + clinical response + 3 negative smears</b>."
       ],
       visuals: [
@@ -174,7 +169,7 @@ window.REVISION[7] = {
     "extrapulmonary-sites-of-tuberculosis": {
       summary: [
         "Extrapulmonary TB is <b>15–20%</b> of all TB, more in HIV and children.",
-        "Most common: <b>lymph nodes</b> (painless, fixed, cervical), then <b>pleura</b>, then <b>bone/joint</b> (vertebral: gibbus)."
+        "Most common: <b>lymph nodes</b> (painless, fixed, cervical), then pleura, then bone/joint (vertebral: gibbus)."
       ],
       visuals: [
         { type: "bars", title: "Share of extrapulmonary TB (approximate)", unit: "%", max: 40, rows: [
@@ -189,7 +184,7 @@ window.REVISION[7] = {
         { type: "table", title: "High-yield clues", head: ["Site", "Clue"], rows: [
           ["Lymph nodes", "Painless, fixed, cervical, fistula"],
           ["Bone (spine)", "Back pain, gibbus deformity"],
-          ["Urogenital", "<b>Sterile pyuria</b>, hematuria"],
+          ["Urogenital", "Sterile pyuria, hematuria"],
           ["CNS", "Cranial nerve palsies, confusion"],
           ["Abdomen", "Ascites, chronic diarrhea"],
           ["Skin", "Lupus vulgaris; erythema nodosum"]

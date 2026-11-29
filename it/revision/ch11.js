@@ -5,7 +5,7 @@ window.REVISION[11] = {
     "1": {
       summary: [
         "<b><i>S. aureus</i></b> è la causa principale a ogni età e in ogni sede (circa metà delle infezioni vertebrali).",
-        "Bambini &lt;4 anni: <b><i>Kingella kingae</i></b> (PCR, flaconi per emocoltura). Anemia falciforme: <b><i>Salmonella</i></b>.",
+        "Bambini &lt;4 anni: <b><i>Kingella kingae</i></b> (PCR, flaconi per emocoltura). Anemia falciforme: <i>Salmonella</i>.",
         "PWID, cateteri: <i>Pseudomonas</i>, <i>Candida</i>. Chiodo attraverso la scarpa: <b><i>P. aeruginosa</i></b>.",
         "Piede diabetico: polimicrobico. Spondilodiscite granulomatosa: <b>TB, <i>Brucella</i></b>.",
         "CoNS e <i>C. acnes</i> sono significativi se presenti in <b>più campioni profondi</b> vicino a un impianto. <i>S. lugdunensis</i> si comporta come <i>S. aureus</i>.",
@@ -38,11 +38,6 @@ window.REVISION[11] = {
         "Rischio di osteomielite vertebrale: <b>endocardite</b>, IVU, cateteri, uso di droghe e.v., diabete, emodialisi, procedure spinali."
       ],
       visuals: [
-        { type: "stats", items: [
-          { v: "22", l: "per 100.000 anni-persona" },
-          { v: "&gt;50 anni", l: "fascia d’età della forma vertebrale" },
-          { v: "1–2%", l: "protesi primarie d’anca / ginocchio infette" }
-        ]},
         { type: "chips", title: "Fattori di rischio per osteomielite vertebrale", groups: [
           { h: "Fonte della batteriemia", items: ["Endocardite", "IVU", "Infezione cutanea", "Cateteri venosi", "Uso di droghe per via iniettiva"] },
           { h: "Ospite", items: ["Diabete", "Età avanzata", "Emodialisi", "Immunosoppressione", "Neoplasia", "Cirrosi"] },
@@ -53,7 +48,7 @@ window.REVISION[11] = {
     "3": {
       summary: [
         "Tre vie: <b>ematogena, focolaio contiguo, contigua con insufficienza vascolare</b>.",
-        "Il pus aumenta la pressione nell’osso rigido → ischemia → <b>sequestro</b> (osso morto con biofilm) + <b>involucro</b> + tramite fistoloso.",
+        "Il pus aumenta la pressione nell’osso rigido → ischemia → <b>sequestro</b> (osso morto con biofilm) + involucro + tramite fistoloso.",
         "→ <b>L’osteomielite cronica richiede la chirurgia</b>; i soli antibiotici raramente la guariscono.",
         "Bambini: flusso lento nella <b>metafisi</b>; lattanti: estensione all’articolazione.",
         "Adulti: un’arteria segmentaria irrora <b>due piatti vertebrali adiacenti</b> → due vertebre + il disco avascolare.",
@@ -83,19 +78,19 @@ window.REVISION[11] = {
     "4": {
       summary: [
         "Bambini: febbre, dolore osseo, <b>zoppia o rifiuto del carico</b>, pseudoparalisi nei lattanti.",
-        "Spondilodiscite: <b>dolore dorsale localizzato</b>, peggiore di notte; <b>febbre spesso assente</b>; dolorabilità alla percussione.",
+        "Spondilodiscite: <b>dolore dorsale localizzato</b>, peggiore di notte; febbre spesso assente; dolorabilità alla percussione.",
         "<b>Deficit neurologico = emergenza</b> (ascesso epidurale). Ascesso dello psoas: dolore all’anca / all’inguine.",
         "Cronica: tramite fistoloso, secrezione, pseudoartrosi, pochi segni sistemici.",
         "Piede diabetico: ulcera profonda e di lunga durata, <b>dito a salsicciotto</b>, osso visibile o palpabile.",
-        "PJI: precoce (ferita, febbre), ritardata (<b>dolore persistente</b>, simile alla mobilizzazione), tardiva (acuta in un’articolazione che funzionava). <b>Tramite fistoloso = PJI</b>."
+        "PJI: precoce (ferita, febbre), ritardata (dolore persistente, simile alla mobilizzazione), tardiva (acuta in un’articolazione che funzionava). <b>Tramite fistoloso = PJI</b>."
       ],
       visuals: [
         { type: "table", title: "Spondilite piogenica vs tubercolare vs brucellare", head: ["", "Piogenica", "Tubercolare", "Brucellare"], rows: [
-          ["Esordio", "Giorni–settimane", "<b>Mesi</b>", "Settimane–mesi"],
-          ["Livello", "<b>Lombare</b>", "<b>Toracico</b>", "Lombare (L4–L5)"],
-          ["Disco", "Distrutto precocemente", "<b>Risparmiato fino a tardi</b>", "Variabile"],
-          ["Ascesso", "Piccolo", "<b>Grande, freddo</b>", "Raro"],
-          ["Deformità", "Rara", "<b>Gibbo</b>", "Rara"],
+          ["Esordio", "Giorni–settimane", "Mesi", "Settimane–mesi"],
+          ["Livello", "Lombare", "Toracico", "Lombare (L4–L5)"],
+          ["Disco", "Distrutto precocemente", "Risparmiato fino a tardi", "Variabile"],
+          ["Ascesso", "Piccolo", "Grande, freddo", "Raro"],
+          ["Deformità", "Rara", "Gibbo", "Rara"],
           ["Esame chiave", "Emocolture, biopsia", "Biopsia (istologia, coltura, NAAT)", "Sierologia, emocolture"]
         ]},
         { type: "compare", title: "Infezione di protesi articolare", cols: [
@@ -112,7 +107,7 @@ window.REVISION[11] = {
         "<b>RM con gadolinio</b> = esame di scelta. La radiografia è in ritardo di ~2 settimane. TC per i sequestri e per guidare la biopsia.",
         "Campionare <b>prima degli antibiotici</b> se stabile e neurologicamente integro.",
         "Emocolture con <i>S. aureus</i>, <i>S. lugdunensis</i> o <i>Brucella</i> + RM compatibile → biopsia non necessaria. Altrimenti <b>biopsia guidata dall’imaging</b>.",
-        "<b>I tamponi del tramite fistoloso non sono affidabili</b>. Piede diabetico: <b>probe-to-bone + VES + radiografia</b>, poi RM o biopsia ossea.",
+        "<b>I tamponi del tramite fistoloso non sono affidabili</b>. Piede diabetico: probe-to-bone + VES + radiografia, poi RM o biopsia ossea.",
         "PJI: <b>artrocentesi</b> (senza antibiotici da ~2 settimane); 3–5 campioni intraoperatori; sonicazione."
       ],
       visuals: [
@@ -128,7 +123,7 @@ window.REVISION[11] = {
         ]},
         { type: "table", title: "Imaging", head: ["Esame", "Ruolo"], rows: [
           ["Radiografia standard", "Basale; alterazioni in ritardo di ~2 settimane"],
-          ["<b>RM con gadolinio</b>", "<b>Esame di scelta</b>: edema midollare, disco, ascessi"],
+          ["RM con gadolinio", "Esame di scelta: edema midollare, disco, ascessi"],
           ["TC", "Sequestri; guida la biopsia"],
           ["PET/TC con FDG, scintigrafia con leucociti marcati", "RM non eseguibile, mezzi metallici"]
         ]},
@@ -147,7 +142,7 @@ window.REVISION[11] = {
         "Vertebrale: <b>6 settimane</b> (≥8 se MRSA, ascesso non drenato, IRC terminale). Chirurgia per deficit neurologico, instabilità, fallimento.",
         "Bambini: breve e.v. poi orale, <b>3–4 settimane</b> in totale.",
         "Piede diabetico: ~6 settimane se nessuna resezione; ~3 settimane se margine osseo positivo.",
-        "PJI: <b>DAIR</b> se precoce / acuta con impianto stabile; altrimenti revisione in uno o due tempi. <b>Rifampicina</b> (stafilococchi, mai da sola), <b>fluorochinoloni</b> (gram-negativi); <b>~12 settimane</b>."
+        "PJI: DAIR se precoce / acuta con impianto stabile; altrimenti revisione in uno o due tempi. Rifampicina (stafilococchi, mai da sola), <b>fluorochinoloni</b> (gram-negativi); ~12 settimane."
       ],
       visuals: [
         { type: "table", title: "Terapia mirata sul patogeno", head: ["Patogeno", "Classi di esempio"], rows: [
@@ -155,7 +150,7 @@ window.REVISION[11] = {
           ["MRSA", "Vancomicina, daptomicina; per os linezolid, cotrimossazolo"],
           ["Streptococchi", "Penicillina, ceftriaxone"],
           ["Bacilli gram-negativi", "β-lattamico; fluorochinolone orale"],
-          ["Stafilococchi su impianto", "<b>+ rifampicina</b> (biofilm; mai da sola)"]
+          ["Stafilococchi su impianto", "+ rifampicina (biofilm; mai da sola)"]
         ]},
         { type: "ranges", title: "Durata della terapia antibiotica (settimane)", max: 12, unit: " sett.", ticks: [0, 3, 6, 8, 12], rows: [
           { label: "Piede diabetico, margine osseo positivo", from: 3, to: 3, txt: "~3 sett." },
@@ -196,7 +191,7 @@ window.REVISION[11] = {
         "Nessun vaccino; i vaccini coniugati anti-Hib e antipneumococcico le hanno rese rare nei bambini.",
         "Trattare correttamente la batteriemia da <i>S. aureus</i>; gestione dei cateteri; riduzione del danno.",
         "Fratture esposte: antibiotici precoci + sbrigliamento.",
-        "PJI: <b>cefazolina entro 60 minuti prima dell’incisione</b>, non prolungata; <b>decolonizzazione da <i>S. aureus</i></b>; ottimizzare glicemia, peso, fumo.",
+        "PJI: <b>cefazolina entro 60 minuti prima dell’incisione</b>, non prolungata; decolonizzazione da <i>S. aureus</i>; ottimizzare glicemia, peso, fumo.",
         "Piede diabetico: ispezione quotidiana, calzature, cura precoce delle ulcere."
       ],
       visuals: [

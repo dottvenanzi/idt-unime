@@ -4,9 +4,9 @@ window.REVISION[5] = {
   sections: {
     "1": {
       summary: [
-        "Most common: <b><i>S. aureus</i> (incl. MRSA)</b> and <b><i>P. aeruginosa</i></b>.",
+        "Most common: <b><i>S. aureus</i> (incl. MRSA)</b> and <i>P. aeruginosa</i>.",
         "Other gram-negatives: <i>E. coli</i>, <i>Klebsiella</i>, <i>Enterobacter</i>, <i>Acinetobacter</i>: sources of ESBL and carbapenemases.",
-        "Often <b>polymicrobial</b> and <b>MDR</b>.",
+        "Often <b>polymicrobial</b> and MDR.",
         "Early in the stay, without MDR risk: CAP-like flora (pneumococcus, <i>H. influenzae</i>, MSSA). <b>The longer the stay, the more MDR</b>.",
         "Viruses matter in general wards; viruses and fungi in the immunocompromised."
       ],
@@ -26,8 +26,8 @@ window.REVISION[5] = {
     },
     "2": {
       summary: [
-        "<b>HAP</b>: ≥48 h after admission, not incubating. <b>VAP</b>: ventilated &gt;48 h, <b>or within 48 h of extubation</b>.",
-        "<b>NV-HAP</b>: not ventilated. <b>VHAP</b>: NV-HAP that then needs ventilation (worst outcomes).",
+        "HAP: ≥48 h after admission, not incubating. VAP: ventilated &gt;48 h, <b>or within 48 h of extubation</b>.",
+        "<b>NV-HAP</b>: not ventilated. VHAP: NV-HAP that then needs ventilation (worst outcomes).",
         "&lt;48 h after admission = <b>CAP</b>.",
         "Three MDR risk factors: <b>known MDR colonization, stay ≥5 days, antibiotics in the last 90 days</b>.",
         "VAP in 5–15% of ventilated patients, highest risk in the first days. NV-HAP is more frequent in absolute numbers."
@@ -54,7 +54,7 @@ window.REVISION[5] = {
         "Main route: <b>microaspiration</b> of oropharyngeal (and GI) flora.",
         "In hospital the oropharynx is quickly <b>colonized by gram-negatives and <i>S. aureus</i></b>.",
         "Sedation, dysphagia and the <b>supine position</b> favor aspiration.",
-        "<b>Endotracheal tube</b>: bypasses defenses, secretions leak around the cuff, <b>biofilm</b> on the tube is a reservoir."
+        "<b>Endotracheal tube</b>: bypasses defenses, secretions leak around the cuff, biofilm on the tube is a reservoir."
       ],
       visuals: [
         { type: "flow", title: "Why ventilated patients get pneumonia", steps: [
@@ -106,8 +106,8 @@ window.REVISION[5] = {
     "6": {
       summary: [
         "Choose empiric therapy from: <b>prior cultures, recent antibiotics (use a different class), local antibiogram</b>, severity, Gram stain, MDR risk, toxicity.",
-        "<b>Severe disease</b> = new septic shock (VAP or NV-HAP) or new ventilatory support (NV-HAP) → <b>cover MRSA + MDR gram-negatives</b>.",
-        "MRSA: <b>vancomycin or linezolid</b>. Gram-negatives: <b>antipseudomonal β-lactam</b>; add a second class (FQ or aminoglycoside) if severe or high MDR risk.",
+        "Severe disease = new septic shock (VAP or NV-HAP) or new ventilatory support (NV-HAP) → <b>cover MRSA + MDR gram-negatives</b>.",
+        "MRSA: vancomycin or linezolid. Gram-negatives: <b>antipseudomonal β-lactam</b>; add a second class (FQ or aminoglycoside) if severe or high MDR risk.",
         "Carbapenem-resistant: newer agents with susceptibility testing and ID advice.",
         "<b>7 days</b> for most; longer for bacteremic <i>S. aureus</i>, abscess, empyema, slow response, immunocompromise."
       ],
@@ -143,9 +143,9 @@ window.REVISION[5] = {
     "8": {
       summary: [
         "No vaccine: <b>infection control</b>.",
-        "All patients: avoid intubation and reintubation, early mobilization, <b>head of bed 30–45°</b>, <b>toothbrushing without chlorhexidine</b>.",
+        "All patients: avoid intubation and reintubation, early mobilization, head of bed 30–45°, <b>toothbrushing without chlorhexidine</b>.",
         "Ventilated: <b>minimize sedation</b>, daily sedation interruption + spontaneous breathing trials, change circuits only if soiled.",
-        "Principle: <b>shorten tube exposure</b> and <b>reduce aspiration</b>."
+        "Principle: <b>shorten tube exposure</b> and reduce aspiration."
       ],
       visuals: [
         { type: "compare", title: "Prevention bundle", cols: [

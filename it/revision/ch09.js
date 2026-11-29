@@ -8,7 +8,7 @@ window.REVISION[9] = {
         "<i>S. saprophyticus</i>: seconda causa di cistite nelle <b>giovani donne sessualmente attive</b>.",
         "IVU complicate / da catetere: <i>Klebsiella</i>, <i>Proteus</i>, <i>Enterococcus</i>, <i>Pseudomonas</i>, <i>Candida</i> (la candiduria è di solito colonizzazione).",
         "<b><i>S. aureus</i> nelle urine senza catetere</b> → pensare a una batteriemia.",
-        "<b>Fimbrie di tipo 1 (FimH)</b> → cistite; <b>fimbrie P</b> → pielonefrite. <b>Ureasi</b> (<i>Proteus</i>) → urine alcaline → <b>calcoli di struvite</b>.",
+        "<b>Fimbrie di tipo 1 (FimH)</b> → cistite; fimbrie P → pielonefrite. Ureasi (<i>Proteus</i>) → urine alcaline → calcoli di struvite.",
         "Elevata resistenza di <i>E. coli</i> ad aminopenicilline e cotrimossazolo; ESBL frequenti, KPC endemiche in Italia. I breakpoint di fosfomicina, nitrofurantoina e mecillinam valgono <b>solo per le IVU non complicate</b>."
       ],
       visuals: [
@@ -22,9 +22,9 @@ window.REVISION[9] = {
           { h: "<i>Candida</i>", p: "Cateteri, diabete, antibiotici", tag: "Di solito colonizzazione" }
         ]},
         { type: "table", title: "Fattori di virulenza", head: ["Fattore", "Ruolo"], rows: [
-          ["Fimbrie di tipo 1 (FimH)", "Legano le uroplachine vescicali → <b>cistite</b>"],
-          ["Fimbrie P (PapG)", "Legano i glicolipidi renali → <b>pielonefrite</b>, urosepsi"],
-          ["Ureasi (<i>Proteus</i>, <i>Klebsiella</i>)", "Urine alcaline → <b>calcoli di struvite</b>"],
+          ["Fimbrie di tipo 1 (FimH)", "Legano le uroplachine vescicali → cistite"],
+          ["Fimbrie P (PapG)", "Legano i glicolipidi renali → pielonefrite, urosepsi"],
+          ["Ureasi (<i>Proteus</i>, <i>Klebsiella</i>)", "Urine alcaline → calcoli di struvite"],
           ["Swarming (<i>Proteus</i>)", "Risalita lungo le vie urinarie e i cateteri"],
           ["Biofilm", "Colonizzazione del catetere, tolleranza agli antibiotici"]
         ]}
@@ -32,10 +32,10 @@ window.REVISION[9] = {
     },
     "2": {
       summary: [
-        "<b>Cistite</b>: vescica, nessun segno sistemico. <b>Pielonefrite</b>: febbre, dolore al fianco, dolorabilità dell’angolo costovertebrale.",
-        "Due schemi: <b>EAU per fattori dell’ospite</b> (uomini, gravidanza, ostruzione, catetere…); <b>IDSA 2025 per estensione</b> (febbre, dolore al fianco, prostatite = complicata).",
+        "Cistite: vescica, nessun segno sistemico. <b>Pielonefrite</b>: febbre, dolore al fianco, dolorabilità dell’angolo costovertebrale.",
+        "Due schemi: <b>EAU per fattori dell’ospite</b> (uomini, gravidanza, ostruzione, catetere…); IDSA 2025 per estensione (febbre, dolore al fianco, prostatite = complicata).",
         "<b>Ricorrenti</b>: ≥2 in 6 mesi o ≥3 in 12 mesi.",
-        "<b>Batteriuria asintomatica</b>: batteriuria significativa senza sintomi. <b>CAUTI</b>: catetere in sede o rimosso da ≤48 h.",
+        "<b>Batteriuria asintomatica</b>: batteriuria significativa senza sintomi. CAUTI: catetere in sede o rimosso da ≤48 h.",
         "Metà delle donne ha un’IVU nel corso della vita. Quasi <b>tutti i cateteri a lungo termine sono batteriurici</b>."
       ],
       visuals: [
@@ -81,9 +81,9 @@ window.REVISION[9] = {
     },
     "4": {
       summary: [
-        "<b>Cistite</b>: disuria, pollachiuria, urgenza, dolore sovrapubico, <b>senza febbre</b>.",
+        "Cistite: disuria, pollachiuria, urgenza, dolore sovrapubico, <b>senza febbre</b>.",
         "<b>Pielonefrite</b>: febbre, brividi, dolore al fianco, dolorabilità costovertebrale, nausea; i sintomi di cistite possono mancare.",
-        "<b>Prostatite acuta</b>: febbre, dolore perineale, prostata dolente. <b>Nessun massaggio prostatico</b>.",
+        "Prostatite acuta: febbre, dolore perineale, prostata dolente. <b>Nessun massaggio prostatico</b>.",
         "La CAUTI è spesso aspecifica.",
         "Anziani: <b>batteriuria + confusione ≠ IVU</b>. Cercare altre cause.",
         "Complicanze: <b>pielonefrite ostruttiva (drenare!)</b>, ascesso, pielonefrite enfisematosa (diabete, TC)."
@@ -106,8 +106,8 @@ window.REVISION[9] = {
     "5": {
       summary: [
         "Cistite tipica in una donna senza perdite vaginali: <b>diagnosi clinica</b>.",
-        "Esterasi leucocitaria = piuria. <b>Nitriti</b>: specifici, non sensibili; <b>negativi con <i>Enterococcus</i>, <i>S. saprophyticus</i></b>.",
-        "<b>Piuria sterile</b>: antibiotici recenti, clamidia/gonorrea, <b>TB urinaria</b>, calcoli.",
+        "Esterasi leucocitaria = piuria. Nitriti: specifici, non sensibili; <b>negativi con <i>Enterococcus</i>, <i>S. saprophyticus</i></b>.",
+        "<b>Piuria sterile</b>: antibiotici recenti, clamidia/gonorrea, TB urinaria, calcoli.",
         "Urinocoltura in: pielonefrite, IVU complicata, uomini, gravidanza, recidiva, fallimento.",
         "Catetere da &gt;2 settimane → <b>sostituirlo</b> e prelevare dal nuovo, mai dalla sacca.",
         "Soglie: <b>più basse con sintomi</b>, più alte (e ripetute) senza.",
@@ -134,13 +134,13 @@ window.REVISION[9] = {
         "<b>No fluorochinoloni</b> nella cistite (danno collaterale, restrizioni EMA). Cotrimossazolo solo se resistenza locale &lt;20%.",
         "<b>Nitrofurantoina e fosfomicina orale mai nella pielonefrite</b> (livelli tissutali/ematici insufficienti).",
         "IVU complicata: 4 passaggi: <b>gravità → rischio di resistenza → fattori del paziente → antibiogramma locale nella sepsi</b>. ESBL + grave → carbapenemico.",
-        "<b>Drenare l’ostruzione</b>. Passaggio alla via orale quando migliora, <b>anche con batteriemia</b>.",
-        "Durata: <b>5–7 gg FQ o 7 gg altri</b>; <b>10–14 gg se prostatite</b>. CAUTI: sostituire il catetere se &gt;2 settimane, ~7 giorni.",
+        "Drenare l’ostruzione. Passaggio alla via orale quando migliora, <b>anche con batteriemia</b>.",
+        "Durata: <b>5–7 gg FQ o 7 gg altri</b>; 10–14 gg se prostatite. CAUTI: sostituire il catetere se &gt;2 settimane, ~7 giorni.",
         "<b>Trattare la batteriuria asintomatica solo in gravidanza e prima di procedure urologiche con lesione della mucosa</b>."
       ],
       visuals: [
         { type: "table", title: "Cistite non complicata", head: ["Categoria", "Farmaci"], rows: [
-          ["<b>Prima linea</b>", "Nitrofurantoina, fosfomicina trometamolo, pivmecillinam"],
+          ["Prima linea", "Nitrofurantoina, fosfomicina trometamolo, pivmecillinam"],
           ["Alternative", "Cotrimossazolo (se resistenza locale &lt;20%), cefalosporine orali"],
           ["Non raccomandati", "Fluorochinoloni, aminopenicilline da sole"]
         ]},
@@ -165,7 +165,7 @@ window.REVISION[9] = {
     },
     "7": {
       summary: [
-        "La cistite migliora in <b>1–3 giorni</b>; la pielonefrite sfebbra in <b>48–72 h</b>.",
+        "La cistite migliora in <b>1–3 giorni</b>; la pielonefrite sfebbra in 48–72 h.",
         "<b>Nessun test di guarigione</b>, tranne in gravidanza.",
         "Persistenza o recidiva entro 4 settimane → urinocoltura, <b>cambiare classe</b>.",
         "Febbre &gt;72 h → rivalutare la coltura + <b>TC</b> (ostruzione, ascesso).",
@@ -183,7 +183,7 @@ window.REVISION[9] = {
     "8": {
       summary: [
         "Nessun vaccino autorizzato. <b>Prima le misure non antimicrobiche</b>.",
-        "IVU ricorrenti: liquidi, niente spermicidi, <b>estrogeni vaginali</b> (postmenopausa), profilassi immunoattiva, <b>metenamina</b>, mirtillo rosso; profilassi antibiotica per ultima.",
+        "IVU ricorrenti: liquidi, niente spermicidi, <b>estrogeni vaginali</b> (postmenopausa), profilassi immunoattiva, metenamina, mirtillo rosso; profilassi antibiotica per ultima.",
         "CAUTI: <b>evitare cateteri non necessari, rimuoverli presto</b>; inserimento asettico, sistema chiuso, sacca sotto la vescica.",
         "Non raccomandati: profilassi antibiotica di routine, sostituzioni programmate del catetere, irrigazioni vescicali, screening della batteriuria asintomatica nei pazienti cateterizzati."
       ],
