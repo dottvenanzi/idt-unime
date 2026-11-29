@@ -4,12 +4,12 @@ window.REVISION[21] = {
   sections: {
     "1": {
       summary: [
-        "Sono tutti <b>virus a RNA con envelope</b>: <b>flavivirus</b> (dengue, Zika, West Nile, febbre gialla, JE), <b>alphavirus</b> (chikungunya), <b>bunyavirus</b> (Toscana, Oropouche).",
-        "<b>Proteina E</b> dei flavivirus → anticorpi neutralizzanti e <b>reattività crociata</b>; <b>NS1</b> secreta → antigene diagnostico.",
+        "Sono tutti <b>virus a RNA con envelope</b>: flavivirus (dengue, Zika, West Nile, febbre gialla, JE), alphavirus (chikungunya), bunyavirus (Toscana, Oropouche).",
+        "Proteina E dei flavivirus → anticorpi neutralizzanti e <b>reattività crociata</b>; NS1 secreta → antigene diagnostico.",
         "Dengue: <b>4 sierotipi</b>; immunità permanente solo verso lo stesso sierotipo.",
         "La mutazione <b>E1-A226V</b> ha adattato chikungunya ad <i>Ae. albopictus</i>.",
-        "<i>Aedes</i> (diurne): dengue, chikungunya, Zika, febbre gialla urbana. <i>Culex</i> (notturne): <b>West Nile</b>, JE. <b>Flebotomi</b>: Toscana.",
-        "L’uomo è un <b>ospite a fondo cieco</b> per WNV, JEV, Toscana; <b>ospite amplificatore</b> per dengue, chikungunya, Zika (un viaggiatore viremico può innescare un focolaio locale)."
+        "<i>Aedes</i> (diurne): dengue, chikungunya, Zika, febbre gialla urbana. <i>Culex</i> (notturne): <b>West Nile</b>, JE. Flebotomi: Toscana.",
+        "L’uomo è un <b>ospite a fondo cieco</b> per WNV, JEV, Toscana; ospite amplificatore per dengue, chikungunya, Zika (un viaggiatore viremico può innescare un focolaio locale)."
       ],
       visuals: [
         { type: "table", title: "Virus e vettori", head: ["Virus", "Vettore", "Serbatoio", "Uomo"], rows: [
@@ -17,9 +17,9 @@ window.REVISION[21] = {
           ["Chikungunya", "<i>Aedes</i>", "Uomo", "Amplificatore"],
           ["Zika", "<i>Aedes</i> (+ sessuale, verticale)", "Uomo", "Amplificatore"],
           ["Febbre gialla", "<i>Aedes</i>, <i>Haemagogus</i>", "Primati", "Amplificatore (urbana)"],
-          ["West Nile", "<i>Culex pipiens</i>", "<b>Uccelli</b>", "<b>Fondo cieco</b>"],
+          ["West Nile", "<i>Culex pipiens</i>", "Uccelli", "Fondo cieco"],
           ["Encefalite giapponese", "<i>Culex</i> (risaie)", "Suini, uccelli trampolieri", "Fondo cieco"],
-          ["Toscana", "<b>Flebotomi</b>", "Non chiaro", "Fondo cieco"],
+          ["Toscana", "Flebotomi", "Non chiaro", "Fondo cieco"],
           ["Oropouche", "Culicoidi", "Bradipi, primati", "Amplificatore"]
         ]},
         { type: "compare", title: "Quando pungono", cols: [
@@ -30,12 +30,12 @@ window.REVISION[21] = {
     },
     "2": {
       summary: [
-        "<b>Dengue</b> = l’arbovirosi più frequente: ~390 milioni di infezioni/anno; <b>record 2024 &gt;14 milioni di casi</b>.",
+        "Dengue = l’arbovirosi più frequente: ~390 milioni di infezioni/anno; <b>record 2024 &gt;14 milioni di casi</b>.",
         "Febbre gialla: Africa e Sud America, <b>non Asia</b>. JE: Asia rurale, bambini.",
         "Fattori: cambiamento climatico, urbanizzazione, viaggi; <i>Ae. albopictus</i> stabilmente presente in Italia.",
-        "<b>Italia 2025</b>: chikungunya 384 autoctoni; <b>West Nile 779 casi autoctoni, 72 morti</b> (Lazio, Campania); Toscana 113; dengue per lo più importata.",
+        "Italia 2025: chikungunya 384 autoctoni; <b>West Nile 779 casi autoctoni, 72 morti</b> (Lazio, Campania); Toscana 113; dengue per lo più importata.",
         "Primo focolaio di chikungunya in un Paese temperato: <b>Italia 2007</b>.",
-        "Stagione a rischio in Italia: <b>giugno–novembre</b>. Viaggiatore febbrile: <b>escludere prima la malaria</b>."
+        "Stagione a rischio in Italia: giugno–novembre. Viaggiatore febbrile: <b>escludere prima la malaria</b>."
       ],
       visuals: [
         { type: "bars", title: "Italia 2025: casi autoctoni", max: 779, rows: [
@@ -43,22 +43,17 @@ window.REVISION[21] = {
           { label: "Chikungunya", v: 384, t: "384" },
           { label: "Virus Toscana", v: 112, t: "112" },
           { label: "Dengue", v: 4, t: "4 (213 importati)" }
-        ]},
-        { type: "stats", items: [
-          { v: "&gt;14 mln", l: "casi di dengue segnalati, 2024" },
-          { v: "giu–nov", l: "stagione di trasmissione locale in Italia" },
-          { v: "2007", l: "primo focolaio di chikungunya in Italia" }
         ]}
       ]
     },
     "3": {
       summary: [
-        "Puntura → cellule dendritiche cutanee → linfonodi → <b>viremia</b> → organo in base al <b>tropismo</b>.",
-        "Dengue: <b>potenziamento anticorpo-dipendente</b> in una <b>seconda infezione da sierotipo diverso</b> → più virus, citochine.",
-        "<b>Perdita di plasma</b> (NS1 e citochine danneggiano il glicocalice): transitoria 24–48 h, <b>intorno allo sfebbramento</b>.",
+        "Puntura → cellule dendritiche cutanee → linfonodi → viremia → organo in base al <b>tropismo</b>.",
+        "Dengue: potenziamento anticorpo-dipendente in una <b>seconda infezione da sierotipo diverso</b> → più virus, citochine.",
+        "Perdita di plasma (NS1 e citochine danneggiano il glicocalice): transitoria 24–48 h, <b>intorno allo sfebbramento</b>.",
         "Chikungunya: il virus persiste nei macrofagi sinoviali → <b>artrite cronica</b>.",
         "Zika: <b>progenitori neurali</b> fetali → microcefalia; persiste nello sperma.",
-        "West Nile, JE: neuroni comprese le <b>corna anteriori</b> → paralisi flaccida. Febbre gialla: <b>necrosi epatica medio-zonale</b> (corpi di Councilman)."
+        "West Nile, JE: neuroni comprese le corna anteriori → paralisi flaccida. Febbre gialla: <b>necrosi epatica medio-zonale</b> (corpi di Councilman)."
       ],
       visuals: [
         { type: "flow", title: "Perché la dengue secondaria è più pericolosa", steps: [
@@ -78,13 +73,13 @@ window.REVISION[21] = {
     },
     "4": {
       summary: [
-        "<b>Dengue</b>: febbre, <b>dolore retro-orbitario</b>, mialgie, esantema, leucopenia, piastrinopenia.",
+        "Dengue: febbre, <b>dolore retro-orbitario</b>, mialgie, esantema, leucopenia, piastrinopenia.",
         "Fasi: <b>febbrile → critica (intorno allo sfebbramento, 24–48 h) → recupero</b>.",
-        "<b>Segni d’allarme</b>: dolore addominale, vomito persistente, accumulo di liquidi, sanguinamento mucoso, letargia, fegato &gt;2 cm, <b>ematocrito in aumento + piastrine in calo</b>.",
+        "Segni d’allarme: dolore addominale, vomito persistente, accumulo di liquidi, sanguinamento mucoso, letargia, fegato &gt;2 cm, <b>ematocrito in aumento + piastrine in calo</b>.",
         "Lo shock può iniziare con <b>PA normale</b>: pressione differenziale ridotta, tachicardia.",
-        "<b>Chikungunya</b>: febbre alta improvvisa + <b>poliartralgia simmetrica invalidante</b>; cronica nel 30–60%.",
-        "<b>Zika</b>: lieve, esantema pruriginoso, <b>congiuntivite</b>; sindrome congenita, GBS.",
-        "<b>West Nile</b>: 80% silente; &lt;1% neuroinvasiva (anziani, immunocompromessi). Febbre gialla: segno di Faget, fase tossica. <b>Toscana</b>: meningite estiva nell’Italia centrale."
+        "Chikungunya: febbre alta improvvisa + <b>poliartralgia simmetrica invalidante</b>; cronica nel 30–60%.",
+        "Zika: lieve, esantema pruriginoso, <b>congiuntivite</b>; sindrome congenita, GBS.",
+        "<b>West Nile</b>: 80% silente; &lt;1% neuroinvasiva (anziani, immunocompromessi). Febbre gialla: segno di Faget, fase tossica. Toscana: meningite estiva nell’Italia centrale."
       ],
       visuals: [
         { type: "timeline", title: "Dengue: tre fasi", points: [
@@ -97,19 +92,19 @@ window.REVISION[21] = {
         ]},
         { type: "table", title: "Viaggiatore febbrile", head: ["", "Dengue", "Chikungunya", "Zika", "Malaria"], rows: [
           ["Febbre", "Alta", "Molto alta", "Bassa / assente", "Alta"],
-          ["Dolori articolari", "Moderati", "<b>Invalidanti</b>", "Lievi", "No"],
-          ["Esantema", "Frequente", "Frequente", "<b>Pruriginoso</b>", "Raro"],
-          ["Congiuntivite", "Rara", "Rara", "<b>Frequente</b>", "No"],
-          ["Piastrine", "<b>Molto basse</b>", "Lievemente basse", "Normali", "Basse"],
+          ["Dolori articolari", "Moderati", "Invalidanti", "Lievi", "No"],
+          ["Esantema", "Frequente", "Frequente", "Pruriginoso", "Raro"],
+          ["Congiuntivite", "Rara", "Rara", "Frequente", "No"],
+          ["Piastrine", "Molto basse", "Lievemente basse", "Normali", "Basse"],
           ["Rischio principale", "Perdita di plasma", "Artrite cronica", "Gravidanza", "Morte se non riconosciuta"]
         ]}
       ]
     },
     "5": {
       summary: [
-        "Sospettare: febbre dopo un viaggio ai tropici (dopo la <b>malaria</b>), febbre + esantema/artralgie nell’estate italiana, <b>meningite/encefalite estiva</b> (WNV, Toscana).",
-        "<b>Prima settimana: RT-PCR</b> (+ <b>NS1</b> per la dengue); <b>dal giorno 4–5: IgM</b>.",
-        "La sierologia dei flavivirus <b>dà reazioni crociate</b> (anche dopo vaccinazione) → confermare con <b>PRNT</b>.",
+        "Sospettare: febbre dopo un viaggio ai tropici (dopo la malaria), febbre + esantema/artralgie nell’estate italiana, <b>meningite/encefalite estiva</b> (WNV, Toscana).",
+        "<b>Prima settimana: RT-PCR</b> (+ NS1 per la dengue); dal giorno 4–5: IgM.",
+        "La sierologia dei flavivirus <b>dà reazioni crociate</b> (anche dopo vaccinazione) → confermare con PRNT.",
         "<b>Le IgM liquorali diagnosticano la malattia neuroinvasiva da WNV/JE</b>.",
         "Dengue: leucopenia, piastrinopenia, <b>aumento dell’ematocrito ≥20%</b>, prova del laccio.",
         "Notificare: un caso viremico in estate attiva il <b>controllo dei vettori</b> attorno all’abitazione."
@@ -127,9 +122,9 @@ window.REVISION[21] = {
     "6": {
       summary: [
         "<b>Nessun antivirale</b>: terapia di supporto.",
-        "<b>Paracetamolo</b>; <b>niente FANS né aspirina</b> (finché la dengue non è esclusa). <b>Niente paracetamolo nell’insufficienza epatica</b> da febbre gialla.",
+        "Paracetamolo; niente FANS né aspirina (finché la dengue non è esclusa). <b>Niente paracetamolo nell’insufficienza epatica</b> da febbre gialla.",
         "<b>Niente corticosteroidi, niente trasfusioni profilattiche di piastrine</b>; cristalloidi, non colloidi.",
-        "Gruppi della dengue: <b>A domicilio</b> (liquidi per os), <b>B ospedale</b> (segni d’allarme, comorbidità), <b>C emergenza</b> (grave).",
+        "Gruppi della dengue: <b>A domicilio</b> (liquidi per os), B ospedale (segni d’allarme, comorbidità), C emergenza (grave).",
         "Liquidi per mantenere la perfusione; <b>ridurli quando la perdita si esaurisce</b> (sovraccarico nel recupero). Ematocrito in calo + instabilità → emorragia → trasfondere.",
         "Artrite cronica da chikungunya: FANS, brevi cicli di corticosteroidi, <b>metotrexato</b>."
       ],
@@ -167,7 +162,7 @@ window.REVISION[21] = {
       summary: [
         "Prevenzione delle punture: <b>DEET</b>, icaridina, IR3535; abiti lunghi; permetrina; zanzariere. <i>Aedes</i> di giorno; <i>Culex</i> e flebotomi di notte.",
         "Controllo dei vettori: <b>eliminare l’acqua stagnante</b>, larvicidi; <i>Wolbachia</i> riduce la dengue.",
-        "Vaccini: <b>febbre gialla</b> (vivo, una dose per la vita), <b>JE</b> (inattivato, 2 dosi), <b>dengue TAK-003</b> (vivo, dai 4 anni), <b>chikungunya</b> (VLP Vimkunya; il vivo Ixchiq è soggetto a restrizioni).",
+        "Vaccini: febbre gialla (vivo, una dose per la vita), JE (inattivato, 2 dosi), <b>dengue TAK-003</b> (vivo, dai 4 anni), chikungunya (VLP Vimkunya; il vivo Ixchiq è soggetto a restrizioni).",
         "<b>Dengvaxia solo per i sieropositivi</b>.",
         "Vaccino antiamarillico controindicato: lattanti &lt;6 mesi, malattie del timo, immunosoppressione grave.",
         "Nessun vaccino per Zika, West Nile, Toscana, Oropouche."
@@ -177,7 +172,7 @@ window.REVISION[21] = {
           ["Febbre gialla 17D", "Vivo", "Una dose per la vita; non nell’immunosoppressione grave"],
           ["Encefalite giapponese", "Inattivato", "2 dosi; viaggiatori nell’Asia rurale"],
           ["Dengue TAK-003", "Vivo, tetravalente", "UE dai 4 anni, 2 dosi"],
-          ["Dengue CYD-TDV", "Vivo", "<b>Solo se dengue pregressa</b>"],
+          ["Dengue CYD-TDV", "Vivo", "Solo se dengue pregressa"],
           ["Chikungunya VLP", "Non vivo", "Dose singola dai 12 anni"],
           ["Zika, WNV, Toscana, Oropouche", "—", "Nessuno"]
         ]},

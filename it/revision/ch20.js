@@ -4,9 +4,9 @@ window.REVISION[20] = {
   sections: {
     "1": {
       summary: [
-        "Le zecche sono <b>aracnidi</b>: larva → ninfa → adulto, un pasto di sangue per stadio. Le <b>ninfe</b> (1–2 mm) trasmettono la maggior parte dei casi di Lyme.",
+        "Le zecche sono <b>aracnidi</b>: larva → ninfa → adulto, un pasto di sangue per stadio. Le ninfe (1–2 mm) trasmettono la maggior parte dei casi di Lyme.",
         "Le zecche dure si nutrono per giorni; quelle molli per pochi minuti di notte (puntura inavvertita).",
-        "<b>Tempo alla trasmissione</b>: <i>Borrelia</i> dopo 36–48 h; rickettsie ore; <b>virus TBE minuti</b>.",
+        "<b>Tempo alla trasmissione</b>: <i>Borrelia</i> dopo 36–48 h; rickettsie ore; virus TBE minuti.",
         "Vettori: <i>Ixodes ricinus</i> (Lyme, TBE, <i>Anaplasma</i>) in Europa; <b>zecca bruna del cane → <i>R. conorii</i></b>; <i>Hyalomma</i> → CCHF.",
         "<i>B. afzelii</i> → cute; <b><i>B. garinii</i> → sistema nervoso</b>; <i>B. burgdorferi</i> s.s. → artrite (USA).",
         "La maggior parte degli agenti non cresce nelle colture di routine: PCR, sierologia, strisci."
@@ -37,13 +37,13 @@ window.REVISION[20] = {
     },
     "2": {
       summary: [
-        "<b>Lyme</b>: la malattia trasmessa da vettori più frequente della zona temperata settentrionale; Italia: <b>Nord-Est</b>; picco giugno–agosto.",
-        "<b>Febbre bottonosa del Mediterraneo</b>: endemica nel <b>Sud Italia e nelle isole</b> (Sicilia, Sardegna, Calabria), estate, cani.",
+        "Lyme: la malattia trasmessa da vettori più frequente della zona temperata settentrionale; Italia: <b>Nord-Est</b>; picco giugno–agosto.",
+        "<b>Febbre bottonosa del Mediterraneo</b>: endemica nel Sud Italia e nelle isole (Sicilia, Sardegna, Calabria), estate, cani.",
         "<i>R. africae</i>: viaggiatori dall’Africa subsahariana. La RMSF (Americhe) è la più letale.",
         "Tularemia: lepri, roditori, acqua, aerosol; <b>nessuna trasmissione interumana</b>; agente di bioterrorismo.",
         "Babesiosi in Europa: <i>B. divergens</i> nei pazienti <b>splenectomizzati</b>.",
-        "<b>TBE</b>: Europa centrale/settentrionale fino all’Asia; Italia Nord-Est; anche <b>latte crudo</b>.",
-        "<b>CCHF</b>: Africa, Balcani, Turchia, <b>Spagna</b>; sangue del bestiame; <b>nosocomiale</b>; letalità 10–40%."
+        "TBE: Europa centrale/settentrionale fino all’Asia; Italia Nord-Est; anche <b>latte crudo</b>.",
+        "CCHF: Africa, Balcani, Turchia, Spagna; sangue del bestiame; <b>nosocomiale</b>; letalità 10–40%."
       ],
       visuals: [
         { type: "compare", title: "Infezioni da zecche in Italia", cols: [
@@ -60,9 +60,9 @@ window.REVISION[20] = {
     },
     "3": {
       summary: [
-        "<i>Borrelia</i> passa da <b>OspA → OspC</b>; si diffonde in modo centrifugo (EM), poi a nervi, cuore, articolazioni. <b>Nessuna tossina</b>: infiammazione dell’ospite.",
+        "<i>Borrelia</i> passa da OspA → OspC; si diffonde in modo centrifugo (EM), poi a nervi, cuore, articolazioni. <b>Nessuna tossina</b>: infiammazione dell’ospite.",
         "L’artrite di Lyme refrattaria è <b>immunomediata</b>.",
-        "Rickettsie: <b>escara</b> nel sito della puntura, poi <b>vasculite endoteliale</b> → perdita capillare, iponatriemia, danno d’organo.",
+        "Rickettsie: escara nel sito della puntura, poi <b>vasculite endoteliale</b> → perdita capillare, iponatriemia, danno d’organo.",
         "<i>Anaplasma</i> (neutrofili), <i>Ehrlichia</i> (monociti) formano <b>morule</b>.",
         "<i>Babesia</i>: globuli rossi, emolisi; <b>la milza la elimina</b>; nessuna fase epatica, nessun pigmento.",
         "Febbre ricorrente: <b>variazione antigenica</b> → recidive.",
@@ -82,13 +82,13 @@ window.REVISION[20] = {
     },
     "4": {
       summary: [
-        "<b>EM</b>: eritema in espansione <b>≥5 cm</b>, 3–30 giorni. Disseminata: EM multipli, <b>paralisi facciale (bilaterale)</b>, Bannwarth, <b>blocco AV</b>. Tardiva: artrite del ginocchio, ACA.",
-        "<b>Febbre bottonosa</b>: febbre alta + <b>tache noire</b> + esantema maculopapulare anche <b>palmo-plantare</b>.",
+        "EM: eritema in espansione ≥5 cm, 3–30 giorni. Disseminata: EM multipli, <b>paralisi facciale (bilaterale)</b>, Bannwarth, blocco AV. Tardiva: artrite del ginocchio, ACA.",
+        "<b>Febbre bottonosa</b>: febbre alta + tache noire + esantema maculopapulare anche palmo-plantare.",
         "RMSF: esantema petecchiale da polsi e caviglie; spesso senza escara; fatale se non trattata.",
         "Anaplasmosi/ehrlichiosi: febbre + <b>leucopenia, piastrinopenia, transaminasi aumentate</b>.",
         "Tularemia: <b>ulcera + linfonodo suppurato</b>; orofaringea dopo acqua contaminata.",
         "Babesiosi: simil-malarica, <b>emolisi</b>, grave se asplenico.",
-        "TBE: <b>bifasica</b> → meningite/encefalite/paralisi flaccida. CCHF: febbre → <b>emorragie</b> dal giorno 3–5."
+        "TBE: bifasica → meningite/encefalite/paralisi flaccida. CCHF: febbre → <b>emorragie</b> dal giorno 3–5."
       ],
       visuals: [
         { type: "timeline", title: "Stadi della borreliosi di Lyme", points: [
@@ -121,12 +121,12 @@ window.REVISION[20] = {
         "Neuroborreliosi: <b>pleiocitosi liquorale + anticorpi intratecali</b> (CXCL13 di supporto).",
         "<b>Non testare</b> sintomi aspecifici, punture asintomatiche o la zecca.",
         "Febbri maculose: <b>trattare sul sospetto</b>; PCR sull’escara precocemente; sierologia IFA appaiata più tardi.",
-        "Anaplasma/Ehrlichia: <b>PCR su sangue</b>, morule. Tularemia: sierologia, PCR; <b>avvisare il laboratorio</b>.",
-        "Babesiosi: striscio (<b>croce di Malta</b>, nessun pigmento) + PCR + parassitemia. TBE: IgM su siero/liquor (reazioni crociate tra flavivirus). CCHF: <b>isolamento</b>, RT-PCR."
+        "Anaplasma/Ehrlichia: PCR su sangue, morule. Tularemia: sierologia, PCR; <b>avvisare il laboratorio</b>.",
+        "Babesiosi: striscio (<b>croce di Malta</b>, nessun pigmento) + PCR + parassitemia. TBE: IgM su siero/liquor (reazioni crociate tra flavivirus). CCHF: isolamento, RT-PCR."
       ],
       visuals: [
         { type: "table", title: "Esami preferiti", head: ["Malattia", "Precocemente", "Più tardi"], rows: [
-          ["Lyme (EM)", "<b>Clinica</b>", "Non necessari"],
+          ["Lyme (EM)", "Clinica", "Non necessari"],
           ["Lyme (disseminata)", "—", "Sierologia a due livelli; indice liquorale"],
           ["Febbri maculose", "PCR sull’escara", "IFA appaiata"],
           ["Anaplasmosi / ehrlichiosi", "PCR su sangue, morule", "IFA appaiata"],
@@ -144,19 +144,19 @@ window.REVISION[20] = {
     },
     "6": {
       summary: [
-        "<b>La doxiciclina è il farmaco chiave</b>: Lyme, <b>tutte le rickettsiosi</b>, anaplasmosi/ehrlichiosi, <b>a ogni età</b>.",
+        "<b>La doxiciclina è il farmaco chiave</b>: Lyme, tutte le rickettsiosi, anaplasmosi/ehrlichiosi, a ogni età.",
         "EM: doxiciclina 10 gg (amoxicillina/cefuroxima 14 gg). Neuro: doxiciclina orale o ceftriaxone e.v. 14–21 gg. Artrite 28 gg.",
         "Cardite di Lyme: PR ≥300 ms → ricovero, pacing temporaneo; <b>nessun pacemaker definitivo</b>.",
         "PTLDS: <b>nessuna antibioticoterapia prolungata</b>.",
         "Febbre bottonosa: doxiciclina empirica; <b>evitare i fluorochinoloni</b>; β-lattamici inattivi.",
-        "Tularemia: <b>ciprofloxacina</b> (lieve), <b>gentamicina</b> (grave). Babesiosi: <b>atovaquone + azitromicina</b>; exsanguinotrasfusione se &gt;10%.",
+        "Tularemia: ciprofloxacina (lieve), gentamicina (grave). Babesiosi: <b>atovaquone + azitromicina</b>; exsanguinotrasfusione se &gt;10%.",
         "Febbre ricorrente: attendersi la <b>Jarisch-Herxheimer</b>. TBE: supporto. CCHF: supporto, controllo delle infezioni."
       ],
       visuals: [
         { type: "table", title: "Quale farmaco", head: ["Infezione", "Prima linea"], rows: [
           ["Borreliosi di Lyme", "Doxiciclina / amoxicillina / cefuroxima; ceftriaxone se grave"],
-          ["Rickettsiosi", "<b>Doxiciclina</b> (tutte le età)"],
-          ["Anaplasmosi / ehrlichiosi", "<b>Doxiciclina</b> (tutte le età)"],
+          ["Rickettsiosi", "Doxiciclina (tutte le età)"],
+          ["Anaplasmosi / ehrlichiosi", "Doxiciclina (tutte le età)"],
           ["Tularemia", "Ciprofloxacina (lieve) / gentamicina (grave)"],
           ["Babesiosi", "Atovaquone + azitromicina"],
           ["Febbre ricorrente", "Doxiciclina / penicillina / ceftriaxone"],
@@ -191,7 +191,7 @@ window.REVISION[20] = {
     },
     "8": {
       summary: [
-        "Evitare le punture: sentieri, pantaloni lunghi nei calzini, abiti chiari, <b>DEET / icaridina</b>, permetrina sugli indumenti, <b>controllo quotidiano delle zecche</b>.",
+        "Evitare le punture: sentieri, pantaloni lunghi nei calzini, abiti chiari, DEET / icaridina, permetrina sugli indumenti, <b>controllo quotidiano delle zecche</b>.",
         "Rimuovere con <b>pinzette a punta sottile</b>, trazione costante verso l’alto; niente olio, alcol, calore; osservare il sito per 30 giorni.",
         "PEP per Lyme (USA): dose singola di doxiciclina entro 72 h solo se <i>Ixodes</i> + area endemica + <b>attaccata da ≥36 h</b>. Europa: osservare.",
         "Nessun vaccino autorizzato per Lyme (candidato OspA in fase 3).",

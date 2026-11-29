@@ -8,7 +8,7 @@ window.REVISION[3] = {
         "<b><i>S. aureus</i></b> è oggi la causa più frequente: acuta, distruttiva, anche su valvole normali.",
         "Streptococchi orali (viridanti): subacuta, di solito sensibili alla penicillina. <b><i>S. gallolyticus</i> → colonscopia</b>.",
         "<b><i>E. faecalis</i></b> in aumento; resistente alle cefalosporine, spesso con resistenza di alto livello agli aminoglicosidi.",
-        "<b>CoNS</b>: protesi valvolari e dispositivi. <b>HACEK</b>: gram-negativi esigenti, vegetazioni grandi.",
+        "CoNS: protesi valvolari e dispositivi. <b>HACEK</b>: gram-negativi esigenti, vegetazioni grandi.",
         "EI a coltura negativa: <i>Coxiella</i>, <i>Bartonella</i>, <i>Brucella</i>, <i>T. whipplei</i> → sierologia e PCR."
       ],
       visuals: [
@@ -31,18 +31,13 @@ window.REVISION[3] = {
     "2": {
       summary: [
         "Incidenza <b>3–10 / 100.000</b> all'anno e in aumento, molto più alta negli anziani; uomini ≈2×.",
-        "Mortalità intraospedaliera <b>15–30%</b>; circa la <b>metà</b> richiede chirurgia.",
-        "<b>Mitrale</b> ≈41% e <b>aortica</b> ≈38% le più spesso infette; <b>tricuspide nei PWID</b>.",
-        "Circa <b>un quarto</b> correlato all'assistenza. Nei Paesi a basso reddito: <b>cardiopatia reumatica</b>.",
-        "PVE: <b>precoce &lt;1 anno</b> (stafilococchi perioperatori) vs <b>tardiva ≥1 anno</b> (come la nativa).",
+        "Mortalità intraospedaliera <b>15–30%</b>; circa la metà richiede chirurgia.",
+        "Mitrale ≈41% e aortica ≈38% le più spesso infette; <b>tricuspide nei PWID</b>.",
+        "Circa un quarto correlato all'assistenza. Nei Paesi a basso reddito: <b>cardiopatia reumatica</b>.",
+        "PVE: <b>precoce &lt;1 anno</b> (stafilococchi perioperatori) vs tardiva ≥1 anno (come la nativa).",
         "Rischio più alto: <b>EI pregressa, protesi valvolari, cardiopatie congenite cianogene, VAD</b>."
       ],
       visuals: [
-        { type: "stats", items: [
-          { v: "17,7%", l: "mortalità intraospedaliera (coorte ICE-PCS)" },
-          { v: "48%", l: "sottoposti a chirurgia" },
-          { v: "≈ 1/4", l: "correlata all'assistenza" }
-        ]},
         { type: "bars", title: "Valvola coinvolta", unit: "%", max: 50, rows: [
           { label: "Mitrale", v: 41 }, { label: "Aortica", v: 38 }
         ], caption: "La tricuspide prevale nelle persone che si iniettano droghe." },
@@ -56,7 +51,7 @@ window.REVISION[3] = {
     "3": {
       summary: [
         "La ricetta: <b>endotelio danneggiato + batteriemia transitoria + adesine batteriche</b>.",
-        "Il flusso turbolento danneggia il lato a bassa pressione: <b>versante atriale della mitrale</b>, <b>versante ventricolare dell'aortica</b>.",
+        "Il flusso turbolento danneggia il lato a bassa pressione: versante atriale della mitrale, <b>versante ventricolare dell'aortica</b>.",
         "La vegetazione sterile di piastrine e fibrina (NBTE) viene colonizzata durante una <b>batteriemia transitoria</b>, per lo più da masticazione e spazzolamento quotidiani.",
         "<i>S. aureus</i> può invadere l'<b>endotelio integro</b>.",
         "I batteri dentro la vegetazione sono densi, a crescita lenta e protetti → <b>terapia lunga e battericida</b> e spesso chirurgia.",
@@ -80,8 +75,8 @@ window.REVISION[3] = {
     },
     "4": {
       summary: [
-        "<b>Acuta</b> (giorni, settica, <i>S. aureus</i>) vs <b>subacuta</b> (settimane–mesi, calo ponderale, streptococchi viridanti).",
-        "<b>Febbre</b> fino al 90%; <b>soffio</b> ≈85% (l'indizio è un nuovo soffio da rigurgito).",
+        "Acuta (giorni, settica, <i>S. aureus</i>) vs <b>subacuta</b> (settimane–mesi, calo ponderale, streptococchi viridanti).",
+        "<b>Febbre</b> fino al 90%; soffio ≈85% (l'indizio è un nuovo soffio da rigurgito).",
         "<b>Scompenso cardiaco</b> in un terzo: principale indicazione chirurgica e principale causa di morte.",
         "Emboli clinici 20–25%, <b>ictus ≈17%</b>; gli emboli cerebrali silenti sono molto più frequenti alla RM.",
         "EI destra (PWID): tosse, dolore pleuritico, <b>noduli polmonari multipli escavati</b>, spesso senza soffio.",
@@ -92,8 +87,8 @@ window.REVISION[3] = {
           { label: "Febbre", v: 90 }, { label: "Soffio", v: 85 }, { label: "Scompenso cardiaco", v: 33, t: "≈ 1/3" }, { label: "Eventi embolici clinici", v: 22, t: "20–25%" }, { label: "Ictus", v: 17, tone: "warn" }
         ]},
         { type: "table", title: "Segni periferici", head: ["Segno", "Cosa", "Meccanismo"], rows: [
-          ["Noduli di Osler", "Noduli <b>dolenti</b> sui polpastrelli di dita delle mani e dei piedi", "Immunologico"],
-          ["Lesioni di Janeway", "Macule <b>non dolenti</b> sui palmi e sulle piante", "Microemboli settici"],
+          ["Noduli di Osler", "Noduli dolenti sui polpastrelli di dita delle mani e dei piedi", "Immunologico"],
+          ["Lesioni di Janeway", "Macule non dolenti sui palmi e sulle piante", "Microemboli settici"],
           ["Macchie di Roth", "Emorragie retiniche a centro pallido", "Immunologico"],
           ["Emorragie a scheggia", "Strie scure sotto le unghie", "Microemboli (aspecifiche)"],
           ["Petecchie congiuntivali", "Congiuntiva, palato", "Vascolare"]
@@ -102,12 +97,12 @@ window.REVISION[3] = {
     },
     "5": {
       summary: [
-        "Sospettare l'EI: febbre + predisposizione, febbre + nuovo soffio, febbre + emboli, <b>microrganismo tipico nel sangue</b>. <b>Batteriemia da <i>S. aureus</i> → sempre ecocardiogramma</b>.",
+        "Sospettare l'EI: febbre + predisposizione, febbre + nuovo soffio, febbre + emboli, microrganismo tipico nel sangue. <b>Batteriemia da <i>S. aureus</i> → sempre ecocardiogramma</b>.",
         "<b>≥3 set di emocolture prima degli antibiotici</b>; ripetere ogni 24–72 h fino alla negativizzazione.",
-        "<b>Prima l'ETT</b>, poi l'<b>ETE</b> (protesi valvolari, dispositivi, ascesso); ripetere a 5–7 giorni se il sospetto persiste.",
+        "<b>Prima l'ETT</b>, poi l'ETE (protesi valvolari, dispositivi, ascesso); ripetere a 5–7 giorni se il sospetto persiste.",
         "TC cardiaca per le complicanze perivalvolari; <b>PET/TC con FDG</b> per protesi valvolari ed elettrocateteri.",
         "A coltura negativa (5–10%): per lo più <b>antibiotici precedenti</b>; poi sierologia (IgG di fase I anti-<i>Coxiella</i> ≥1:800), PCR, PCR 16S sulla valvola.",
-        "<b>Certa</b>: 2 maggiori, o 1 maggiore + 3 minori, o 5 minori. <b>Possibile</b>: 1 maggiore + 1 minore, o 3 minori."
+        "Certa: 2 maggiori, o 1 maggiore + 3 minori, o 5 minori. <b>Possibile</b>: 1 maggiore + 1 minore, o 3 minori."
       ],
       visuals: [
         { type: "compare", title: "Duke-ISCVID 2023: criteri maggiori", cols: [
@@ -119,9 +114,9 @@ window.REVISION[3] = {
           { h: "", items: ["Predisposizione", "Febbre &gt;38 °C", "Fenomeni vascolari (emboli, Janeway, aneurisma micotico)", "Fenomeni immunologici (Osler, Roth, GN)", "Microbiologia che non soddisfa il criterio maggiore", "Attività alla PET &lt;3 mesi dopo l'impianto", "Nuovo soffio se ecocardiogramma non disponibile"] }
         ]},
         { type: "table", title: "Classificazione", head: ["Categoria", "Regola"], rows: [
-          ["<b>Certa</b>", "Anatomia patologica, o 2 maggiori, o 1 maggiore + 3 minori, o 5 minori"],
-          ["<b>Possibile</b>", "1 maggiore + 1 minore, o 3 minori"],
-          ["<b>Esclusa</b>", "Diagnosi alternativa solida; o risoluzione con ≤4 giorni di antibiotici; o nessun reperto all'intervento/autopsia"]
+          ["Certa", "Anatomia patologica, o 2 maggiori, o 1 maggiore + 3 minori, o 5 minori"],
+          ["Possibile", "1 maggiore + 1 minore, o 3 minori"],
+          ["Esclusa", "Diagnosi alternativa solida; o risoluzione con ≤4 giorni di antibiotici; o nessun reperto all'intervento/autopsia"]
         ]},
         { type: "algo", title: "Percorso di imaging", nodes: [
           { q: "EI sospetta", opts: [{ when: "Per prima", to: "ETT", next: true }] },
@@ -136,12 +131,12 @@ window.REVISION[3] = {
     "6": {
       summary: [
         "<b>Battericida, ad alte dosi, e.v., prolungata</b>: nativa 4–6 settimane, protesica ≥6 settimane, contate dalla prima emocoltura negativa.",
-        "Empirica: NVE comunitaria / PVE tardiva → <b>ampicillina + ceftriaxone</b> (o + cloxacillina + gentamicina); PVE precoce / correlata all'assistenza → <b>vancomicina + gentamicina + rifampicina</b>.",
-        "MSSA → <b>flucloxacillina o cefazolina</b>, <b>niente gentamicina</b> nell'EI su valvola nativa. MRSA → vancomicina o daptomicina.",
+        "Empirica: NVE comunitaria / PVE tardiva → ampicillina + ceftriaxone (o + cloxacillina + gentamicina); PVE precoce / correlata all'assistenza → <b>vancomicina + gentamicina + rifampicina</b>.",
+        "MSSA → <b>flucloxacillina o cefazolina</b>, niente gentamicina nell'EI su valvola nativa. MRSA → vancomicina o daptomicina.",
         "<b>Rifampicina solo con materiale protesico</b>, iniziata dopo il controllo della batteriemia.",
         "<b><i>E. faecalis</i> → ampicillina + ceftriaxone</b> (sinergia, efficace con HLAR, nessuna nefrotossicità).",
         "EI sinistra stabile: <b>passaggio all'orale</b> dopo ≥10 giorni e.v. (POET).",
-        "Chirurgia in ≈50%: <b>scompenso cardiaco</b>, <b>infezione non controllata</b>, <b>prevenzione degli emboli</b>. EI su dispositivo → rimuovere l'intero sistema."
+        "Chirurgia in ≈50%: scompenso cardiaco, <b>infezione non controllata</b>, prevenzione degli emboli. EI su dispositivo → rimuovere l'intero sistema."
       ],
       visuals: [
         { type: "table", title: "Terapia mirata", head: ["Microrganismo", "Farmaco", "Nota"], rows: [
@@ -149,9 +144,9 @@ window.REVISION[3] = {
           ["MSSA", "Flucloxacillina / cefazolina", "Niente gentamicina nella NVE"],
           ["MRSA", "Vancomicina o daptomicina", ""],
           ["PVE stafilococcica", "Farmaco di base + rifampicina + gentamicina (2 sett.)", "Rifampicina per il biofilm"],
-          ["<i>E. faecalis</i>", "<b>Ampicillina + ceftriaxone</b>", "6 settimane"],
+          ["<i>E. faecalis</i>", "Ampicillina + ceftriaxone", "6 settimane"],
           ["HACEK", "Ceftriaxone", ""],
-          ["Funghi", "L-AmB o echinocandina + <b>chirurgia</b>", "Poi soppressione con azolo"],
+          ["Funghi", "L-AmB o echinocandina + chirurgia", "Poi soppressione con azolo"],
           ["<i>C. burnetii</i>", "Doxiciclina + idrossiclorochina", "≥18 mesi"]
         ]},
         { type: "ladder", title: "Chirurgia: tempistica", steps: [
@@ -167,7 +162,7 @@ window.REVISION[3] = {
     "7": {
       summary: [
         "Emocolture ogni 24–72 h fino alla negativizzazione; <b>batteriemia persistente</b> → estensione perivalvolare, focus metastatico, dispositivo, resistenza.",
-        "Monitorare febbre, proteina C reattiva, funzione renale, <b>livelli dei farmaci</b>; ECG per un <b>nuovo blocco AV (ascesso della radice aortica)</b>.",
+        "Monitorare febbre, proteina C reattiva, funzione renale, livelli dei farmaci; ECG per un <b>nuovo blocco AV (ascesso della radice aortica)</b>.",
         "Ecocardiogramma a fine terapia come nuovo basale; follow-up a 1, 3, 6, 12 mesi.",
         "<b>Recidiva</b> = stesso microrganismo, di solito &lt;6 mesi. Rischio di nuovo episodio 2–6%, più alto nei PWID, nella PVE, in dialisi.",
         "Emocolture prima di qualsiasi antibiotico per le febbri future; controllo odontoiatrico; colonscopia dopo <i>S. gallolyticus</i>; servizi per le dipendenze."
@@ -182,7 +177,7 @@ window.REVISION[3] = {
     "8": {
       summary: [
         "Nessun vaccino. L'<b>igiene orale e dentale</b> è il cardine; igiene cutanea; gestione asettica dei cateteri; decolonizzazione da <i>S. aureus</i> prima della cardiochirurgia.",
-        "Profilassi antibiotica solo per i <b>pazienti ad alto rischio</b> + <b>procedure odontoiatriche ad alto rischio</b> (manipolazione gengivale o periapicale, perforazione della mucosa).",
+        "Profilassi antibiotica solo per i pazienti ad alto rischio + <b>procedure odontoiatriche ad alto rischio</b> (manipolazione gengivale o periapicale, perforazione della mucosa).",
         "Farmaco: <b>amoxicillina o ampicillina</b> dose singola 30–60 min prima. Allergia: azitromicina, claritromicina o doxiciclina.",
         "<b>La clindamicina non è più raccomandata</b> (<i>C. difficile</i>).",
         "Non per: anestesia in tessuto sano, carie superficiali, radiografie, regolazioni ortodontiche; procedure respiratorie, GI, genitourinarie o cutanee."

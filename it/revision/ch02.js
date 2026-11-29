@@ -4,18 +4,18 @@ window.REVISION[2] = {
   sections: {
     "1": {
       summary: [
-        "Adulti: <b><i>S. pneumoniae</i></b> e <b><i>N. meningitidis</i></b>. Neonati: <b>GBS, <i>E. coli</i>, <i>Listeria</i></b>.",
-        "<b><i>Listeria</i></b> (bacillo gram-positivo, trasmesso con gli alimenti): neonati, <b>&gt;50 anni</b>, gravidanza, immunodepressione. <b>Resistente a tutte le cefalosporine</b>.",
+        "Adulti: <i>S. pneumoniae</i> e <i>N. meningitidis</i>. Neonati: <b>GBS, <i>E. coli</i>, <i>Listeria</i></b>.",
+        "<i>Listeria</i> (bacillo gram-positivo, trasmesso con gli alimenti): neonati, &gt;50 anni, gravidanza, immunodepressione. <b>Resistente a tutte le cefalosporine</b>.",
         "Dopo neurochirurgia, shunt, drenaggi: <b><i>S. aureus</i>, CoNS, gram-negativi compreso <i>Pseudomonas</i></b>.",
         "Lo pneumococco ha <b>breakpoint più bassi per la meningite</b> (EUCAST): controllarli sempre.",
-        "Principali diagnosi differenziali: <b>virale</b> (enterovirus i più frequenti, HSV-2, VZV, Toscana, TBE, West Nile), <b>tubercolare</b>, <b>criptococcica</b>."
+        "Principali diagnosi differenziali: virale (enterovirus i più frequenti, HSV-2, VZV, Toscana, TBE, West Nile), tubercolare, <b>criptococcica</b>."
       ],
       visuals: [
         { type: "table", title: "Chi la causa, per età e contesto", head: ["Paziente", "Patogeni principali"], rows: [
           ["Neonato &lt;1 mese", "GBS, <i>E. coli</i>, <i>Listeria</i>"],
           ["1–23 mesi", "Pneumococco, meningococco, GBS, <i>H. influenzae</i>, <i>E. coli</i>"],
-          ["2–50 anni", "<b>Meningococco, pneumococco</b>"],
-          ["&gt;50 anni / immunocompromessi", "Pneumococco, meningococco, <b><i>Listeria</i></b>, gram-negativi"],
+          ["2–50 anni", "Meningococco, pneumococco"],
+          ["&gt;50 anni / immunocompromessi", "Pneumococco, meningococco, <i>Listeria</i>, gram-negativi"],
           ["Frattura cranica, fistola liquorale", "Pneumococco, <i>H. influenzae</i>, streptococco di gruppo A"],
           ["Neurochirurgia, shunt, drenaggio", "<i>S. aureus</i>, CoNS, gram-negativi compreso <i>Pseudomonas</i>, <i>C. acnes</i>"]
         ]},
@@ -29,7 +29,7 @@ window.REVISION[2] = {
     },
     "2": {
       summary: [
-        "OMS: circa <b>1 paziente su 6</b> con meningite batterica muore; <b>1 sopravvissuto su 5</b> ha sequele gravi.",
+        "OMS: circa 1 paziente su 6 con meningite batterica muore; <b>1 sopravvissuto su 5</b> ha sequele gravi.",
         "I vaccini coniugati (Hib, pneumococco, meningococco) hanno ridotto l'incidenza; l'età mediana è aumentata; il <b>rimpiazzo sierotipico</b> pneumococcico compensa in parte il guadagno.",
         "Mortalità: <b>pneumococcica ≈30%</b> vs meningococcica ≈7%.",
         "Europa: la malattia meningococcica è rara, prevale il <b>sierogruppo B</b>; picchi nei lattanti e negli adolescenti.",
@@ -55,7 +55,7 @@ window.REVISION[2] = {
         "Altre vie: infezione ORL contigua, fistola liquorale, neurochirurgia; <i>Listeria</i> dall'intestino.",
         "Il liquor contiene poco complemento e poche immunoglobuline: i batteri <b>si moltiplicano liberamente</b>.",
         "<b>È l'infiammazione a causare il danno</b> (peggiore dopo la lisi indotta dagli antibiotici): edema, ipertensione endocranica, vasculite e infarti, idrocefalo, danno cocleare.",
-        "Per questo il <b>desametasone</b> si somministra <b>prima o insieme</b> alla prima dose di antibiotico."
+        "Per questo il desametasone si somministra <b>prima o insieme</b> alla prima dose di antibiotico."
       ],
       visuals: [
         { type: "flow", title: "Cinque passaggi verso la meningite", steps: [
@@ -74,12 +74,12 @@ window.REVISION[2] = {
     },
     "4": {
       summary: [
-        "La <b>triade classica</b> (febbre, rigidità nucale, alterazione dello stato mentale) è presente solo nel <b>44%</b>, ma il <b>95%</b> ha <b>2 su 4</b>: cefalea, febbre, rigidità nucale, alterazione dello stato mentale.",
+        "La <b>triade classica</b> (febbre, rigidità nucale, alterazione dello stato mentale) è presente solo nel 44%, ma il 95% ha 2 su 4: cefalea, febbre, rigidità nucale, alterazione dello stato mentale.",
         "Kernig e Brudzinski: specifici, <b>non sensibili</b>.",
         "<b>Esantema petecchiale o purpurico che non scompare alla pressione</b> = meningococco fino a prova contraria.",
         "Lattanti: febbre o ipotermia, irritabilità, difficoltà di alimentazione, <b>fontanella bombata</b>; la rigidità nucale spesso manca.",
         "Confusione, alterazioni del comportamento, crisi convulsive o segni focali → pensare all'<b>encefalite</b> (HSV-1) → aciclovir.",
-        "<b>TB</b>: subacuta in 1–3 settimane, paralisi dei nervi cranici (VI). <b>Criptococco</b>: cefalea insidiosa nell'HIV avanzato, pressione molto elevata."
+        "TB: subacuta in 1–3 settimane, paralisi dei nervi cranici (VI). <b>Criptococco</b>: cefalea insidiosa nell'HIV avanzato, pressione molto elevata."
       ],
       visuals: [
         { type: "bars", title: "Quanto spesso sono presenti i segni classici (adulti)", unit: "%", max: 100, rows: [
@@ -107,7 +107,7 @@ window.REVISION[2] = {
         "Se la rachicentesi viene ritardata: <b>emocolture → desametasone + antibiotici → TC → rachicentesi</b>.",
         "Liquor: pressione di apertura, cellule, <b>rapporto glicorrachia/glicemia</b>, proteine, colorazione di Gram, coltura, PCR.",
         "Batterica: <b>&gt;1.000 neutrofili, rapporto ≤0,4, proteine &gt;1 g/l</b>. Virale: linfociti, glucosio normale.",
-        "TB: Xpert Ultra, grande volume di liquor, potenziamento basale alla RM. Criptococco: <b>CrAg</b>. <b>Test HIV per tutti</b>."
+        "TB: Xpert Ultra, grande volume di liquor, potenziamento basale alla RM. Criptococco: CrAg. <b>Test HIV per tutti</b>."
       ],
       visuals: [
         { type: "algo", title: "Sospetta meningite batterica", nodes: [
@@ -118,10 +118,10 @@ window.REVISION[2] = {
           ]}
         ], caption: "Dopo gli antibiotici, cellule, biochimica e PCR del liquor restano informative per alcune ore; la resa della coltura diminuisce." },
         { type: "table", title: "Quadri liquorali", head: ["", "Batterica", "Virale", "Tubercolare", "Criptococcica"], rows: [
-          ["Pressione di apertura", "↑", "Normale / ↑", "↑", "<b>Marcatamente ↑</b>"],
-          ["Leucociti /µl", "<b>&gt;1.000, neutrofili</b>", "10–500, linfociti", "50–500, linfociti", "Bassi–moderati, linfociti"],
-          ["Glucosio liquor:sangue", "<b>≤0,4</b>", "Normale", "<b>Molto basso</b>", "Normale / basso"],
-          ["Proteine g/l", "<b>&gt;1</b>", "Normali / lieve ↑", "<b>1–5</b>", "↑"],
+          ["Pressione di apertura", "↑", "Normale / ↑", "↑", "Marcatamente ↑"],
+          ["Leucociti /µl", "&gt;1.000, neutrofili", "10–500, linfociti", "50–500, linfociti", "Bassi–moderati, linfociti"],
+          ["Glucosio liquor:sangue", "≤0,4", "Normale", "Molto basso", "Normale / basso"],
+          ["Proteine g/l", "&gt;1", "Normali / lieve ↑", "1–5", "↑"],
           ["Test chiave", "Gram, coltura, PCR", "PCR per enterovirus, HSV, VZV", "Xpert MTB/RIF Ultra, coltura", "CrAg, inchiostro di china"]
         ], caption: "Normale: pressione &lt;20 cmH₂O, &lt;5 cellule, rapporto ≥0,6, proteine &lt;0,45 g/l. La virale precoce può essere neutrofila; la batterica parzialmente trattata può sembrare asettica." }
       ]
@@ -132,7 +132,7 @@ window.REVISION[2] = {
         "1 mese–50 anni: <b>ceftriaxone/cefotaxime ± vancomicina</b> (dove circolano pneumococchi resistenti).",
         "&gt;50 anni, immunocompromessi, gravidanza, alcol: <b>+ ampicillina/amoxicillina</b> per <i>Listeria</i>.",
         "Correlata all'assistenza: <b>vancomicina + cefepime, ceftazidime o meropenem</b>; rimuovere i dispositivi infetti.",
-        "<b>Desametasone</b> prima o insieme alla prima dose, per 4 giorni; beneficio soprattutto nella meningite <b>pneumococcica</b> nei Paesi ad alto reddito. Non nei neonati; <b>mai nella meningite criptococcica</b>.",
+        "Desametasone prima o insieme alla prima dose, per 4 giorni; beneficio soprattutto nella meningite pneumococcica nei Paesi ad alto reddito. Non nei neonati; <b>mai nella meningite criptococcica</b>.",
         "Meningite TB: 2 mesi HRZE + 10 mesi HR, con corticosteroidi. Criptococcica: amfotericina liposomiale + flucitosina, rachicentesi evacuative, rinviare la ART.",
         "Precauzioni per droplet per le prime 24 h; notifica alle autorità sanitarie."
       ],
@@ -159,10 +159,10 @@ window.REVISION[2] = {
     },
     "7": {
       summary: [
-        "Attendersi un miglioramento entro <b>48 h</b>. Altrimenti: <b>ripetere la rachicentesi</b> ed eseguire imaging. Nessuna rachicentesi di routine a fine terapia.",
+        "Attendersi un miglioramento entro 48 h. Altrimenti: <b>ripetere la rachicentesi</b> ed eseguire imaging. Nessuna rachicentesi di routine a fine terapia.",
         "Imaging in caso di peggioramento: idrocefalo, infarto, trombosi venosa, empiema subdurale, ascesso. Trattare la fonte ORL.",
         "<b>Esame dell'udito per ogni sopravvissuto</b>, precoce dopo meningite pneumococcica (l'ossificazione cocleare può impedire un impianto).",
-        "Pneumococcica ricorrente → cercare <b>fistola liquorale</b>, deficit di immunoglobuline, asplenia. Meningococcica ricorrente o sierogruppi rari → <b>complemento</b> (CH50, AH50). Test HIV in tutti."
+        "Pneumococcica ricorrente → cercare <b>fistola liquorale</b>, deficit di immunoglobuline, asplenia. Meningococcica ricorrente o sierogruppi rari → complemento (CH50, AH50). Test HIV in tutti."
       ],
       visuals: [
         { type: "timeline", title: "Follow-up", points: [
@@ -177,7 +177,7 @@ window.REVISION[2] = {
       summary: [
         "Vaccini: <b>Hib, PCV, MenC/MenACWY, MenB</b>; Men5CV per la cintura della meningite; BCG per la meningite TB nei bambini.",
         "<b>Eculizumab/ravulizumab</b>: MenACWY + MenB, e talvolta profilassi antibiotica.",
-        "<b>Contatti stretti</b> di meningococco: chemioprofilassi entro 24 h: <b>ciprofloxacina</b> dose singola, rifampicina 2 giorni, o <b>ceftriaxone</b> (gravidanza).",
+        "<b>Contatti stretti</b> di meningococco: chemioprofilassi entro 24 h: ciprofloxacina dose singola, rifampicina 2 giorni, o ceftriaxone (gravidanza).",
         "Hib: rifampicina per i conviventi con bambini piccoli non vaccinati. <b>Pneumococco: nessuna profilassi dei contatti</b>.",
         "La profilassi intrapartum previene la GBS a esordio precoce; la sicurezza alimentare previene <i>Listeria</i>; screening CrAg nell'HIV avanzato."
       ],
@@ -190,7 +190,7 @@ window.REVISION[2] = {
         { type: "table", title: "Vaccini", head: ["Vaccino", "Chi"], rows: [
           ["Coniugato anti-Hib", "Tutti i lattanti (esavalente)"],
           ["Pneumococcico coniugato", "Lattanti; adulti per età e rischio (asplenia, impianto cocleare, fistola liquorale)"],
-          ["MenACWY", "Adolescenti; viaggiatori verso la cintura; <b>Hajj/Umrah</b>; asplenia, deficit o inibitori del complemento"],
+          ["MenACWY", "Adolescenti; viaggiatori verso la cintura; Hajj/Umrah; asplenia, deficit o inibitori del complemento"],
           ["MenB", "Lattanti in Italia; gruppi ad alto rischio; focolai"],
           ["Men5CV (ACWYX)", "Cintura africana della meningite"],
           ["BCG", "Bambini piccoli: meningite TB, TB miliare"]

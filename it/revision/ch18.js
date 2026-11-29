@@ -4,10 +4,10 @@ window.REVISION[18] = {
   sections: {
     "1": {
       summary: [
-        "<b><i>T. pallidum</i></b>: spirocheta, <b>non coltivabile</b>, non visibile alla colorazione di Gram.",
-        "<b><i>N. gonorrhoeae</i></b>: diplococchi gram-negativi intracellulari; abilissimo ad acquisire <b>resistenze</b>.",
-        "<b><i>C. trachomatis</i></b>: intracellulare obbligata; sierovar D–K genitali, <b>L1–L3 LGV</b>.",
-        "<b><i>M. genitalium</i></b>: <b>senza parete cellulare</b> (β-lattamici inutili), solo NAAT, resistenza ai macrolidi.",
+        "<i>T. pallidum</i>: spirocheta, <b>non coltivabile</b>, non visibile alla colorazione di Gram.",
+        "<b><i>N. gonorrhoeae</i></b>: diplococchi gram-negativi intracellulari; abilissimo ad acquisire resistenze.",
+        "<b><i>C. trachomatis</i></b>: intracellulare obbligata; sierovar D–K genitali, L1–L3 LGV.",
+        "<i>M. genitalium</i>: <b>senza parete cellulare</b> (β-lattamici inutili), solo NAAT, resistenza ai macrolidi.",
         "<b><i>T. vaginalis</i></b>: l’IST curabile più frequente.",
         "HPV: tipi 6/11 condilomi; <b>16/18</b> tumori. Mpox: orthopoxvirus (clade IIb 2022)."
       ],
@@ -27,7 +27,7 @@ window.REVISION[18] = {
       summary: [
         "OMS 2020: <b>374 milioni</b> di nuove IST curabili (tricomoniasi &gt; clamidia &gt; gonorrea &gt; sifilide).",
         "Sifilide in gravidanza: &gt;390.000 esiti avversi della gravidanza all’anno.",
-        "UE/SEE 2023: gonorrea ~100.000 (<b>+31%</b>), sifilide 41.051 (<b>+13%</b>), clamidia &gt;230.000.",
+        "UE/SEE 2023: gonorrea ~100.000 (<b>+31%</b>), sifilide 41.051 (+13%), clamidia &gt;230.000.",
         "Rischio: età 15–24 anni, nuovi partner, MSM, lavoro sessuale, IST pregressa, HIV o PrEP, chemsex.",
         "<b>Resistenza gonococcica</b>: ceppi sporadici resistenti al ceftriaxone."
       ],
@@ -37,11 +37,6 @@ window.REVISION[18] = {
           { label: "Clamidia", v: 129 },
           { label: "Gonorrea", v: 82, tone: "warn" },
           { label: "Sifilide", v: 7.1, tone: "warn" }
-        ]},
-        { type: "stats", items: [
-          { v: "+31%", l: "gonorrea in UE/SEE, 2023 vs 2022" },
-          { v: "+13%", l: "sifilide in UE/SEE, 2023 vs 2022" },
-          { v: "374 mln", l: "nuove IST curabili, 2020" }
         ]}
       ]
     },
@@ -72,16 +67,16 @@ window.REVISION[18] = {
         "<b>Ulcera indurita indolente = sifilide</b> fino a prova contraria; dolorose e multiple = herpes.",
         "<b>Esantema palmo-plantare</b> → sifilide secondaria.",
         "Gonorrea: secrezione purulenta nell’uomo; <b>forme rettali e faringee per lo più silenti</b>; DGI (artrite-dermatite).",
-        "Clamidia: per lo più silente; LGV: <b>bubboni</b>, <b>proctite</b> emorragica negli MSM.",
+        "Clamidia: per lo più silente; LGV: bubboni, <b>proctite</b> emorragica negli MSM.",
         "Tricomoniasi: secrezione schiumosa giallo-verde, cervice a fragola, pH &gt;4,5.",
         "Condilomi da HPV vs <b>condilomi piani</b> (sifilide). Mpox: pustole ombelicate, proctite dolorosa."
       ],
       visuals: [
         { type: "table", title: "Ulcere genitali", head: ["", "Lesione", "Dolore", "Linfonodi"], rows: [
-          ["<b>Sifilide</b>", "Singola, <b>indurita</b>, pulita", "<b>Indolente</b>", "Duri, indolenti"],
-          ["<b>Herpes</b>", "Vescicole multiple → ulcere superficiali", "<b>Dolorosa</b>", "Dolenti"],
+          ["Sifilide", "Singola, indurita, pulita", "Indolente", "Duri, indolenti"],
+          ["Herpes", "Vescicole multiple → ulcere superficiali", "Dolorosa", "Dolenti"],
           ["Ulcera molle", "Profonda, irregolare, purulenta", "Dolorosa", "Dolenti, suppurano"],
-          ["LGV", "Piccola, transitoria", "Indolente", "<b>Bubboni dolorosi</b>"],
+          ["LGV", "Piccola, transitoria", "Indolente", "Bubboni dolorosi"],
           ["Mpox", "Pustole ombelicate, croste", "Spesso dolorosa", "Dolenti"]
         ], caption: "Il quadro clinico non è affidabile: testare ogni ulcera." },
         { type: "table", title: "Sindromi", head: ["Sindrome", "Cause"], rows: [
@@ -96,9 +91,9 @@ window.REVISION[18] = {
       summary: [
         "Testare i sintomatici e i partner; screening in base al rischio (donne &lt;25 anni, MSM ogni 3–6 mesi, <b>tutte le gravidanze</b>: sifilide, HIV, HBV).",
         "<b>Una IST → testare HIV e sifilide</b>.",
-        "<b>NAAT</b> per gonorrea, clamidia, trichomonas, <i>M. genitalium</i>; <b>in ogni sede esposta</b>.",
+        "NAAT per gonorrea, clamidia, trichomonas, <i>M. genitalium</i>; <b>in ogni sede esposta</b>.",
         "Gram del pus uretrale: diplococchi intracellulari. <b>Coltura + antibiogramma</b> in caso di fallimento.",
-        "Sifilide: test <b>treponemici</b> (positivi a vita) + <b>non treponemici</b> (titolo RPR/VDRL = attività).",
+        "Sifilide: test treponemici (positivi a vita) + <b>non treponemici</b> (titolo RPR/VDRL = attività).",
         "Rachicentesi se segni neurologici; <b>un VDRL liquorale negativo non esclude</b>. Oculare/otologica = neurosifilide.",
         "La MIP è una <b>diagnosi clinica</b>: soglia bassa per trattare."
       ],
@@ -115,8 +110,8 @@ window.REVISION[18] = {
     "6": {
       summary: [
         "Trattare lo stesso giorno; empiricamente se sintomatici; astinenza ≥7 giorni; trattare i partner.",
-        "<b>Gonorrea: ceftriaxone i.m.</b> (+ doxiciclina se la clamidia non è esclusa). <b>Niente FQ né tetracicline empiriche</b>.",
-        "<b>Clamidia: doxiciclina 7 giorni</b> (azitromicina in gravidanza). <b>LGV: 21 giorni</b>.",
+        "Gonorrea: ceftriaxone i.m. (+ doxiciclina se la clamidia non è esclusa). <b>Niente FQ né tetracicline empiriche</b>.",
+        "<b>Clamidia: doxiciclina 7 giorni</b> (azitromicina in gravidanza). LGV: 21 giorni.",
         "<b>Sifilide: penicillina benzatina</b>: 1 dose nella precoce, 3 dosi settimanali nella tardiva; neurosifilide penicillina e.v. 10–14 gg.",
         "<b>Gravidanza + allergia → desensibilizzare</b>. L’azitromicina non si usa più per la sifilide.",
         "Jarisch–Herxheimer entro 24 h: <b>non è un’allergia</b>.",
@@ -141,7 +136,7 @@ window.REVISION[18] = {
       summary: [
         "Gonorrea: test di guarigione (faringeo negli USA, tutti in Europa); ritestare a <b>3 mesi</b>. Clamidia: test di guarigione solo in gravidanza.",
         "Non usare il NAAT per il test di guarigione troppo presto (DNA di microrganismi morti).",
-        "Sifilide: <b>stesso RPR/VDRL</b> a 6 e 12 mesi; adeguata = <b>calo di quattro volte</b>. Aumento di quattro volte = fallimento/reinfezione. Serofast ≠ fallimento.",
+        "Sifilide: stesso RPR/VDRL a 6 e 12 mesi; adeguata = <b>calo di quattro volte</b>. Aumento di quattro volte = fallimento/reinfezione. Serofast ≠ fallimento.",
         "Partner: 60 giorni (gonorrea, clamidia); sifilide in base allo stadio; trattare presuntivamente i partner della sifilide precoce."
       ],
       visuals: [
@@ -157,7 +152,7 @@ window.REVISION[18] = {
         "<b>Vaccino anti-HPV</b> (9-valente) per tutti gli adolescenti prima dell’inizio dell’attività sessuale (Italia 11–12 anni).",
         "Vaccini anti-HBV, anti-HAV, <b>anti-mpox</b> (MVA-BN); PrEP per HIV; preservativo.",
         "Il 4CMenB dà solo una protezione crociata parziale contro la gonorrea.",
-        "<b>Doxi-PEP</b>: una dose entro 72 h dopo un rapporto non protetto; per <b>MSM e donne transgender con un’IST batterica nell’ultimo anno</b>; riduce clamidia e sifilide molto più della gonorrea; preoccupazione: <b>resistenze</b>."
+        "Doxi-PEP: una dose entro 72 h dopo un rapporto non protetto; per <b>MSM e donne transgender con un’IST batterica nell’ultimo anno</b>; riduce clamidia e sifilide molto più della gonorrea; preoccupazione: resistenze."
       ],
       visuals: [
         { type: "bars", title: "Doxi-PEP: riduzione negli utenti di PrEP", unit: "%", max: 100, rows: [

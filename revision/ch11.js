@@ -5,7 +5,7 @@ window.REVISION[11] = {
     "1": {
       summary: [
         "<b><i>S. aureus</i></b> is the leading cause at every age and site (about half of vertebral infections).",
-        "Children &lt;4 years: <b><i>Kingella kingae</i></b> (PCR, blood culture bottles). Sickle cell: <b><i>Salmonella</i></b>.",
+        "Children &lt;4 years: <b><i>Kingella kingae</i></b> (PCR, blood culture bottles). Sickle cell: <i>Salmonella</i>.",
         "PWID, catheters: <i>Pseudomonas</i>, <i>Candida</i>. Nail through a shoe: <b><i>P. aeruginosa</i></b>.",
         "Diabetic foot: polymicrobial. Granulomatous spondylodiscitis: <b>TB, <i>Brucella</i></b>.",
         "CoNS and <i>C. acnes</i> are real when in <b>several deep samples</b> near an implant. <i>S. lugdunensis</i> behaves like <i>S. aureus</i>.",
@@ -38,11 +38,6 @@ window.REVISION[11] = {
         "Vertebral osteomyelitis risk: <b>endocarditis</b>, UTI, catheters, IDU, diabetes, hemodialysis, spinal procedures."
       ],
       visuals: [
-        { type: "stats", items: [
-          { v: "22", l: "per 100,000 person-years" },
-          { v: "&gt;50 y", l: "age group for vertebral form" },
-          { v: "1–2%", l: "primary hip / knee replacements infected" }
-        ]},
         { type: "chips", title: "Risk factors for vertebral osteomyelitis", groups: [
           { h: "Bacteremia source", items: ["Endocarditis", "UTI", "Skin infection", "IV catheters", "Injection drug use"] },
           { h: "Host", items: ["Diabetes", "Older age", "Hemodialysis", "Immunosuppression", "Cancer", "Cirrhosis"] },
@@ -53,7 +48,7 @@ window.REVISION[11] = {
     "3": {
       summary: [
         "Three routes: <b>hematogenous, contiguous focus, contiguous with vascular insufficiency</b>.",
-        "Pus raises pressure in rigid bone → ischemia → <b>sequestrum</b> (dead bone with biofilm) + <b>involucrum</b> + sinus tract.",
+        "Pus raises pressure in rigid bone → ischemia → <b>sequestrum</b> (dead bone with biofilm) + involucrum + sinus tract.",
         "→ <b>Chronic osteomyelitis needs surgery</b>; antibiotics alone rarely cure it.",
         "Children: slow flow in the <b>metaphysis</b>; infants: spread to the joint.",
         "Adults: one segmental artery feeds <b>two adjacent endplates</b> → two vertebrae + the avascular disc.",
@@ -83,19 +78,19 @@ window.REVISION[11] = {
     "4": {
       summary: [
         "Children: fever, bone pain, <b>limp or refusal to bear weight</b>, pseudoparalysis in infants.",
-        "Spondylodiscitis: <b>localized back pain</b>, worse at night; <b>fever often absent</b>; tenderness on percussion.",
+        "Spondylodiscitis: <b>localized back pain</b>, worse at night; fever often absent; tenderness on percussion.",
         "<b>Neurologic deficit = emergency</b> (epidural abscess). Psoas abscess: hip / groin pain.",
         "Chronic: sinus tract, drainage, non-union, few systemic signs.",
         "Diabetic foot: deep, long-standing ulcer, <b>sausage toe</b>, visible or palpable bone.",
-        "PJI: early (wound, fever), delayed (<b>persistent pain</b>, looks like loosening), late (acute in a good joint). <b>Sinus tract = PJI</b>."
+        "PJI: early (wound, fever), delayed (persistent pain, looks like loosening), late (acute in a good joint). <b>Sinus tract = PJI</b>."
       ],
       visuals: [
         { type: "table", title: "Pyogenic vs tuberculous vs brucellar spondylitis", head: ["", "Pyogenic", "Tuberculous", "Brucellar"], rows: [
-          ["Onset", "Days–weeks", "<b>Months</b>", "Weeks–months"],
-          ["Level", "<b>Lumbar</b>", "<b>Thoracic</b>", "Lumbar (L4–L5)"],
-          ["Disc", "Destroyed early", "<b>Spared until late</b>", "Variable"],
-          ["Abscess", "Small", "<b>Large, cold</b>", "Uncommon"],
-          ["Deformity", "Uncommon", "<b>Gibbus</b>", "Rare"],
+          ["Onset", "Days–weeks", "Months", "Weeks–months"],
+          ["Level", "Lumbar", "Thoracic", "Lumbar (L4–L5)"],
+          ["Disc", "Destroyed early", "Spared until late", "Variable"],
+          ["Abscess", "Small", "Large, cold", "Uncommon"],
+          ["Deformity", "Uncommon", "Gibbus", "Rare"],
           ["Key test", "Blood cultures, biopsy", "Biopsy (histology, culture, NAAT)", "Serology, blood cultures"]
         ]},
         { type: "compare", title: "Prosthetic joint infection", cols: [
@@ -112,7 +107,7 @@ window.REVISION[11] = {
         "<b>MRI with gadolinium</b> = test of choice. X-ray lags ~2 weeks. CT for sequestra and to guide biopsy.",
         "Sample <b>before antibiotics</b> if stable and neurologically intact.",
         "Blood cultures with <i>S. aureus</i>, <i>S. lugdunensis</i> or <i>Brucella</i> + compatible MRI → no biopsy needed. Otherwise <b>image-guided biopsy</b>.",
-        "<b>Sinus swabs are unreliable</b>. Diabetic foot: <b>probe-to-bone + ESR + X-ray</b>, then MRI or bone biopsy.",
+        "Sinus swabs are unreliable. Diabetic foot: <b>probe-to-bone + ESR + X-ray</b>, then MRI or bone biopsy.",
         "PJI: <b>aspirate the joint</b> (antibiotic-free ~2 weeks); 3–5 operative samples; sonication."
       ],
       visuals: [
@@ -128,7 +123,7 @@ window.REVISION[11] = {
         ]},
         { type: "table", title: "Imaging", head: ["Test", "Role"], rows: [
           ["Plain X-ray", "Baseline; changes lag ~2 weeks"],
-          ["<b>MRI with gadolinium</b>", "<b>Test of choice</b>: marrow edema, disc, abscesses"],
+          ["MRI with gadolinium", "Test of choice: marrow edema, disc, abscesses"],
           ["CT", "Sequestra; guides biopsy"],
           ["FDG-PET/CT, leukocyte scan", "MRI not possible, metal hardware"]
         ]},
@@ -147,7 +142,7 @@ window.REVISION[11] = {
         "Vertebral: <b>6 weeks</b> (≥8 if MRSA, undrained abscess, ESRD). Surgery for neurologic deficit, instability, failure.",
         "Children: short IV then oral, <b>3–4 weeks</b> total.",
         "Diabetic foot: ~6 weeks if no resection; ~3 weeks if positive bone margin.",
-        "PJI: <b>DAIR</b> if early / acute with stable implant; otherwise one- or two-stage exchange. <b>Rifampicin</b> (staphylococci, never alone), <b>fluoroquinolones</b> (gram-negatives); <b>~12 weeks</b>."
+        "PJI: DAIR if early / acute with stable implant; otherwise one- or two-stage exchange. Rifampicin (staphylococci, never alone), <b>fluoroquinolones</b> (gram-negatives); ~12 weeks."
       ],
       visuals: [
         { type: "table", title: "Pathogen-directed therapy", head: ["Pathogen", "Example classes"], rows: [
@@ -155,7 +150,7 @@ window.REVISION[11] = {
           ["MRSA", "Vancomycin, daptomycin; oral linezolid, TMP-SMX"],
           ["Streptococci", "Penicillin, ceftriaxone"],
           ["Gram-negative bacilli", "β-lactam; oral fluoroquinolone"],
-          ["Staphylococci on an implant", "<b>+ rifampicin</b> (biofilm; never alone)"]
+          ["Staphylococci on an implant", "+ rifampicin (biofilm; never alone)"]
         ]},
         { type: "ranges", title: "Duration of antibiotic therapy (weeks)", max: 12, unit: " wk", ticks: [0, 3, 6, 8, 12], rows: [
           { label: "Diabetic foot, positive bone margin", from: 3, to: 3, txt: "~3 wk" },
@@ -196,7 +191,7 @@ window.REVISION[11] = {
         "No vaccine; Hib and pneumococcal conjugate vaccines made these rare in children.",
         "Treat <i>S. aureus</i> bacteremia properly; catheter care; harm reduction.",
         "Open fractures: early antibiotics + debridement.",
-        "PJI: <b>cefazolin within 60 min before incision</b>, not prolonged; <b><i>S. aureus</i> decolonization</b>; optimize glucose, weight, smoking.",
+        "PJI: <b>cefazolin within 60 min before incision</b>, not prolonged; <i>S. aureus</i> decolonization; optimize glucose, weight, smoking.",
         "Diabetic foot: daily inspection, footwear, early ulcer care."
       ],
       visuals: [

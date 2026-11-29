@@ -8,7 +8,7 @@ window.REVISION[9] = {
         "<i>S. saprophyticus</i>: second cause of cystitis in <b>young sexually active women</b>.",
         "Complicated / catheter UTI: <i>Klebsiella</i>, <i>Proteus</i>, <i>Enterococcus</i>, <i>Pseudomonas</i>, <i>Candida</i> (candiduria usually colonization).",
         "<b><i>S. aureus</i> in urine without a catheter</b> → think of bacteremia.",
-        "<b>Type 1 fimbriae (FimH)</b> → cystitis; <b>P fimbriae</b> → pyelonephritis. <b>Urease</b> (<i>Proteus</i>) → alkaline urine → <b>struvite stones</b>.",
+        "<b>Type 1 fimbriae (FimH)</b> → cystitis; P fimbriae → pyelonephritis. Urease (<i>Proteus</i>) → alkaline urine → struvite stones.",
         "High <i>E. coli</i> resistance to aminopenicillins and TMP-SMX; ESBL common, KPC endemic in Italy. Fosfomycin, nitrofurantoin, mecillinam breakpoints apply <b>only to uncomplicated UTI</b>."
       ],
       visuals: [
@@ -22,9 +22,9 @@ window.REVISION[9] = {
           { h: "<i>Candida</i>", p: "Catheters, diabetes, antibiotics", tag: "Usually colonization" }
         ]},
         { type: "table", title: "Virulence factors", head: ["Factor", "Role"], rows: [
-          ["Type 1 fimbriae (FimH)", "Bind bladder uroplakins → <b>cystitis</b>"],
-          ["P fimbriae (PapG)", "Bind kidney glycolipids → <b>pyelonephritis</b>, urosepsis"],
-          ["Urease (<i>Proteus</i>, <i>Klebsiella</i>)", "Alkaline urine → <b>struvite stones</b>"],
+          ["Type 1 fimbriae (FimH)", "Bind bladder uroplakins → cystitis"],
+          ["P fimbriae (PapG)", "Bind kidney glycolipids → pyelonephritis, urosepsis"],
+          ["Urease (<i>Proteus</i>, <i>Klebsiella</i>)", "Alkaline urine → struvite stones"],
           ["Swarming (<i>Proteus</i>)", "Ascent along tract and catheters"],
           ["Biofilm", "Catheter colonization, antibiotic tolerance"]
         ]}
@@ -32,10 +32,10 @@ window.REVISION[9] = {
     },
     "2": {
       summary: [
-        "<b>Cystitis</b>: bladder, no systemic signs. <b>Pyelonephritis</b>: fever, flank pain, CVA tenderness.",
-        "Two frameworks: <b>EAU by host factors</b> (men, pregnancy, obstruction, catheter…); <b>IDSA 2025 by extent</b> (fever, flank pain, prostatitis = complicated).",
+        "Cystitis: bladder, no systemic signs. <b>Pyelonephritis</b>: fever, flank pain, CVA tenderness.",
+        "Two frameworks: <b>EAU by host factors</b> (men, pregnancy, obstruction, catheter…); IDSA 2025 by extent (fever, flank pain, prostatitis = complicated).",
         "<b>Recurrent</b>: ≥2 in 6 months or ≥3 in 12 months.",
-        "<b>ASB</b>: significant bacteriuria without symptoms. <b>CAUTI</b>: catheter in place or removed ≤48 h.",
+        "ASB: significant bacteriuria without symptoms. <b>CAUTI</b>: catheter in place or removed ≤48 h.",
         "Half of women have a UTI in their lifetime. Almost <b>all long-term catheters are bacteriuric</b>."
       ],
       visuals: [
@@ -81,9 +81,9 @@ window.REVISION[9] = {
     },
     "4": {
       summary: [
-        "<b>Cystitis</b>: dysuria, frequency, urgency, suprapubic pain, <b>no fever</b>.",
+        "<b>Cystitis</b>: dysuria, frequency, urgency, suprapubic pain, no fever.",
         "<b>Pyelonephritis</b>: fever, chills, flank pain, CVA tenderness, nausea; cystitis symptoms may be absent.",
-        "<b>Acute prostatitis</b>: fever, perineal pain, tender prostate. <b>No prostatic massage</b>.",
+        "Acute prostatitis: fever, perineal pain, tender prostate. <b>No prostatic massage</b>.",
         "CAUTI is often non-specific.",
         "Older adults: <b>bacteriuria + confusion ≠ UTI</b>. Look for other causes.",
         "Complications: <b>obstructive pyelonephritis (drain!)</b>, abscess, emphysematous pyelonephritis (diabetes, CT)."
@@ -106,8 +106,8 @@ window.REVISION[9] = {
     "5": {
       summary: [
         "Typical cystitis in a woman without discharge: <b>clinical diagnosis</b>.",
-        "Leukocyte esterase = pyuria. <b>Nitrite</b>: specific, not sensitive; <b>negative with <i>Enterococcus</i>, <i>S. saprophyticus</i></b>.",
-        "<b>Sterile pyuria</b>: recent antibiotics, chlamydia/gonorrhea, <b>urinary TB</b>, stones.",
+        "Leukocyte esterase = pyuria. Nitrite: specific, not sensitive; <b>negative with <i>Enterococcus</i>, <i>S. saprophyticus</i></b>.",
+        "<b>Sterile pyuria</b>: recent antibiotics, chlamydia/gonorrhea, urinary TB, stones.",
         "Culture in: pyelonephritis, complicated UTI, men, pregnancy, recurrence, failure.",
         "Catheter &gt;2 weeks → <b>replace it</b> and sample the new one, never the bag.",
         "Thresholds: <b>lower with symptoms</b>, higher (and repeated) without.",
@@ -134,13 +134,13 @@ window.REVISION[9] = {
         "<b>No fluoroquinolones</b> for cystitis (collateral damage, EMA restrictions). TMP-SMX only if local resistance &lt;20%.",
         "<b>Nitrofurantoin and oral fosfomycin never for pyelonephritis</b> (no tissue/blood levels).",
         "cUTI: 4 steps: <b>severity → resistance risk → patient factors → antibiogram in sepsis</b>. ESBL + severe → carbapenem.",
-        "<b>Drain obstruction</b>. Oral step-down when improving, <b>even with bacteremia</b>.",
-        "Duration: <b>5–7 d FQ or 7 d other</b>; <b>10–14 d if prostatitis</b>. CAUTI: replace catheter &gt;2 weeks, ~7 days.",
+        "Drain obstruction. Oral step-down when improving, <b>even with bacteremia</b>.",
+        "Duration: 5–7 d FQ or 7 d other; <b>10–14 d if prostatitis</b>. CAUTI: replace catheter &gt;2 weeks, ~7 days.",
         "<b>Treat ASB only in pregnancy and before mucosa-breaching urological procedures</b>."
       ],
       visuals: [
         { type: "table", title: "Uncomplicated cystitis", head: ["Category", "Agents"], rows: [
-          ["<b>First-line</b>", "Nitrofurantoin, fosfomycin trometamol, pivmecillinam"],
+          ["First-line", "Nitrofurantoin, fosfomycin trometamol, pivmecillinam"],
           ["Alternatives", "TMP-SMX (if local resistance &lt;20%), oral cephalosporins"],
           ["Not recommended", "Fluoroquinolones, aminopenicillins alone"]
         ]},
@@ -165,7 +165,7 @@ window.REVISION[9] = {
     },
     "7": {
       summary: [
-        "Cystitis improves in <b>1–3 days</b>; pyelonephritis defervesces in <b>48–72 h</b>.",
+        "Cystitis improves in <b>1–3 days</b>; pyelonephritis defervesces in 48–72 h.",
         "<b>No test of cure</b> except in pregnancy.",
         "Persistence or relapse within 4 weeks → culture, <b>switch class</b>.",
         "Fever &gt;72 h → culture review + <b>CT</b> (obstruction, abscess).",
@@ -183,7 +183,7 @@ window.REVISION[9] = {
     "8": {
       summary: [
         "No licensed vaccine. <b>Non-antimicrobial measures first</b>.",
-        "Recurrent UTI: fluids, no spermicides, <b>vaginal estrogen</b> (postmenopausal), immunoactive prophylaxis, <b>methenamine</b>, cranberry; antibiotic prophylaxis last.",
+        "Recurrent UTI: fluids, no spermicides, <b>vaginal estrogen</b> (postmenopausal), immunoactive prophylaxis, methenamine, cranberry; antibiotic prophylaxis last.",
         "CAUTI: <b>avoid unnecessary catheters, remove early</b>; aseptic insertion, closed system, bag below bladder.",
         "Not recommended: routine antibiotic prophylaxis, scheduled catheter changes, bladder irrigation, ASB screening in catheterized patients."
       ],

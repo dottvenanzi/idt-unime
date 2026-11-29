@@ -4,9 +4,9 @@ window.REVISION[12] = {
   sections: {
     "1": {
       summary: [
-        "Piccoli <b>coccobacilli gram-negativi</b>, <b>intracellulari facoltativi</b>.",
+        "Piccoli <b>coccobacilli gram-negativi</b>, intracellulari facoltativi.",
         "Ogni specie ha il suo ospite animale; <b><i>B. melitensis</i></b> (capre, pecore) è la più frequente e la più virulenta nell’uomo.",
-        "<b>L’infezione acquisita in laboratorio più frequente</b>: le colture richiedono <b>BSL-3</b>. Avvisare il laboratorio."
+        "<b>L’infezione acquisita in laboratorio più frequente</b>: le colture richiedono BSL-3. Avvisare il laboratorio."
       ],
       visuals: [
         { type: "cards", title: "Specie e ospiti animali", items: [
@@ -38,8 +38,8 @@ window.REVISION[12] = {
     },
     "3": {
       summary: [
-        "Fagocitata, <b>sopravvive e si replica all’interno dei fagociti</b>, si diffonde al <b>sistema reticoloendoteliale</b>.",
-        "Questo spiega l’<b>epatosplenomegalia e la linfoadenopatia</b>, perché la <b>coltura del midollo osseo</b> è più sensibile, e perché la terapia richiede <b>farmaci attivi intracellularmente, in associazione, a lungo</b>.",
+        "Fagocitata, <b>sopravvive e si replica all’interno dei fagociti</b>, si diffonde al sistema reticoloendoteliale.",
+        "Questo spiega l’epatosplenomegalia e la linfoadenopatia, perché la coltura del midollo osseo è più sensibile, e perché la terapia richiede <b>farmaci attivi intracellularmente, in associazione, a lungo</b>.",
         "Forme focali in circa il 30%; recidiva di solito entro 6 mesi."
       ],
       visuals: [
@@ -54,11 +54,11 @@ window.REVISION[12] = {
     "4": {
       summary: [
         "Incubazione <b>2–4 settimane</b> (fino a mesi).",
-        "<b>Febbre, malessere, sudorazioni notturne</b> insidiosi (odore \"di muffa\"), <b>artralgie</b>.",
+        "<b>Febbre, malessere, sudorazioni notturne</b> insidiosi (odore \"di muffa\"), artralgie.",
         "Laboratorio: transaminasi aumentate, anemia, leucopenia con <b>linfocitosi relativa</b>, piastrinopenia.",
-        "<b>Osteoarticolare</b> = forma focale più frequente: <b>sacroileite</b> (giovani, unilaterale), <b>spondilite</b> (anziani, lombare).",
+        "<b>Osteoarticolare</b> = forma focale più frequente: sacroileite (giovani, unilaterale), spondilite (anziani, lombare).",
         "Epididimo-orchite, neurobrucellosi.",
-        "<b>Endocardite</b> (0,3–2%, aortica) = <b>principale causa di morte</b>. Mortalità complessiva &lt;0,5%.",
+        "Endocardite (0,3–2%, aortica) = <b>principale causa di morte</b>. Mortalità complessiva &lt;0,5%.",
         "Cronica: sintomi &gt;1 anno dopo la diagnosi."
       ],
       visuals: [
@@ -79,9 +79,9 @@ window.REVISION[12] = {
       summary: [
         "Sospettare: <b>febbre prolungata + sudorazioni + artralgie + esposizione</b> (latticini, animali, lavoro).",
         "Richiedere <b>emocolture + sierologia</b>, emocromo, test di funzionalità epatica.",
-        "<b>Definitiva</b>: coltura, o <b>aumento del titolo ≥4 volte</b> a distanza di ≥2 settimane. <b>Presuntiva</b>: <b>SAT ≥1:160</b> o PCR.",
+        "Definitiva: coltura, o <b>aumento del titolo ≥4 volte</b> a distanza di ≥2 settimane. Presuntiva: SAT ≥1:160 o PCR.",
         "La <b>coltura del midollo osseo</b> è più sensibile e meno influenzata dagli antibiotici.",
-        "Usare <b>due test sierologici</b>. La SAT può essere <b>falsamente negativa nella malattia cronica</b> (anticorpi non agglutinanti): Coombs, 2-ME, ELISA IgG."
+        "Usare due test sierologici. La SAT può essere <b>falsamente negativa nella malattia cronica</b> (anticorpi non agglutinanti): Coombs, 2-ME, ELISA IgG."
       ],
       visuals: [
         { type: "compare", title: "Diagnosi", cols: [
@@ -96,10 +96,10 @@ window.REVISION[12] = {
     },
     "6": {
       summary: [
-        "Tre regole: <b>associazione</b>, <b>attività intracellulare</b>, <b>lunga durata</b>.",
+        "Tre regole: associazione, <b>attività intracellulare</b>, lunga durata.",
         "<b>Mai monoterapia, mai &lt;6 settimane</b>: recidive.",
-        "Non complicata: <b>doxiciclina + aminoglicoside</b> (meno recidive) o doxiciclina + rifampicina; <b>6 settimane</b>.",
-        "Spondilite: doxiciclina + rifampicina + aminoglicoside, <b>≥12 settimane</b>. Neurobrucellosi: <b>ceftriaxone</b> + rifampicina + doxiciclina. Endocardite: + aminoglicoside nel primo mese; <b>consulenza cardiochirurgica per tutti</b>."
+        "Non complicata: <b>doxiciclina + aminoglicoside</b> (meno recidive) o doxiciclina + rifampicina; 6 settimane.",
+        "Spondilite: doxiciclina + rifampicina + aminoglicoside, ≥12 settimane. Neurobrucellosi: ceftriaxone + rifampicina + doxiciclina. Endocardite: + aminoglicoside nel primo mese; <b>consulenza cardiochirurgica per tutti</b>."
       ],
       visuals: [
         { type: "table", title: "Schemi", head: ["Forma", "Schema", "Durata"], rows: [

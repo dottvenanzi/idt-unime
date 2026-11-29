@@ -5,7 +5,7 @@ window.REVISION[7] = {
     "1": {
       summary: [
         "Complesso <b><i>M. tuberculosis</i></b> (anche <i>M. bovis</i>, da latte non pastorizzato, e BCG).",
-        "Bacillo aerobio, immobile; <b>acidi micolici</b> → <b>alcol-acido resistente</b> (Ziehl-Neelsen, auramina).",
+        "Bacillo aerobio, immobile; acidi micolici → <b>alcol-acido resistente</b> (Ziehl-Neelsen, auramina).",
         "<b>Crescita molto lenta</b> (tempo di duplicazione 15–20 h): coltura liquida 1–3 settimane, solida 3–8 settimane.",
         "Patogeno umano obbligato. <b>I BAAR all’esame diretto possono essere NTM</b>: confermare con coltura o NAAT.",
         "<b>MDR</b> = resistenza a isoniazide + rifampicina; pre-XDR + fluorochinolone; XDR + bedaquilina o linezolid."
@@ -25,17 +25,12 @@ window.REVISION[7] = {
     "2": {
       summary: [
         "Trasmissione tramite <b>droplet nuclei</b> da TB polmonare o delle vie aeree.",
-        "Circa <b>¼ della popolazione mondiale</b> infetta; <b>&gt;10 milioni</b> di casi e <b>&gt;1 milione</b> di morti all’anno.",
+        "Circa <b>¼ della popolazione mondiale</b> infetta; &gt;10 milioni di casi e &gt;1 milione di morti all’anno.",
         "La maggior parte dei casi: Sud-Est asiatico, Africa, Pacifico occidentale. Italia &lt;10/100.000: spesso persone nate in Paesi ad alta incidenza e gruppi vulnerabili.",
-        "Più contagiosa: TB <b>polmonare o laringea</b> non trattata, <b>cavitaria</b>, <b>con esame diretto positivo</b>. Anche i pazienti con diretto negativo e coltura positiva possono trasmettere.",
+        "Più contagiosa: TB polmonare o laringea non trattata, cavitaria, <b>con esame diretto positivo</b>. Anche i pazienti con diretto negativo e coltura positiva possono trasmettere.",
         "Rischio di progressione: <b>HIV, anti-TNF, corticosteroidi, trapianto</b>, età estreme, infezione recente (&lt;2 anni), diabete, silicosi, MRC, malnutrizione."
       ],
       visuals: [
-        { type: "stats", items: [
-          { v: "≈ 1/4", l: "della popolazione mondiale con infezione tubercolare" },
-          { v: "&gt; 10 mln", l: "nuovi casi di malattia tubercolare all’anno" },
-          { v: "&gt; 1 mln", l: "morti all’anno" }
-        ]},
         { type: "compare", title: "Due rischi diversi", cols: [
           { h: "Rischio di nuova infezione", items: ["Contatti di TB respiratoria non trattata", "Viaggi o residenza in aree endemiche", "Ambito sanitario, carceri, dormitori"] },
           { h: "Rischio di progressione a malattia", tone: "warn", items: ["HIV", "Anti-TNF, corticosteroidi, farmaci anti-rigetto", "Bambini piccoli, anziani", "Infezione negli ultimi 2 anni", "Diabete, silicosi, MRC, malnutrizione"] }
@@ -44,10 +39,10 @@ window.REVISION[7] = {
     },
     "3": {
       summary: [
-        "Dopo l’inalazione: <b>nessuna infezione</b>, <b>infezione tubercolare</b> (TST/IGRA positivi, asintomatica), <b>malattia primaria</b> (&lt;2 anni) o <b>riattivazione</b> (anni dopo).",
+        "Dopo l’inalazione: nessuna infezione, <b>infezione tubercolare</b> (TST/IGRA positivi, asintomatica), malattia primaria (&lt;2 anni) o riattivazione (anni dopo).",
         "Rischio di riattivazione nel corso della vita <b>5–10%</b> senza fattori di rischio; molto più alto in caso di immunosoppressione.",
         "Macrofagi alveolari → linfonodi ilari → piccola disseminazione ematogena (base della TB extrapolmonare).",
-        "A 2–8 settimane: <b>Th1 + IFN-γ</b> attivano i macrofagi; il <b>TNF</b> costruisce il <b>granuloma</b> (necrosi caseosa). TST/IGRA si positivizzano.",
+        "A 2–8 settimane: <b>Th1 + IFN-γ</b> attivano i macrofagi; il TNF costruisce il granuloma (necrosi caseosa). TST/IGRA si positivizzano.",
         "La riattivazione predilige i <b>lobi superiori</b> (alta O₂). Le caverne contengono enormi quantità di bacilli → altamente contagiose."
       ],
       visuals: [
@@ -60,7 +55,7 @@ window.REVISION[7] = {
         ]},
         { type: "table", title: "Quattro esiti possibili", head: ["Esito", "Significato"], rows: [
           ["Nessuna infezione", "Eliminato; TST/IGRA negativi"],
-          ["Infezione tubercolare", "TST e/o IGRA positivi, <b>nessun sintomo</b>"],
+          ["Infezione tubercolare", "TST e/o IGRA positivi, nessun sintomo"],
           ["Malattia tubercolare primaria", "Entro 2 anni; bambini piccoli, immunocompromessi"],
           ["Malattia tubercolare da riattivazione", "Anni dopo; rischio nel corso della vita 5–10%"]
         ]}
@@ -68,8 +63,8 @@ window.REVISION[7] = {
     },
     "4": {
       summary: [
-        "<b>Riattivazione</b>: segmenti apicali/posteriori dei lobi superiori, esordio <b>insidioso</b>: tosse &gt;2–3 settimane, calo ponderale, febbre, <b>sudorazioni notturne</b>, emottisi; cavitazione.",
-        "<b>Primaria</b>: febbre, dolore toracico, esame obiettivo spesso normale; <b>linfoadenopatia ilare</b>, versamento.",
+        "Riattivazione: segmenti apicali/posteriori dei lobi superiori, esordio insidioso: tosse &gt;2–3 settimane, calo ponderale, febbre, <b>sudorazioni notturne</b>, emottisi; cavitazione.",
+        "Primaria: febbre, dolore toracico, esame obiettivo spesso normale; <b>linfoadenopatia ilare</b>, versamento.",
         "TB endobronchiale: tosse abbaiante.",
         "HIV: più forme extrapolmonari e disseminate; <b>IRIS</b> dopo ART = peggioramento paradosso.",
         "Alcuni pazienti sono <b>asintomatici</b> (reperto radiografico occasionale)."
@@ -84,11 +79,11 @@ window.REVISION[7] = {
     "5": {
       summary: [
         "Sospettare: <b>tosse &gt;2–3 settimane + febbre, sudorazioni notturne, calo ponderale + rischio epidemiologico</b>.",
-        "Prima la radiografia del torace, poi <b>3 campioni di espettorato a ≥8 h di distanza</b> (uno al mattino presto) per <b>esame diretto, coltura, NAAT</b>. Broncoscopia/BAL se necessario.",
-        "Definitiva: la <b>coltura</b>. Un <b>NAAT</b> positivo in un paziente a rischio non trattato è sufficiente. Xpert MTB/RIF rileva anche la <b>resistenza alla rifampicina</b>.",
+        "Prima la radiografia del torace, poi <b>3 campioni di espettorato a ≥8 h di distanza</b> (uno al mattino presto) per esame diretto, coltura, NAAT. Broncoscopia/BAL se necessario.",
+        "Definitiva: la coltura. Un NAAT positivo in un paziente a rischio non trattato è sufficiente. Xpert MTB/RIF rileva anche la <b>resistenza alla rifampicina</b>.",
         "L’esame diretto richiede ~10.000 bacilli/ml; non distingue <i>M. tuberculosis</i> dai NTM.",
         "<b>IGRA/TST non possono né confermare né escludere una TB attiva</b>.",
-        "Infezione tubercolare: testare solo le persone a rischio che ne trarrebbero beneficio; <b>IGRA preferibile</b> dopo BCG. <b>Escludere sempre la malattia prima della terapia preventiva</b>."
+        "Infezione tubercolare: testare solo le persone a rischio che ne trarrebbero beneficio; IGRA preferibile dopo BCG. <b>Escludere sempre la malattia prima della terapia preventiva</b>."
       ],
       visuals: [
         { type: "algo", title: "Sospetta TB polmonare", nodes: [
@@ -102,7 +97,7 @@ window.REVISION[7] = {
         { type: "table", title: "Tre esami", head: ["Esame", "Punto di forza", "Limite"], rows: [
           ["Esame diretto per BAAR", "Rapido; positivo = più contagioso", "Servono ~10.000 bacilli/ml; non esclude NTM"],
           ["NAAT", "Identificazione rapida; resistenza alla rifampicina", "Rileva bacilli morti: non per il follow-up"],
-          ["Coltura", "<b>Definitiva</b>; specie; sensibilità", "Settimane"]
+          ["Coltura", "Definitiva; specie; sensibilità", "Settimane"]
         ]},
         { type: "compare", title: "IGRA vs TST", cols: [
           { h: "IGRA", tone: "accent", items: ["ESAT-6, CFP-10: assenti nel BCG e nella maggior parte dei NTM", "Preferibile dopo BCG o se il paziente potrebbe non tornare", "Una sola visita"] },
@@ -113,7 +108,7 @@ window.REVISION[7] = {
     },
     "6": {
       summary: [
-        "<b>2 mesi HRZE</b> (isoniazide, rifampicina, pirazinamide, etambutolo), poi <b>≥4 mesi HR</b>.",
+        "<b>2 mesi HRZE</b> (isoniazide, rifampicina, pirazinamide, etambutolo), poi ≥4 mesi HR.",
         "Schema di 4 mesi <b>rifapentina-moxifloxacina</b> per pazienti selezionati.",
         "<b>DOT</b> e case management per garantire l’aderenza e prevenire le resistenze.",
         "<b>Più farmaci</b> perché una popolazione numerosa (caverna) contiene sempre mutanti resistenti.",
@@ -128,10 +123,10 @@ window.REVISION[7] = {
           { label: "Etambutolo", from: 0, to: 2, tone: "warn" }
         ], caption: "Fase intensiva 2 mesi (HRZE), fase di continuazione ≥4 mesi (HR). Prolungare a 9 mesi totali se cavitaria e coltura ancora positiva a 2 mesi." },
         { type: "table", title: "Effetti collaterali da conoscere", head: ["Farmaco", "Attenzione a"], rows: [
-          ["Isoniazide", "Epatite; <b>neuropatia periferica</b> → piridossina"],
-          ["Rifampicina", "Epatite; <b>liquidi biologici arancioni</b>; <b>induttore enzimatico</b> (pillola, anticoagulanti, ART)"],
-          ["Pirazinamide", "<b>La più epatotossica</b>; iperuricemia, gotta"],
-          ["Etambutolo", "<b>Neurite ottica</b>: acuità visiva, visione rosso-verde"]
+          ["Isoniazide", "Epatite; neuropatia periferica → piridossina"],
+          ["Rifampicina", "Epatite; liquidi biologici arancioni; induttore enzimatico (pillola, anticoagulanti, ART)"],
+          ["Pirazinamide", "La più epatotossica; iperuricemia, gotta"],
+          ["Etambutolo", "Neurite ottica: acuità visiva, visione rosso-verde"]
         ]}
       ]
     },
@@ -153,9 +148,9 @@ window.REVISION[7] = {
     },
     "8": {
       summary: [
-        "Il <b>BCG</b> protegge i bambini piccoli da <b>TB miliare e meningite tubercolare</b>; scarsa protezione contro la TB polmonare dell’adulto. Non di routine in Italia; vivo → non negli immunocompromessi.",
-        "Terapia preventiva dopo aver escluso la malattia: <b>3HP</b> (isoniazide + rifapentina settimanali per 3 mesi), <b>4R</b>, <b>3HR</b>; oppure isoniazide per 6–9 mesi.",
-        "Sospetta TB in ospedale: <b>stanza di isolamento respiratorio</b> (pressione negativa), <b>N95/FFP2-3 per il personale</b>, <b>mascherina chirurgica per il paziente</b> fuori dalla stanza.",
+        "Il BCG protegge i bambini piccoli da <b>TB miliare e meningite tubercolare</b>; scarsa protezione contro la TB polmonare dell’adulto. Non di routine in Italia; vivo → non negli immunocompromessi.",
+        "Terapia preventiva dopo aver escluso la malattia: <b>3HP</b> (isoniazide + rifapentina settimanali per 3 mesi), 4R, 3HR; oppure isoniazide per 6–9 mesi.",
+        "Sospetta TB in ospedale: stanza di isolamento respiratorio (pressione negativa), N95/FFP2-3 per il personale, <b>mascherina chirurgica per il paziente</b> fuori dalla stanza.",
         "Sospendere l’isolamento quando la TB è esclusa, oppure dopo <b>≥2 settimane di terapia efficace + risposta clinica + 3 esami diretti negativi</b>."
       ],
       visuals: [
@@ -174,7 +169,7 @@ window.REVISION[7] = {
     "sedi-extrapolmonari-della-tubercolosi": {
       summary: [
         "La TB extrapolmonare rappresenta il <b>15–20%</b> di tutte le TB, di più nell’HIV e nei bambini.",
-        "Più frequenti: <b>linfonodi</b> (indolenti, fissi, cervicali), poi <b>pleura</b>, poi <b>osso/articolazioni</b> (vertebrale: gibbo)."
+        "Più frequenti: linfonodi (indolenti, fissi, cervicali), poi pleura, poi <b>osso/articolazioni</b> (vertebrale: gibbo)."
       ],
       visuals: [
         { type: "bars", title: "Quota della TB extrapolmonare (approssimativa)", unit: "%", max: 40, rows: [
@@ -189,7 +184,7 @@ window.REVISION[7] = {
         { type: "table", title: "Indizi ad alto rendimento", head: ["Sede", "Indizio"], rows: [
           ["Linfonodi", "Indolenti, fissi, cervicali, fistolizzazione"],
           ["Osso (colonna)", "Dolore dorsale, gibbo"],
-          ["Urogenitale", "<b>Piuria sterile</b>, ematuria"],
+          ["Urogenitale", "Piuria sterile, ematuria"],
           ["SNC", "Paralisi dei nervi cranici, confusione"],
           ["Addome", "Ascite, diarrea cronica"],
           ["Cute", "Lupus vulgaris; eritema nodoso"]

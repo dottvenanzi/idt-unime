@@ -4,11 +4,11 @@ window.REVISION[15] = {
   sections: {
     "1": {
       summary: [
-        "Otto herpesvirus umani: <b>dsDNA</b> con envelope, tutti stabiliscono una <b>latenza per tutta la vita</b> e possono riattivarsi.",
+        "Otto herpesvirus umani: dsDNA con envelope, tutti stabiliscono una <b>latenza per tutta la vita</b> e possono riattivarsi.",
         "Envelope = fragile: la trasmissione richiede un <b>contatto stretto</b> (VZV anche per via aerea).",
-        "<b>Alfa</b> (HSV-1, HSV-2, VZV): latenti nei <b>gangli sensitivi</b>, vescicole.",
-        "<b>Beta</b> (CMV, HHV-6, HHV-7): latenti in cellule mieloidi / linfoidi; il CMV dà <b>inclusioni \"a occhio di civetta\"</b>.",
-        "<b>Gamma</b> (EBV, HHV-8): latenti nei <b>linfociti B</b>, <b>oncogeni</b>.",
+        "Alfa (HSV-1, HSV-2, VZV): latenti nei <b>gangli sensitivi</b>, vescicole.",
+        "Beta (CMV, HHV-6, HHV-7): latenti in cellule mieloidi / linfoidi; il CMV dà <b>inclusioni \"a occhio di civetta\"</b>.",
+        "Gamma (EBV, HHV-8): latenti nei <b>linfociti B</b>, oncogeni.",
         "La maggior parte degli antivirali agisce sulla <b>DNA polimerasi virale</b> (non letermovir, maribavir)."
       ],
       visuals: [
@@ -21,12 +21,12 @@ window.REVISION[15] = {
     },
     "2": {
       summary: [
-        "HSV-1: ~2/3 delle persone &lt;50 anni; quota crescente dei primi episodi <b>genitali</b>. HSV-2: sessuale, soprattutto durante l’<b>eliminazione asintomatica</b>; triplica il rischio di HIV.",
+        "HSV-1: ~2/3 delle persone &lt;50 anni; quota crescente dei primi episodi genitali. HSV-2: sessuale, soprattutto durante l’<b>eliminazione asintomatica</b>; triplica il rischio di HIV.",
         "VZV: via aerea; rischio di zoster nel corso della vita <b>~1 su 3</b>, crescente con l’età.",
         "EBV: saliva, ~90% degli adulti. CMV: saliva, <b>urine dei bambini</b>, latte materno, transplacentare, trapianto; congenito in ~0,6% dei nati.",
         "HHV-8: prevalenza intermedia nel <b>Mediterraneo</b> (Italia).",
         "A rischio: neonati, gravidanza, <b>deficit dell’immunità cellulo-mediata</b>.",
-        "Rischio di CMV nel trapianto: <b>SOT D+/R−</b>; <b>HSCT R+</b>."
+        "Rischio di CMV nel trapianto: <b>SOT D+/R−</b>; HSCT R+."
       ],
       visuals: [
         { type: "bars", title: "Adulti infetti (approssimativo)", unit: "%", max: 100, rows: [
@@ -43,11 +43,11 @@ window.REVISION[15] = {
     },
     "3": {
       summary: [
-        "Ciclo: infezione primaria → diffusione al sito di latenza (<b>retrograda lungo gli assoni</b> per gli alfa) → latenza mantenuta dai <b>linfociti T CD8</b> → riattivazione.",
+        "Ciclo: infezione primaria → diffusione al sito di latenza (<b>retrograda lungo gli assoni</b> per gli alfa) → latenza mantenuta dai linfociti T CD8 → riattivazione.",
         "Encefalite erpetica: necrosi emorragica <b>temporale e orbitofrontale</b>.",
         "HSV neonatale: rischio massimo con <b>infezione materna primaria vicino al termine</b>.",
         "VZV: due viremie, incubazione <b>10–21 giorni</b>; lo zoster infiamma il ganglio → dolore, PHN.",
-        "EBV infetta i linfociti B tramite il <b>CD21</b>; i sintomi derivano dalla <b>risposta CD8</b> (linfociti atipici); PTLD se il controllo T fallisce.",
+        "EBV infetta i linfociti B tramite il CD21; i sintomi derivano dalla <b>risposta CD8</b> (linfociti atipici); PTLD se il controllo T fallisce.",
         "CMV: danno diretto + <b>effetti indiretti</b> sul trapianto. HHV-8: angiogenesi → Kaposi."
       ],
       visuals: [
@@ -69,11 +69,11 @@ window.REVISION[15] = {
     "4": {
       summary: [
         "HSV: vescicole raggruppate su base eritematosa; primo episodio genitale grave; cheratite (dendritica); <b>encefalite</b> (alterazioni comportamentali, convulsioni, mortalità ~70% se non trattata); forme neonatali.",
-        "Varicella: eruzione centripeta, <b>tutti gli stadi contemporaneamente</b>; contagiosa finché tutte le lesioni non sono in crosta. Adulti/gravidanza: <b>polmonite</b>.",
-        "Zoster: dermatomerico, <b>non supera la linea mediana</b>; <b>segno di Hutchinson</b> → occhio; Ramsay Hunt → paralisi facciale; <b>PHN</b> complicanza più frequente.",
-        "EBV: febbre, faringite essudativa, <b>linfonodi laterocervicali posteriori</b>, splenomegalia; <b>esantema da amoxicillina</b>; rottura splenica.",
-        "CMV: sindrome simil-mononucleosica (test eterofilo negativo), malattia nel trapianto, <b>retinite nell’AIDS</b>, congenito (calcificazioni, <b>ipoacusia</b>).",
-        "HHV-6B: <b>esantema critico</b> (eruzione allo sfebbramento). HHV-8: <b>sarcoma di Kaposi</b> (classico negli uomini anziani del Mediterraneo)."
+        "Varicella: eruzione centripeta, <b>tutti gli stadi contemporaneamente</b>; contagiosa finché tutte le lesioni non sono in crosta. Adulti/gravidanza: polmonite.",
+        "Zoster: dermatomerico, <b>non supera la linea mediana</b>; segno di Hutchinson → occhio; Ramsay Hunt → paralisi facciale; PHN complicanza più frequente.",
+        "EBV: febbre, faringite essudativa, <b>linfonodi laterocervicali posteriori</b>, splenomegalia; esantema da amoxicillina; rottura splenica.",
+        "CMV: sindrome simil-mononucleosica (test eterofilo negativo), malattia nel trapianto, <b>retinite nell’AIDS</b>, congenito (calcificazioni, ipoacusia).",
+        "HHV-6B: esantema critico (eruzione allo sfebbramento). HHV-8: <b>sarcoma di Kaposi</b> (classico negli uomini anziani del Mediterraneo)."
       ],
       visuals: [
         { type: "compare", title: "Varicella vs zoster", cols: [
@@ -100,10 +100,10 @@ window.REVISION[15] = {
       summary: [
         "Vescicola / ulcera: <b>PCR della lesione deroofata</b>. Il test di Tzanck non distingue HSV da VZV.",
         "Sierologia HSV: solo IgG tipo-specifiche; <b>IgM inutili</b>; HSV-2 debolmente positivo richiede conferma; nessuno screening generalizzato.",
-        "Encefalite erpetica: <b>PCR sul liquor</b>; può essere <b>negativa nelle prime 72 h → ripetere</b>. RM del lobo temporale.",
+        "Encefalite erpetica: PCR sul liquor; può essere <b>negativa nelle prime 72 h → ripetere</b>. RM del lobo temporale.",
         "EBV: <b>Monospot</b> + linfociti atipici &gt;10%; negativo nelle fasi precoci e nei bambini &lt;4 anni → sierologia EBV.",
-        "CMV nel trapianto: <b>PCR quantitativa (UI/ml)</b>, stesso test; <b>la malattia GI può avere PCR ematica negativa → biopsia</b>.",
-        "Gravidanza: IgG/IgM CMV + <b>avidità</b>. Neonato: <b>PCR su urine/saliva entro 21 giorni</b>."
+        "CMV nel trapianto: PCR quantitativa (UI/ml), stesso test; <b>la malattia GI può avere PCR ematica negativa → biopsia</b>.",
+        "Gravidanza: IgG/IgM CMV + avidità. Neonato: <b>PCR su urine/saliva entro 21 giorni</b>."
       ],
       visuals: [
         { type: "table", title: "Esame di scelta", head: ["Quesito", "Esame"], rows: [
@@ -112,14 +112,14 @@ window.REVISION[15] = {
           ["Mononucleosi", "Test per anticorpi eterofili + striscio di sangue"],
           ["CMV dopo trapianto", "PCR quantitativa su sangue"],
           ["CMV con invasione tissutale", "Biopsia, istologia"],
-          ["CMV primario in gravidanza", "IgG, IgM, <b>bassa avidità</b>"],
+          ["CMV primario in gravidanza", "IgG, IgM, bassa avidità"],
           ["CMV congenito", "PCR su urine / saliva ≤21 giorni"],
           ["Sarcoma di Kaposi", "Biopsia, HHV-8 LANA"]
         ]},
         { type: "table", title: "Interpretare la sierologia EBV", head: ["Quadro", "VCA IgM", "VCA IgG", "EBNA IgG"], rows: [
           ["Mai infetto", "−", "−", "−"],
-          ["<b>Infezione acuta</b>", "<b>+</b>", "+", "<b>−</b>"],
-          ["Infezione pregressa", "−", "+", "<b>+</b>"]
+          ["Infezione acuta", "+", "+", "−"],
+          ["Infezione pregressa", "−", "+", "+"]
         ]}
       ]
     },
@@ -127,7 +127,7 @@ window.REVISION[15] = {
       summary: [
         "<b>Aciclovir/valaciclovir/famciclovir</b>: richiedono la TK virale; HSV, VZV; reni.",
         "<b>Brivudina + 5-FU/capecitabina può uccidere</b> (inibizione della DPD).",
-        "<b>Ganciclovir/valganciclovir</b>: CMV; <b>neutropenia</b>. <b>Foscarnet, cidofovir</b>: <b>reni</b>. Letermovir: <b>solo profilassi</b> del CMV, nessuna attività su HSV/VZV.",
+        "<b>Ganciclovir/valganciclovir</b>: CMV; neutropenia. Foscarnet, cidofovir: reni. Letermovir: solo profilassi del CMV, nessuna attività su HSV/VZV.",
         "Encefalite erpetica: <b>aciclovir e.v. immediatamente</b>, 14–21 giorni. Herpes genitale: trattare tutti i primi episodi; terapia episodica o soppressiva.",
         "Zoster: antivirali <b>entro 72 h</b>; e.v. se disseminato, SNC, oftalmico.",
         "EBV: <b>nessun antivirale</b>; corticosteroidi solo per ostruzione delle vie aeree, emolisi.",
@@ -136,10 +136,10 @@ window.REVISION[15] = {
       visuals: [
         { type: "table", title: "Antivirali", head: ["Farmaco", "Uso", "Attenzione"], rows: [
           ["Aciclovir, valaciclovir, famciclovir", "HSV, VZV", "Nefropatia da cristalli"],
-          ["Brivudina", "Zoster", "<b>Fatale con le fluoropirimidine</b>"],
-          ["Ganciclovir, valganciclovir", "CMV", "<b>Neutropenia</b>"],
-          ["Foscarnet", "CMV / HSV resistenti", "<b>Reni</b>, elettroliti"],
-          ["Cidofovir", "CMV / HSV resistenti", "<b>Reni</b>"],
+          ["Brivudina", "Zoster", "Fatale con le fluoropirimidine"],
+          ["Ganciclovir, valganciclovir", "CMV", "Neutropenia"],
+          ["Foscarnet", "CMV / HSV resistenti", "Reni, elettroliti"],
+          ["Cidofovir", "CMV / HSV resistenti", "Reni"],
           ["Letermovir", "Profilassi del CMV", "Nessuna copertura HSV/VZV"],
           ["Maribavir", "CMV refrattario", "Antagonizza il ganciclovir"]
         ]},
@@ -172,11 +172,11 @@ window.REVISION[15] = {
     "8": {
       summary: [
         "<b>Vaccino antivaricella</b>: vivo, 2 dosi (MPRV in Italia); non in gravidanza o in caso di immunosoppressione grave.",
-        "<b>Vaccino ricombinante anti-zoster</b>: <b>non vivo</b>, 2 dosi; utilizzabile negli <b>immunocompromessi</b>; Italia: 65 anni e soggetti a rischio dai 18 anni.",
+        "<b>Vaccino ricombinante anti-zoster</b>: non vivo, 2 dosi; utilizzabile negli immunocompromessi; Italia: 65 anni e soggetti a rischio dai 18 anni.",
         "Nessun vaccino per HSV, CMV, EBV, HHV-8.",
-        "Esposizione a varicella: <b>vaccino entro 3–5 giorni</b> (immunocompetenti); <b>VZIG entro 10 giorni</b> (immunocompromessi, gravide, neonati a rischio).",
+        "Esposizione a varicella: <b>vaccino entro 3–5 giorni</b> (immunocompetenti); VZIG entro 10 giorni (immunocompromessi, gravide, neonati a rischio).",
         "Precauzioni per via aerea + da contatto per varicella e zoster disseminato.",
-        "CMV: profilassi universale o terapia pre-emptive nel SOT; <b>letermovir</b> nell’HSCT R+. CMV congenito: <b>igiene</b>; valaciclovir per l’infezione primaria nel primo trimestre."
+        "CMV: profilassi universale o terapia pre-emptive nel SOT; <b>letermovir</b> nell’HSCT R+. CMV congenito: igiene; valaciclovir per l’infezione primaria nel primo trimestre."
       ],
       visuals: [
         { type: "compare", title: "Vaccini antivaricella vs anti-zoster", cols: [

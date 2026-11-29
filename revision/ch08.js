@@ -4,11 +4,11 @@ window.REVISION[8] = {
   sections: {
     "1": {
       summary: [
-        "Most acute gastroenteritis is <b>viral</b>: <b>norovirus</b> in all ages, <b>rotavirus</b> in unvaccinated infants.",
+        "Most acute gastroenteritis is viral: <b>norovirus</b> in all ages, rotavirus in unvaccinated infants.",
         "Bacteria: <i>Campylobacter</i>, non-typhoidal <i>Salmonella</i>, <i>Shigella</i>, <b>STEC</b>, ETEC (traveler's diarrhea), <i>Vibrio</i>.",
         "Preformed toxins: <i>S. aureus</i>, <i>B. cereus</i> (vomiting within hours), <i>C. perfringens</i>.",
         "Parasites: <i>Giardia</i>, <i>Cryptosporidium</i>, <i>Cyclospora</i>, <i>E. histolytica</i>: think of them when diarrhea lasts &gt;1–2 weeks.",
-        "<b><i>C. difficile</i></b>: spore-forming anaerobic gram-positive rod; disease is caused by <b>toxins A and B</b>; spores survive alcohol."
+        "<i>C. difficile</i>: spore-forming anaerobic gram-positive rod; disease is caused by <b>toxins A and B</b>; spores survive alcohol."
       ],
       visuals: [
         { type: "cards", title: "Who causes diarrhea", items: [
@@ -24,9 +24,9 @@ window.REVISION[8] = {
     "2": {
       summary: [
         "Exposure history points to the pathogen: food, travel, animals, day care, antibiotics, hospital.",
-        "CDI by onset: <b>healthcare-facility onset</b> (&gt;3 days after admission), <b>community-onset healthcare-associated</b> (within 12 weeks of discharge), <b>community-associated</b>.",
-        "<b>Recurrence</b> = new episode within <b>8 weeks</b> of a previous one; it affects about <b>1 in 4</b> patients.",
-        "Main CDI risk factors: <b>antibiotics</b> (clindamycin, fluoroquinolones, cephalosporins, carbapenems), <b>age &gt;65</b>, hospitalization, PPIs, immunosuppression, IBD."
+        "CDI by onset: healthcare-facility onset (&gt;3 days after admission), <b>community-onset healthcare-associated</b> (within 12 weeks of discharge), community-associated.",
+        "<b>Recurrence</b> = new episode within 8 weeks of a previous one; it affects about 1 in 4 patients.",
+        "Main CDI risk factors: <b>antibiotics</b> (clindamycin, fluoroquinolones, cephalosporins, carbapenems), age &gt;65, hospitalization, PPIs, immunosuppression, IBD."
       ],
       visuals: [
         { type: "table", title: "Exposure clues", head: ["Exposure", "Think of"], rows: [
@@ -53,8 +53,8 @@ window.REVISION[8] = {
     },
     "3": {
       summary: [
-        "<b>Secretory</b> (toxins, small bowel): large watery stools, no fever. <b>Inflammatory</b> (colon invasion): fever, blood, small stools. <b>Penetrating</b> (<i>S.</i> Typhi, <i>Yersinia</i>): systemic illness.",
-        "<b>HUS</b> after STEC: <b>hemolytic anemia + thrombocytopenia + acute kidney injury</b>, 5–10 days after diarrhea starts, mostly in children.",
+        "Secretory (toxins, small bowel): large watery stools, no fever. <b>Inflammatory</b> (colon invasion): fever, blood, small stools. Penetrating (<i>S.</i> Typhi, <i>Yersinia</i>): systemic illness.",
+        "HUS after STEC: <b>hemolytic anemia + thrombocytopenia + acute kidney injury</b>, 5–10 days after diarrhea starts, mostly in children.",
         "Guillain–Barré syndrome can follow <i>Campylobacter</i>; reactive arthritis follows invasive enteritis.",
         "CDI: antibiotics disrupt the microbiota → spores germinate → <b>toxins A/B</b> damage the colon → colitis, pseudomembranes."
       ],
@@ -75,7 +75,7 @@ window.REVISION[8] = {
     },
     "4": {
       summary: [
-        "The <b>incubation period</b> hints at the cause: vomiting within 1–6 h = <b>preformed toxin</b>.",
+        "The <b>incubation period</b> hints at the cause: vomiting within 1–6 h = preformed toxin.",
         "Bloody diarrhea with little or no fever: think <b>STEC</b>.",
         "Assess <b>dehydration</b>: thirst, dry mucosa, reduced urine, tachycardia, hypotension.",
         "CDI: watery diarrhea, abdominal pain, fever, leukocytosis. <b>Ileus may hide diarrhea</b> in severe cases."
@@ -102,9 +102,9 @@ window.REVISION[8] = {
       summary: [
         "Most acute watery diarrhea needs <b>no stool test</b>.",
         "Test if: <b>bloody stools, fever, severe illness, immunocompromise, outbreak, diarrhea &gt;7 days</b>, food handlers.",
-        "CDI testing only if <b>≥3 unformed stools in 24 h</b> and <b>no laxatives in the last 48 h</b>.",
-        "Two-step: <b>GDH or NAAT</b> (sensitive) → <b>toxin EIA</b> (specific). No <b>test of cure</b>; don't test infants &lt;1 year.",
-        "Severe CDI: <b>WBC ≥15 × 10⁹/L</b> or <b>creatinine &gt;1.5 mg/dL</b>. Fulminant: hypotension, shock, ileus, megacolon."
+        "CDI testing only if ≥3 unformed stools in 24 h and <b>no laxatives in the last 48 h</b>.",
+        "Two-step: GDH or NAAT (sensitive) → toxin EIA (specific). No <b>test of cure</b>; don't test infants &lt;1 year.",
+        "Severe CDI: WBC ≥15 × 10⁹/L or <b>creatinine &gt;1.5 mg/dL</b>. Fulminant: hypotension, shock, ileus, megacolon."
       ],
       visuals: [
         { type: "algo", title: "Testing for <i>C. difficile</i>", nodes: [
@@ -133,16 +133,16 @@ window.REVISION[8] = {
     },
     "6": {
       summary: [
-        "Cornerstone: <b>rehydration</b>, ideally <b>oral rehydration solution</b>; zinc in children in low-income settings.",
+        "Cornerstone: rehydration, ideally <b>oral rehydration solution</b>; zinc in children in low-income settings.",
         "Loperamide: only in adults <b>without fever or blood</b>.",
         "Antibiotics not routinely. <b>Never for STEC</b> (more HUS). Non-typhoidal <i>Salmonella</i>: only high-risk. Treat <i>Shigella</i>, enteric fever, severe <i>Campylobacter</i> (azithromycin).",
-        "CDI: <b>stop the inciting antibiotic</b>. First episode: <b>fidaxomicin</b> (oral vancomycin alternative). Metronidazole only for non-severe if nothing else.",
-        "Fulminant: <b>oral vancomycin + IV metronidazole</b> ± rectal vancomycin, surgical consult. <b>IV vancomycin doesn't reach the colon</b>.",
+        "CDI: <b>stop the inciting antibiotic</b>. First episode: fidaxomicin (oral vancomycin alternative). Metronidazole only for non-severe if nothing else.",
+        "Fulminant: oral vancomycin + IV metronidazole ± rectal vancomycin, surgical consult. <b>IV vancomycin doesn't reach the colon</b>.",
         "Recurrence: fidaxomicin or vancomycin taper/pulse. <b>≥2 recurrences: fecal microbiota transplantation</b>."
       ],
       visuals: [
         { type: "table", title: "Antibiotics in gastroenteritis", head: ["Pathogen", "Antibiotic?"], rows: [
-          ["STEC", "<b>No</b>: increases HUS risk"],
+          ["STEC", "No: increases HUS risk"],
           ["Non-typhoidal <i>Salmonella</i>", "Only if high risk (infants, &gt;50 y with vascular disease, immunocompromised)"],
           ["<i>Shigella</i>", "Yes (by susceptibility)"],
           ["<i>Campylobacter</i>", "If severe or high risk: azithromycin"],
@@ -164,7 +164,7 @@ window.REVISION[8] = {
       summary: [
         "Most gastroenteritis resolves in days; diarrhea &gt;2 weeks → look for parasites or non-infectious causes.",
         "After STEC: watch for <b>HUS</b> (blood count, creatinine, urine output).",
-        "CDI: response in <b>3–5 days</b>; <b>no test of cure</b>; recurrence within <b>8 weeks</b> is common."
+        "CDI: response in 3–5 days; <b>no test of cure</b>; recurrence within 8 weeks is common."
       ],
       visuals: [
         { type: "timeline", title: "After treatment", points: [
@@ -176,9 +176,9 @@ window.REVISION[8] = {
     },
     "8": {
       summary: [
-        "Vaccines: <b>rotavirus</b> (infants), <b>typhoid conjugate</b>, <b>oral cholera</b>.",
+        "Vaccines: rotavirus (infants), <b>typhoid conjugate</b>, oral cholera.",
         "<b>WASH</b>: safe water, sanitation, hand hygiene, food safety.",
-        "Norovirus and <i>C. difficile</i> spores are <b>not killed by alcohol</b>: wash with <b>soap and water</b>, clean with <b>chlorine</b>.",
+        "Norovirus and <i>C. difficile</i> spores are <b>not killed by alcohol</b>: wash with soap and water, clean with chlorine.",
         "Food handlers stay off work until <b>48 h</b> after symptoms resolve.",
         "CDI: <b>antibiotic stewardship</b>, contact precautions until ≥48 h after diarrhea resolves, sporicidal disinfection."
       ],

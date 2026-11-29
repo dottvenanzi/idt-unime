@@ -6,9 +6,9 @@ window.REVISION[1] = {
       summary: [
         "Sepsis is a <b>syndrome, not a disease</b>: bacteria, fungi, viruses and parasites can all cause it. The host response defines it.",
         "Among ICU infections with a positive culture: <b>gram-negatives 67%</b>, gram-positives 37%, fungi 16%.",
-        "About <b>one third</b> of sepsis is <b>culture-negative</b>.",
-        "Most common source: <b>lung</b>, then <b>abdomen</b> and <b>urinary tract</b>.",
-        "Host and exposure point to specific pathogens: <b>asplenia</b> → encapsulated bacteria; <b>neutropenia</b> → <i>P. aeruginosa</i>; <b>travel</b> → malaria first."
+        "About one third of sepsis is <b>culture-negative</b>.",
+        "Most common source: lung, then abdomen and <b>urinary tract</b>.",
+        "Host and exposure point to specific pathogens: asplenia → encapsulated bacteria; <b>neutropenia</b> → <i>P. aeruginosa</i>; travel → malaria first."
       ],
       visuals: [
         { type: "bars", title: "Organisms in ICU patients with a positive culture (EPIC III; more than one possible)", unit: "%", max: 100, rows: [
@@ -34,10 +34,10 @@ window.REVISION[1] = {
     },
     "2": {
       summary: [
-        "<b>Sepsis-1 (1991)</b>: SIRS + infection. <b>Sepsis-3 (2016)</b>: infection + organ dysfunction (ΔSOFA ≥2). \"Severe sepsis\" no longer exists.",
+        "<b>Sepsis-1 (1991)</b>: SIRS + infection. Sepsis-3 (2016): infection + organ dysfunction (ΔSOFA ≥2). \"Severe sepsis\" no longer exists.",
         "SIRS was abandoned: <b>neither sensitive nor specific</b>.",
         "<b>Phoenix (2024)</b>: first data-driven pediatric definition.",
-        "≈ <b>49 million cases, 11 million deaths</b> per year: about <b>1 in 5 deaths</b> worldwide, mostly in low- and middle-income countries.",
+        "≈ <b>49 million cases, 11 million deaths</b> per year: about 1 in 5 deaths worldwide, mostly in low- and middle-income countries.",
         "Risk factors: extremes of age, male sex, comorbidities, immunosuppression, asplenia, devices, recent surgery or hospitalization, poverty."
       ],
       visuals: [
@@ -48,19 +48,17 @@ window.REVISION[1] = {
           { at: "2025", h: "SOFA-2", p: "Same 6 organs, new thresholds" }
         ]},
         { type: "stats", items: [
-          { v: "≈ 49 M", l: "sepsis cases per year (2017)" },
-          { v: "≈ 11 M", l: "deaths per year: 19.7% of all deaths" },
           { v: "≈ 42%", l: "hospital mortality of ICU-treated sepsis (high-income countries)" }
         ]}
       ]
     },
     "3": {
       summary: [
-        "Sepsis is a <b>dysregulated</b> response: <b>hyperinflammation and immunosuppression coexist</b>.",
-        "<b>PAMPs</b> (LPS) and <b>DAMPs</b> bind <b>Toll-like receptors</b> → NF-κB, inflammasome → TNF-α, IL-1β, IL-6, complement, NETs.",
+        "Sepsis is a dysregulated response: <b>hyperinflammation and immunosuppression coexist</b>.",
+        "PAMPs (LPS) and DAMPs bind <b>Toll-like receptors</b> → NF-κB, inflammasome → TNF-α, IL-1β, IL-6, complement, NETs.",
         "<b>Superantigens</b> activate many T cells at once → cytokine storm (toxic shock).",
         "<b>Immunoparalysis</b>: lymphocyte apoptosis, low monocyte HLA-DR, IL-10, T-cell exhaustion → secondary infections, viral reactivation, late deaths.",
-        "<b>Endothelium</b>: glycocalyx shedding, capillary leak. <b>Immunothrombosis</b> → microthrombi, DIC.",
+        "Endothelium: glycocalyx shedding, capillary leak. <b>Immunothrombosis</b> → microthrombi, DIC.",
         "<b>Distributive shock</b>: NO-mediated vasodilatation, relative vasopressin deficiency, septic cardiomyopathy, relative adrenal insufficiency.",
         "<b>Lactate</b> rises from hypoxia but also from β2-adrenergic glycolysis and reduced hepatic clearance."
       ],
@@ -91,7 +89,7 @@ window.REVISION[1] = {
     "4": {
       summary: [
         "No single typical picture: <b>signs of the source + organ dysfunction + hypoperfusion</b>.",
-        "<b>Tachypnea</b> is often the earliest sign; <b>new confusion</b> is often the first sign in older adults.",
+        "Tachypnea is often the earliest sign; <b>new confusion</b> is often the first sign in older adults.",
         "<b>Hypothermia</b> carries a worse outcome. Older, immunocompromised and neutropenic patients may have no fever.",
         "Normal blood pressure does <b>not</b> exclude hypoperfusion: lactate, capillary refill &gt;3 s, mottling, urine &lt;0.5 mL/kg/h."
       ],
@@ -114,9 +112,9 @@ window.REVISION[1] = {
     },
     "5": {
       summary: [
-        "<b>Sepsis</b> = infection + <b>acute ΔSOFA ≥2</b> (mortality &gt;10%).",
-        "<b>Septic shock</b> = sepsis + <b>vasopressors for MAP ≥65</b> + <b>lactate &gt;2 mmol/L</b> despite fluids (mortality &gt;40%).",
-        "<b>qSOFA</b> (RR ≥22, altered mentation, SBP ≤100): a prognostic prompt, <b>not a definition and not a screening tool</b>.",
+        "Sepsis = infection + <b>acute ΔSOFA ≥2</b> (mortality &gt;10%).",
+        "Septic shock = sepsis + <b>vasopressors for MAP ≥65</b> + lactate &gt;2 mmol/L despite fluids (mortality &gt;40%).",
+        "qSOFA (RR ≥22, altered mentation, SBP ≤100): a prognostic prompt, <b>not a definition and not a screening tool</b>.",
         "Screening: SSC 2026 prefers <b>NEWS/NEWS2, MEWS or SIRS</b> over qSOFA.",
         "Work-up: ≥2 blood culture sets (without delaying antibiotics), source cultures, <b>lactate</b>, labs for SOFA, imaging/POCUS to find a collection.",
         "Children: <b>Phoenix score ≥2</b>; septic shock = ≥1 cardiovascular point."
@@ -143,12 +141,12 @@ window.REVISION[1] = {
     "6": {
       summary: [
         "Work in parallel: <b>recognize → cultures + lactate → antimicrobials → fluids → vasopressors → source control → reassess</b>.",
-        "Antimicrobials: <b>shock or probable sepsis → within 1 h</b>; possible sepsis without shock → rapid assessment, <b>within 3 h</b>.",
+        "Antimicrobials: <b>shock or probable sepsis → within 1 h</b>; possible sepsis without shock → rapid assessment, within 3 h.",
         "Cover MDR pathogens <b>only when their risk is high</b>; anaerobes and antifungals not routinely.",
         "<b>Prolonged infusion</b> of β-lactams after a loading dose.",
         "<b>Source control within 6 h</b>.",
         "<b>≥30 mL/kg balanced crystalloid</b> in 3 h for hypoperfusion; no starches. Then dynamic measures of fluid responsiveness.",
-        "<b>Norepinephrine</b> first, <b>MAP 65</b>; add <b>vasopressin</b>; no dopamine. Peripheral start is acceptable.",
+        "<b>Norepinephrine</b> first, MAP 65; add vasopressin; no dopamine. Peripheral start is acceptable.",
         "<b>Hydrocortisone in septic shock</b>, not in sepsis without shock. No vitamin C. Early-goal-directed therapy is no longer recommended."
       ],
       visuals: [
@@ -160,9 +158,9 @@ window.REVISION[1] = {
           { h: "5 · Vasopressors", p: "If still hypotensive: MAP ≥65 mmHg" }
         ]},
         { type: "table", title: "When to start antimicrobials (SSC 2026)", head: ["Situation", "Timing"], rows: [
-          ["Septic shock (possible, probable, definite)", "<b>Immediately, ideally &lt;1 h</b>"],
-          ["Probable or definite sepsis, no shock", "<b>Immediately, ideally &lt;1 h</b>"],
-          ["Possible sepsis, no shock", "Rapid assessment; <b>within 3 h</b> if infection still suspected"],
+          ["Septic shock (possible, probable, definite)", "Immediately, ideally &lt;1 h"],
+          ["Probable or definite sepsis, no shock", "Immediately, ideally &lt;1 h"],
+          ["Possible sepsis, no shock", "Rapid assessment; within 3 h if infection still suspected"],
           ["Low likelihood, no shock", "Defer and monitor"]
         ], caption: "Procalcitonin is not used to decide whether to start." },
         { type: "ladder", title: "Vasopressor ladder", steps: [

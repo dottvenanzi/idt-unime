@@ -6,8 +6,8 @@ window.REVISION[13] = {
       summary: [
         "Protozoi del genere <i>Leishmania</i>, trasmessi dalla <b>femmina di flebotomo</b>.",
         "Serbatoi: roditori e <b>cani</b>.",
-        "<b>Promastigote</b> (extracellulare, nell’insetto) → <b>amastigote</b> (intracellulare, nei fagolisosomi dei macrofagi).",
-        "Amastigoti: 1,5–4 µm, nucleo + <b>cinetoplasto a bastoncello</b>, Giemsa: <b>corpi di Leishman-Donovan</b>.",
+        "<b>Promastigote</b> (extracellulare, nell’insetto) → amastigote (intracellulare, nei fagolisosomi dei macrofagi).",
+        "Amastigoti: 1,5–4 µm, nucleo + <b>cinetoplasto a bastoncello</b>, Giemsa: corpi di Leishman-Donovan.",
         "Viscerale: <i>L. donovani</i>, <i>L. infantum</i>. Mucosa: <i>Viannia</i> (<i>L. braziliensis</i>). Cutanea urbana: <i>L. tropica</i>."
       ],
       visuals: [
@@ -30,7 +30,7 @@ window.REVISION[13] = {
         "Endemica in <b>&gt;98 Paesi</b>; forma cutanea ~0,7–1 milione di casi all’anno.",
         "Per lo più una <b>zoonosi</b>; l’uomo è infettato occasionalmente. Alcune forme antroponotiche (<i>L. tropica</i>, <i>L. donovani</i>).",
         "Forma mucosa: soprattutto nelle <b>Americhe</b>.",
-        "<b><i>L. infantum</i></b>: Mediterraneo (Italia), <b>cani</b>, bambini e immunodepressi. <b><i>L. donovani</i></b>: Asia meridionale, Africa orientale, tutte le età.",
+        "<b><i>L. infantum</i></b>: Mediterraneo (Italia), cani, bambini e immunodepressi. <i>L. donovani</i>: Asia meridionale, Africa orientale, tutte le età.",
         "Vie rare: uso di droghe e.v., trasfusione, trapianto, congenita."
       ],
       visuals: [
@@ -46,7 +46,7 @@ window.REVISION[13] = {
         "Cutanea: resta nel sito della puntura; può diffondersi lungo i linfatici.",
         "Mucosa (<i>Viannia</i>): insieme alla lesione cutanea o <b>anni dopo</b>; distrugge la mucosa naso-orofaringea.",
         "Viscerale: macrofagi di <b>milza, fegato, midollo osseo</b>; anemia da soppressione midollare, emolisi, sequestro.",
-        "Molte infezioni sono <b>asintomatiche</b> e <b>si riattivano con l’immunosoppressione</b> (HIV, corticosteroidi, trapianto)."
+        "Molte infezioni sono asintomatiche e <b>si riattivano con l’immunosoppressione</b> (HIV, corticosteroidi, trapianto)."
       ],
       visuals: [
         { type: "compare", title: "Dove va il parassita", cols: [
@@ -58,9 +58,9 @@ window.REVISION[13] = {
     },
     "4": {
       summary: [
-        "<b>LC localizzata</b>: papula → nodulo → <b>ulcera indolente a margine rilevato</b> su cute esposta; guarisce in mesi–anni con una <b>cicatrice depressa</b>.",
+        "LC localizzata: papula → nodulo → <b>ulcera indolente a margine rilevato</b> su cute esposta; guarisce in mesi–anni con una cicatrice depressa.",
         "<b>Mucosa</b>: congestione nasale, sanguinamento, distruzione; raucedine se laringea; deturpante.",
-        "<b>Viscerale (kala-azar)</b>: incubazione 2–6 mesi; <b>febbre, calo ponderale, splenomegalia massiva, pancitopenia</b>.",
+        "Viscerale (kala-azar): incubazione 2–6 mesi; <b>febbre, calo ponderale, splenomegalia massiva, pancitopenia</b>.",
         "Il kala-azar non trattato è <b>quasi sempre fatale</b>."
       ],
       visuals: [
@@ -79,8 +79,8 @@ window.REVISION[13] = {
     },
     "5": {
       summary: [
-        "LC: <b>dimostrare il parassita</b>: istologia (Giemsa, <b>cinetoplasto</b>), coltura, <b>PCR (la più sensibile)</b>. Identificare la specie.",
-        "Campionare il <b>margine rilevato / fondo</b> di un’ulcera attiva e pulita; punch da 4–5 mm. <b>Nessuna biopsia escissionale</b>.",
+        "LC: <b>dimostrare il parassita</b>: istologia (Giemsa, cinetoplasto), coltura, PCR (la più sensibile). Identificare la specie.",
+        "Campionare il margine rilevato / fondo di un’ulcera attiva e pulita; punch da 4–5 mm. <b>Nessuna biopsia escissionale</b>.",
         "<b>La sierologia non ha alcun ruolo nella LC</b>.",
         "LC da <i>Viannia</i>: esaminare naso e bocca anche in assenza di sintomi.",
         "LV: parassita nel <b>midollo osseo o nella milza</b>; PCR su tessuto o sangue; la sierologia (rK39, DAT) aiuta ma resta positiva per anni.",
@@ -99,9 +99,9 @@ window.REVISION[13] = {
     },
     "6": {
       summary: [
-        "LC: l’obiettivo è la <b>guarigione clinica</b>. <b>Non complicata → terapia locale</b> (crioterapia, termoterapia, paromomicina topica); <b>complicata → sistemica</b>.",
+        "LC: l’obiettivo è la guarigione clinica. <b>Non complicata → terapia locale</b> (crioterapia, termoterapia, paromomicina topica); complicata → sistemica.",
         "Complicata: <i>Viannia</i>, lesioni numerose o grandi, <b>volto, dita, genitali</b>, immunosoppressione, fallimento.",
-        "Sistemica: azoli, <b>miltefosina</b>, antimoniali, <b>amfotericina B liposomiale</b>, pentamidina.",
+        "Sistemica: azoli, miltefosina, antimoniali, <b>amfotericina B liposomiale</b>, pentamidina.",
         "LM: esame ORL completo; antimoniali, amfotericina, miltefosina.",
         "LV: trattare prontamente + terapia di supporto. <b>Amfotericina B liposomiale</b> in Europa, Americhe, Asia meridionale; miltefosina + paromomicina in Africa orientale.",
         "<b>Testare ogni paziente con LV per HIV</b>; l’ART riduce le recidive."
@@ -123,7 +123,7 @@ window.REVISION[13] = {
     },
     "7": {
       summary: [
-        "LC: valutazione clinica; a <b>4–6 settimane</b> riduzione &gt;50%, riepitelizzazione, nessuna nuova lesione. Follow-up 6–12 mesi; <b>≥2 anni se rischio di LM</b>.",
+        "LC: valutazione clinica; a 4–6 settimane riduzione &gt;50%, riepitelizzazione, nessuna nuova lesione. Follow-up 6–12 mesi; <b>≥2 anni se rischio di LM</b>.",
         "LV: la febbre si risolve in <b>1–2 settimane</b>, la milza si riduce in ~1 mese, aumento di peso. Follow-up ≥12 mesi.",
         "<b>La sierologia non è un test di guarigione</b>. Possibile riattivazione con l’immunosoppressione."
       ],

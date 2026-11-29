@@ -6,9 +6,9 @@ window.REVISION[1] = {
       summary: [
         "La sepsi è una <b>sindrome, non una malattia</b>: batteri, funghi, virus e parassiti possono tutti causarla. È la risposta dell'ospite a definirla.",
         "Tra le infezioni in terapia intensiva con coltura positiva: <b>gram-negativi 67%</b>, gram-positivi 37%, funghi 16%.",
-        "Circa <b>un terzo</b> delle sepsi è <b>a coltura negativa</b>.",
-        "Fonte più frequente: <b>polmone</b>, poi <b>addome</b> e <b>vie urinarie</b>.",
-        "Ospite ed esposizione orientano verso patogeni specifici: <b>asplenia</b> → batteri capsulati; <b>neutropenia</b> → <i>P. aeruginosa</i>; <b>viaggio</b> → prima di tutto la malaria."
+        "Circa un terzo delle sepsi è <b>a coltura negativa</b>.",
+        "Fonte più frequente: polmone, poi addome e <b>vie urinarie</b>.",
+        "Ospite ed esposizione orientano verso patogeni specifici: asplenia → batteri capsulati; <b>neutropenia</b> → <i>P. aeruginosa</i>; viaggio → prima di tutto la malaria."
       ],
       visuals: [
         { type: "bars", title: "Microrganismi nei pazienti di terapia intensiva con coltura positiva (EPIC III; più di uno possibile)", unit: "%", max: 100, rows: [
@@ -34,10 +34,10 @@ window.REVISION[1] = {
     },
     "2": {
       summary: [
-        "<b>Sepsis-1 (1991)</b>: SIRS + infezione. <b>Sepsis-3 (2016)</b>: infezione + disfunzione d'organo (ΔSOFA ≥2). La \"sepsi grave\" non esiste più.",
+        "<b>Sepsis-1 (1991)</b>: SIRS + infezione. Sepsis-3 (2016): infezione + disfunzione d'organo (ΔSOFA ≥2). La \"sepsi grave\" non esiste più.",
         "La SIRS è stata abbandonata: <b>né sensibile né specifica</b>.",
         "<b>Phoenix (2024)</b>: prima definizione pediatrica basata sui dati.",
-        "≈ <b>49 milioni di casi, 11 milioni di decessi</b> all'anno: circa <b>1 decesso su 5</b> nel mondo, soprattutto nei Paesi a basso e medio reddito.",
+        "≈ <b>49 milioni di casi, 11 milioni di decessi</b> all'anno: circa 1 decesso su 5 nel mondo, soprattutto nei Paesi a basso e medio reddito.",
         "Fattori di rischio: età estreme, sesso maschile, comorbidità, immunodepressione, asplenia, dispositivi, chirurgia o ricovero recenti, povertà."
       ],
       visuals: [
@@ -48,19 +48,17 @@ window.REVISION[1] = {
           { at: "2025", h: "SOFA-2", p: "Stessi 6 organi, nuove soglie" }
         ]},
         { type: "stats", items: [
-          { v: "≈ 49 mln", l: "casi di sepsi all'anno (2017)" },
-          { v: "≈ 11 mln", l: "decessi all'anno: 19,7% di tutti i decessi" },
           { v: "≈ 42%", l: "mortalità ospedaliera della sepsi trattata in terapia intensiva (Paesi ad alto reddito)" }
         ]}
       ]
     },
     "3": {
       summary: [
-        "La sepsi è una risposta <b>disregolata</b>: <b>iperinfiammazione e immunosoppressione coesistono</b>.",
-        "<b>PAMP</b> (LPS) e <b>DAMP</b> si legano ai <b>recettori Toll-like</b> → NF-κB, inflammasoma → TNF-α, IL-1β, IL-6, complemento, NET.",
+        "La sepsi è una risposta disregolata: <b>iperinfiammazione e immunosoppressione coesistono</b>.",
+        "PAMP (LPS) e DAMP si legano ai <b>recettori Toll-like</b> → NF-κB, inflammasoma → TNF-α, IL-1β, IL-6, complemento, NET.",
         "I <b>superantigeni</b> attivano contemporaneamente molti linfociti T → tempesta citochinica (shock tossico).",
         "<b>Immunoparalisi</b>: apoptosi linfocitaria, bassa espressione di HLA-DR sui monociti, IL-10, esaurimento dei linfociti T → infezioni secondarie, riattivazioni virali, decessi tardivi.",
-        "<b>Endotelio</b>: perdita del glicocalice, capillary leak. <b>Immunotrombosi</b> → microtrombi, CID.",
+        "Endotelio: perdita del glicocalice, capillary leak. <b>Immunotrombosi</b> → microtrombi, CID.",
         "<b>Shock distributivo</b>: vasodilatazione mediata da NO, deficit relativo di vasopressina, cardiomiopatia settica, insufficienza surrenalica relativa.",
         "Il <b>lattato</b> aumenta per ipossia ma anche per glicolisi β2-adrenergica e ridotta clearance epatica."
       ],
@@ -91,7 +89,7 @@ window.REVISION[1] = {
     "4": {
       summary: [
         "Nessun quadro tipico unico: <b>segni della fonte + disfunzione d'organo + ipoperfusione</b>.",
-        "La <b>tachipnea</b> è spesso il segno più precoce; una <b>confusione di nuova insorgenza</b> è spesso il primo segno nell'anziano.",
+        "La tachipnea è spesso il segno più precoce; una <b>confusione di nuova insorgenza</b> è spesso il primo segno nell'anziano.",
         "L'<b>ipotermia</b> si associa a una prognosi peggiore. Anziani, immunocompromessi e neutropenici possono non avere febbre.",
         "Una pressione arteriosa normale <b>non</b> esclude l'ipoperfusione: lattato, refill capillare &gt;3 s, marezzatura cutanea, diuresi &lt;0,5 ml/kg/h."
       ],
@@ -114,9 +112,9 @@ window.REVISION[1] = {
     },
     "5": {
       summary: [
-        "<b>Sepsi</b> = infezione + <b>ΔSOFA acuto ≥2</b> (mortalità &gt;10%).",
-        "<b>Shock settico</b> = sepsi + <b>vasopressori per PAM ≥65</b> + <b>lattato &gt;2 mmol/l</b> nonostante i fluidi (mortalità &gt;40%).",
-        "<b>qSOFA</b> (FR ≥22, alterazione dello stato mentale, PAS ≤100): uno spunto prognostico, <b>non una definizione e non uno strumento di screening</b>.",
+        "Sepsi = infezione + <b>ΔSOFA acuto ≥2</b> (mortalità &gt;10%).",
+        "Shock settico = sepsi + <b>vasopressori per PAM ≥65</b> + lattato &gt;2 mmol/l nonostante i fluidi (mortalità &gt;40%).",
+        "qSOFA (FR ≥22, alterazione dello stato mentale, PAS ≤100): uno spunto prognostico, <b>non una definizione e non uno strumento di screening</b>.",
         "Screening: la SSC 2026 preferisce <b>NEWS/NEWS2, MEWS o SIRS</b> al qSOFA.",
         "Accertamenti: ≥2 set di emocolture (senza ritardare gli antibiotici), colture dalla fonte, <b>lattato</b>, esami per il SOFA, imaging/POCUS per cercare una raccolta.",
         "Bambini: <b>punteggio Phoenix ≥2</b>; shock settico = ≥1 punto cardiovascolare."
@@ -143,12 +141,12 @@ window.REVISION[1] = {
     "6": {
       summary: [
         "Lavorare in parallelo: <b>riconoscere → colture + lattato → antimicrobici → fluidi → vasopressori → controllo della fonte → rivalutare</b>.",
-        "Antimicrobici: <b>shock o sepsi probabile → entro 1 h</b>; sepsi possibile senza shock → valutazione rapida, <b>entro 3 h</b>.",
+        "Antimicrobici: <b>shock o sepsi probabile → entro 1 h</b>; sepsi possibile senza shock → valutazione rapida, entro 3 h.",
         "Coprire i patogeni MDR <b>solo quando il loro rischio è alto</b>; anaerobi e antifungini non di routine.",
         "<b>Infusione prolungata</b> dei β-lattamici dopo una dose di carico.",
         "<b>Controllo della fonte entro 6 h</b>.",
         "<b>≥30 ml/kg di cristalloidi bilanciati</b> in 3 h per l'ipoperfusione; niente amidi. Poi misure dinamiche di risposta ai fluidi.",
-        "<b>Noradrenalina</b> per prima, <b>PAM 65</b>; aggiungere <b>vasopressina</b>; niente dopamina. L'avvio in vena periferica è accettabile.",
+        "<b>Noradrenalina</b> per prima, PAM 65; aggiungere vasopressina; niente dopamina. L'avvio in vena periferica è accettabile.",
         "<b>Idrocortisone nello shock settico</b>, non nella sepsi senza shock. Niente vitamina C. L'early goal-directed therapy non è più raccomandata."
       ],
       visuals: [
@@ -160,9 +158,9 @@ window.REVISION[1] = {
           { h: "5 · Vasopressori", p: "Se ancora ipoteso: PAM ≥65 mmHg" }
         ]},
         { type: "table", title: "Quando iniziare gli antimicrobici (SSC 2026)", head: ["Situazione", "Tempistica"], rows: [
-          ["Shock settico (possibile, probabile, certo)", "<b>Subito, idealmente &lt;1 h</b>"],
-          ["Sepsi probabile o certa, senza shock", "<b>Subito, idealmente &lt;1 h</b>"],
-          ["Sepsi possibile, senza shock", "Valutazione rapida; <b>entro 3 h</b> se il sospetto di infezione persiste"],
+          ["Shock settico (possibile, probabile, certo)", "Subito, idealmente &lt;1 h"],
+          ["Sepsi probabile o certa, senza shock", "Subito, idealmente &lt;1 h"],
+          ["Sepsi possibile, senza shock", "Valutazione rapida; entro 3 h se il sospetto di infezione persiste"],
           ["Bassa probabilità, senza shock", "Rinviare e monitorare"]
         ], caption: "La procalcitonina non si usa per decidere se iniziare." },
         { type: "ladder", title: "La scala dei vasopressori", steps: [

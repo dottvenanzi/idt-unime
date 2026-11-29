@@ -4,9 +4,9 @@ window.REVISION[20] = {
   sections: {
     "1": {
       summary: [
-        "Ticks are <b>arachnids</b>: larva → nymph → adult, one blood meal each. <b>Nymphs</b> (1–2 mm) transmit most Lyme.",
+        "Ticks are <b>arachnids</b>: larva → nymph → adult, one blood meal each. Nymphs (1–2 mm) transmit most Lyme.",
         "Hard ticks feed for days; soft ticks for minutes at night (bite unnoticed).",
-        "<b>Time to transmission</b>: <i>Borrelia</i> after 36–48 h; rickettsiae hours; <b>TBE virus minutes</b>.",
+        "<b>Time to transmission</b>: <i>Borrelia</i> after 36–48 h; rickettsiae hours; TBE virus minutes.",
         "Vectors: <i>Ixodes ricinus</i> (Lyme, TBE, <i>Anaplasma</i>) in Europe; <b>brown dog tick → <i>R. conorii</i></b>; <i>Hyalomma</i> → CCHF.",
         "<i>B. afzelii</i> → skin; <b><i>B. garinii</i> → nervous system</b>; <i>B. burgdorferi</i> s.s. → arthritis (USA).",
         "Most agents don't grow in routine culture: PCR, serology, smears."
@@ -37,13 +37,13 @@ window.REVISION[20] = {
     },
     "2": {
       summary: [
-        "<b>Lyme</b>: most common vector-borne disease of the northern temperate zone; Italy: <b>north-east</b>; peak June–August.",
-        "<b>Mediterranean spotted fever</b>: endemic in <b>southern Italy and islands</b> (Sicily, Sardinia, Calabria), summer, dogs.",
+        "Lyme: most common vector-borne disease of the northern temperate zone; Italy: <b>north-east</b>; peak June–August.",
+        "<b>Mediterranean spotted fever</b>: endemic in southern Italy and islands (Sicily, Sardinia, Calabria), summer, dogs.",
         "<i>R. africae</i>: travellers from sub-Saharan Africa. RMSF (Americas) is the most lethal.",
         "Tularemia: hares, rodents, water, aerosols; <b>no person-to-person</b>; bioterrorism agent.",
         "Babesiosis in Europe: <i>B. divergens</i> in <b>splenectomised</b> patients.",
-        "<b>TBE</b>: central/northern Europe to Asia; Italy north-east; also <b>raw milk</b>.",
-        "<b>CCHF</b>: Africa, Balkans, Turkey, <b>Spain</b>; livestock blood; <b>nosocomial</b>; fatality 10–40%."
+        "TBE: central/northern Europe to Asia; Italy north-east; also <b>raw milk</b>.",
+        "CCHF: Africa, Balkans, Turkey, Spain; livestock blood; <b>nosocomial</b>; fatality 10–40%."
       ],
       visuals: [
         { type: "compare", title: "Tick-borne infections in Italy", cols: [
@@ -60,9 +60,9 @@ window.REVISION[20] = {
     },
     "3": {
       summary: [
-        "<i>Borrelia</i> switches <b>OspA → OspC</b>; spreads centrifugally (EM), then to nerves, heart, joints. <b>No toxins</b>: host inflammation.",
+        "<i>Borrelia</i> switches <b>OspA → OspC</b>; spreads centrifugally (EM), then to nerves, heart, joints. No toxins: host inflammation.",
         "Refractory Lyme arthritis is <b>immune-mediated</b>.",
-        "Rickettsiae: <b>eschar</b> at the bite, then <b>endothelial vasculitis</b> → leak, hyponatremia, organ damage.",
+        "Rickettsiae: eschar at the bite, then <b>endothelial vasculitis</b> → leak, hyponatremia, organ damage.",
         "<i>Anaplasma</i> (neutrophils), <i>Ehrlichia</i> (monocytes) form <b>morulae</b>.",
         "<i>Babesia</i>: red cells, hemolysis; <b>spleen clears it</b>; no liver stage, no pigment.",
         "Relapsing fever: <b>antigenic variation</b> → relapses.",
@@ -82,13 +82,13 @@ window.REVISION[20] = {
     },
     "4": {
       summary: [
-        "<b>EM</b>: expanding erythema <b>≥5 cm</b>, 3–30 days. Disseminated: multiple EM, <b>facial palsy (bilateral)</b>, Bannwarth, <b>AV block</b>. Late: knee arthritis, ACA.",
-        "<b>MSF</b>: high fever + <b>tache noire</b> + maculopapular rash incl. <b>palms and soles</b>.",
+        "EM: expanding erythema ≥5 cm, 3–30 days. Disseminated: multiple EM, <b>facial palsy (bilateral)</b>, Bannwarth, AV block. Late: knee arthritis, ACA.",
+        "MSF: high fever + tache noire + maculopapular rash incl. <b>palms and soles</b>.",
         "RMSF: petechial rash from wrists and ankles; often no eschar; fatal if untreated.",
         "Anaplasmosis/ehrlichiosis: fever + <b>leukopenia, thrombocytopenia, raised transaminases</b>.",
         "Tularemia: <b>ulcer + suppurating node</b>; oropharyngeal after water.",
         "Babesiosis: malaria-like, <b>hemolysis</b>, severe if asplenic.",
-        "TBE: <b>biphasic</b> → meningitis/encephalitis/flaccid paralysis. CCHF: fever → <b>bleeding</b> from day 3–5."
+        "TBE: <b>biphasic</b> → meningitis/encephalitis/flaccid paralysis. CCHF: fever → bleeding from day 3–5."
       ],
       visuals: [
         { type: "timeline", title: "Lyme borreliosis stages", points: [
@@ -121,12 +121,12 @@ window.REVISION[20] = {
         "Neuroborreliosis: <b>CSF pleocytosis + intrathecal antibodies</b> (CXCL13 supportive).",
         "<b>Don't test</b> non-specific symptoms, asymptomatic bites, or the tick.",
         "Spotted fevers: <b>treat on suspicion</b>; eschar PCR early; paired IFA serology later.",
-        "Anaplasma/Ehrlichia: <b>blood PCR</b>, morulae. Tularemia: serology, PCR; <b>warn the lab</b>.",
-        "Babesiosis: smear (<b>Maltese cross</b>, no pigment) + PCR + parasitemia. TBE: serum/CSF IgM (flavivirus cross-reactions). CCHF: <b>isolate</b>, RT-PCR."
+        "Anaplasma/Ehrlichia: blood PCR, morulae. Tularemia: serology, PCR; <b>warn the lab</b>.",
+        "Babesiosis: smear (<b>Maltese cross</b>, no pigment) + PCR + parasitemia. TBE: serum/CSF IgM (flavivirus cross-reactions). CCHF: isolate, RT-PCR."
       ],
       visuals: [
         { type: "table", title: "Preferred tests", head: ["Disease", "Early", "Later"], rows: [
-          ["Lyme (EM)", "<b>Clinical</b>", "Not needed"],
+          ["Lyme (EM)", "Clinical", "Not needed"],
           ["Lyme (disseminated)", "—", "Two-tier serology; CSF index"],
           ["Spotted fevers", "Eschar PCR", "Paired IFA"],
           ["Anaplasmosis / ehrlichiosis", "Blood PCR, morulae", "Paired IFA"],
@@ -144,19 +144,19 @@ window.REVISION[20] = {
     },
     "6": {
       summary: [
-        "<b>Doxycycline is the key drug</b>: Lyme, <b>all rickettsioses</b>, anaplasmosis/ehrlichiosis, <b>at any age</b>.",
+        "<b>Doxycycline is the key drug</b>: Lyme, all rickettsioses, anaplasmosis/ehrlichiosis, at any age.",
         "EM: doxycycline 10 d (amoxicillin/cefuroxime 14 d). Neuro: oral doxy or IV ceftriaxone 14–21 d. Arthritis 28 d.",
         "Lyme carditis: PR ≥300 ms → admit, temporary pacing; <b>no permanent pacemaker</b>.",
         "PTLDS: <b>no prolonged antibiotics</b>.",
         "MSF: doxycycline empirically; <b>avoid fluoroquinolones</b>; β-lactams inactive.",
-        "Tularemia: <b>ciprofloxacin</b> (mild), <b>gentamicin</b> (severe). Babesiosis: <b>atovaquone + azithromycin</b>; exchange transfusion if &gt;10%.",
+        "Tularemia: ciprofloxacin (mild), gentamicin (severe). Babesiosis: <b>atovaquone + azithromycin</b>; exchange transfusion if &gt;10%.",
         "Relapsing fever: expect <b>Jarisch-Herxheimer</b>. TBE: supportive. CCHF: supportive, infection control."
       ],
       visuals: [
         { type: "table", title: "Which drug", head: ["Infection", "First line"], rows: [
           ["Lyme borreliosis", "Doxycycline / amoxicillin / cefuroxime; ceftriaxone if severe"],
-          ["Rickettsioses", "<b>Doxycycline</b> (all ages)"],
-          ["Anaplasmosis / ehrlichiosis", "<b>Doxycycline</b> (all ages)"],
+          ["Rickettsioses", "Doxycycline (all ages)"],
+          ["Anaplasmosis / ehrlichiosis", "Doxycycline (all ages)"],
           ["Tularemia", "Ciprofloxacin (mild) / gentamicin (severe)"],
           ["Babesiosis", "Atovaquone + azithromycin"],
           ["Relapsing fever", "Doxycycline / penicillin / ceftriaxone"],
@@ -191,7 +191,7 @@ window.REVISION[20] = {
     },
     "8": {
       summary: [
-        "Avoid bites: trails, long trousers in socks, light clothes, <b>DEET / icaridin</b>, permethrin on clothes, <b>daily tick check</b>.",
+        "Avoid bites: trails, long trousers in socks, light clothes, DEET / icaridin, permethrin on clothes, <b>daily tick check</b>.",
         "Remove with <b>fine-tipped tweezers</b>, steady upward pull; no oil, alcohol, heat; watch the site 30 days.",
         "Lyme PEP (US): single doxycycline dose within 72 h only if <i>Ixodes</i> + endemic area + <b>attached ≥36 h</b>. Europe: observe.",
         "No licensed Lyme vaccine yet (OspA candidate in phase 3).",

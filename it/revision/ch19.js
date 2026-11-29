@@ -4,12 +4,12 @@ window.REVISION[19] = {
   sections: {
     "1": {
       summary: [
-        "<b><i>Aspergillus</i></b>: <b>muffa</b> ambientale; conidi inalati (2–3 µm); <b>ife sottili settate, ramificazione a 45°</b>.",
+        "<i>Aspergillus</i>: muffa ambientale; conidi inalati (2–3 µm); <b>ife sottili settate, ramificazione a 45°</b>.",
         "<i>A. fumigatus</i> il più frequente; <b><i>A. terreus</i> resistente all’amfotericina B</b>; le specie criptiche sono spesso resistenti agli azoli.",
-        "Stesso fungo, malattie diverse: <b>ABPA</b> (asma), <b>aspergilloma</b> (cavità), <b>IPA</b> (immunocompromessi).",
-        "<b>Mucorales</b>: ife larghe, nastriformi, pauci-settate, ramificazione a 90°; <b>voriconazolo inattivo</b>.",
+        "Stesso fungo, malattie diverse: ABPA (asma), <b>aspergilloma</b> (cavità), IPA (immunocompromessi).",
+        "Mucorales: ife larghe, nastriformi, pauci-settate, ramificazione a 90°; <b>voriconazolo inattivo</b>.",
         "<b><i>Candida</i></b>: lieviti della nostra flora. <i>C. albicans</i> la più frequente.",
-        "<i>C. glabrata</i> ridotta sensibilità al fluconazolo; <b><i>C. krusei</i> resistente al fluconazolo</b>; <i>C. parapsilosis</i> cateteri; <b><i>C. auris</i> MDR, focolai</b>."
+        "<i>C. glabrata</i> ridotta sensibilità al fluconazolo; <b><i>C. krusei</i> resistente al fluconazolo</b>; <i>C. parapsilosis</i> cateteri; <i>C. auris</i> MDR, focolai."
       ],
       visuals: [
         { type: "compare", title: "Le ife al microscopio", cols: [
@@ -21,8 +21,8 @@ window.REVISION[19] = {
           ["<i>C. glabrata</i>", "Ridotta sensibilità al fluconazolo; pazienti anziani"],
           ["<i>C. parapsilosis</i>", "Cute, mani, cateteri, NPT, neonati"],
           ["<i>C. tropicalis</i>", "Neutropenia"],
-          ["<i>C. krusei</i>", "<b>Intrinsecamente resistente al fluconazolo</b>"],
-          ["<i>C. auris</i>", "<b>Multiresistente</b>, superfici, focolai"]
+          ["<i>C. krusei</i>", "Intrinsecamente resistente al fluconazolo"],
+          ["<i>C. auris</i>", "Multiresistente, superfici, focolai"]
         ]},
         { type: "compare", title: "<i>Aspergillus</i>: un fungo, tre malattie", cols: [
           { h: "ABPA", items: ["Asma, fibrosi cistica", "Ipersensibilità"] },
@@ -33,7 +33,7 @@ window.REVISION[19] = {
     },
     "2": {
       summary: [
-        "Ospiti dell’IPA: <b>neutropenia prolungata</b> (&gt;10 giorni), LAM/SMD, <b>HSCT allogenico + GVHD</b>, corticosteroidi, inibitori di BTK, trapianto di polmone, CGD.",
+        "Ospiti dell’IPA: <b>neutropenia prolungata</b> (&gt;10 giorni), LAM/SMD, HSCT allogenico + GVHD, corticosteroidi, inibitori di BTK, trapianto di polmone, CGD.",
         "Terapia intensiva senza fattori classici: <b>BPCO in terapia steroidea, cirrosi, influenza grave, COVID-19</b>.",
         "<i>A. fumigatus</i> resistente agli azoli (<b>TR34/L98H</b>) selezionato dai fungicidi agricoli → presente in pazienti mai trattati con azoli.",
         "<i>Candida</i>: tra le prime cause di infezione ematica ospedaliera; mortalità ~30–40%; spostamento verso le non-<i>albicans</i>.",
@@ -56,10 +56,10 @@ window.REVISION[19] = {
     "3": {
       summary: [
         "IPA: <b>i macrofagi uccidono i conidi, i neutrofili uccidono le ife</b>.",
-        "Neutropenia → <b>angioinvasione</b> → infarto = nodulo + emorragia = <b>segno dell’alone</b>; ripresa dei neutrofili → <b>segno della falce d’aria</b>.",
+        "Neutropenia → angioinvasione → infarto = nodulo + emorragia = segno dell’alone; ripresa dei neutrofili → <b>segno della falce d’aria</b>.",
         "Non neutropenici: invasione delle vie aeree, meno angioinvasiva → <b>GM sierico spesso negativo</b>.",
         "Influenza/COVID-19 danneggiano l’epitelio delle vie aeree → tracheobronchite.",
-        "<i>Candida</i> entra nel sangue dall’<b>intestino</b> (mucosa danneggiata) o dalla <b>cute attraverso il catetere</b> (biofilm).",
+        "<i>Candida</i> entra nel sangue dall’intestino (mucosa danneggiata) o dalla <b>cute attraverso il catetere</b> (biofilm).",
         "I neutrofili proteggono dalla candidosi invasiva; i Th17 da quella mucosa (mughetto nei deficit dei linfociti T).",
         "Localizzazioni secondarie: <b>occhio</b>, rene, fegato/milza, valvole, ossa."
       ],
@@ -100,10 +100,10 @@ window.REVISION[19] = {
     "5": {
       summary: [
         "IPA: <b>fattore dell’ospite + TC + micologia</b> → accertata / probabile / possibile.",
-        "<b>TC del torace</b>, non radiografia. <b>Alone precoce, falce d’aria tardiva; alone invertito → mucormicosi</b>.",
-        "<b>Galattomannano</b>: il sierico rende meglio nella neutropenia; <b>GM su BAL più sensibile</b>; la profilassi riduce la sensibilità.",
+        "TC del torace, non radiografia. <b>Alone precoce, falce d’aria tardiva; alone invertito → mucormicosi</b>.",
+        "Galattomannano: il sierico rende meglio nella neutropenia; <b>GM su BAL più sensibile</b>; la profilassi riduce la sensibilità.",
         "Il β-D-glucano è panfungino: non è un criterio per l’IPA.",
-        "Candidosi invasiva: le emocolture rilevano solo il <b>~50%</b>; <b>il β-D-glucano ha alto VPN</b> (falsi + con dialisi, albumina, IVIG, garze); T2Candida.",
+        "Candidosi invasiva: le emocolture rilevano solo il ~50%; <b>il β-D-glucano ha alto VPN</b> (falsi + con dialisi, albumina, IVIG, garze); T2Candida.",
         "Identificazione di specie + antimicogramma per ogni isolato ematico."
       ],
       visuals: [
@@ -113,9 +113,9 @@ window.REVISION[19] = {
           { h: "Accertata", p: "Istologia con danno tissutale, o coltura da sito sterile", tone: "warn" }
         ]},
         { type: "table", title: "Segni TC", head: ["Segno", "Significato"], rows: [
-          ["<b>Alone</b>", "Nodulo + vetro smerigliato; precoce, neutropenico"],
-          ["<b>Falce d’aria</b>", "Tardiva, alla ripresa dei neutrofili"],
-          ["<b>Alone invertito</b>", "Pensare alla <b>mucormicosi</b>"]
+          ["Alone", "Nodulo + vetro smerigliato; precoce, neutropenico"],
+          ["Falce d’aria", "Tardiva, alla ripresa dei neutrofili"],
+          ["Alone invertito", "Pensare alla mucormicosi"]
         ]},
         { type: "compare", title: "Biomarcatori fungini", cols: [
           { h: "Galattomannano", tone: "accent", items: ["Specifico per <i>Aspergillus</i>", "Siero: pazienti neutropenici", "BAL: più sensibile, terapia intensiva", "Meno sensibile in profilassi"] },
@@ -125,11 +125,11 @@ window.REVISION[19] = {
     },
     "6": {
       summary: [
-        "<b>IPA, prima linea: voriconazolo, isavuconazolo o posaconazolo</b>; alternativa <b>amfotericina B liposomiale</b>.",
-        "<b>TDM</b> per voriconazolo e posaconazolo; molte interazioni CYP3A4. <b>Il fluconazolo non ha attività anti-<i>Aspergillus</i></b>.",
+        "<b>IPA, prima linea: voriconazolo, isavuconazolo o posaconazolo</b>; alternativa amfotericina B liposomiale.",
+        "TDM per voriconazolo e posaconazolo; molte interazioni CYP3A4. <b>Il fluconazolo non ha attività anti-<i>Aspergillus</i></b>.",
         "Ridurre l’immunosoppressione; la ripresa dei neutrofili è il predittore più forte. Durata ≥6–12 settimane.",
-        "<b>Candidemia, prima linea: echinocandina</b>; de-escalation a <b>fluconazolo dopo 5–7 giorni</b> se stabile, sensibile, colture negative.",
-        "<b>Rimuovere il CVC</b>; drenare le raccolte. <b>14 giorni dalla prima emocoltura negativa</b>.",
+        "<b>Candidemia, prima linea: echinocandina</b>; de-escalation a fluconazolo dopo 5–7 giorni se stabile, sensibile, colture negative.",
+        "Rimuovere il CVC; drenare le raccolte. <b>14 giorni dalla prima emocoltura negativa</b>.",
         "<b>Le echinocandine non raggiungono occhio e urine</b> → fluconazolo per endoftalmite e cistite.",
         "Nessun antifungino empirico di routine in terapia intensiva."
       ],
@@ -140,7 +140,7 @@ window.REVISION[19] = {
         ]},
         { type: "table", title: "Classi di antifungini", head: ["Classe", "Farmaci", "Da ricordare"], rows: [
           ["Triazoli attivi sulle muffe", "Voriconazolo, isavuconazolo, posaconazolo", "Interazioni CYP3A4; vori: vista, fegato, cute"],
-          ["Fluconazolo", "", "Solo lieviti; <b>niente <i>Aspergillus</i></b>"],
+          ["Fluconazolo", "", "Solo lieviti; niente <i>Aspergillus</i>"],
           ["Polieni", "Amfotericina B liposomiale", "Anche Mucorales; reni, K⁺, Mg²⁺"],
           ["Echinocandine", "Caspofungin, micafungin, anidulafungin, rezafungin", "Candidemia; scarsa penetrazione in occhio/urine"]
         ]},

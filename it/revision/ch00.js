@@ -5,9 +5,9 @@ window.REVISION[0] = {
     "1": {
       summary: [
         "Ogni prescrizione risponde alle stesse domande: <b>infezione? batterica? dove? quali patogeni? quanto è grave? rischio MDR? fattori dell'ospite? controllo della fonte? quale farmaco, come, per quanto tempo?</b>",
-        "La terapia <b>empirica</b> inizia prima che il patogeno sia noto; la terapia <b>mirata</b> segue identificazione e antibiogramma; la terapia <b>definitiva</b> è lo schema più ristretto, idealmente orale.",
-        "<b>Colture prima della prima dose</b>: almeno <b>due set di emocolture</b> più campioni dalla sede. Una sola dose può sterilizzare sangue e liquor in poche ore.",
-        "Nello <b>shock settico</b> o nella <b>meningite</b>, le colture non devono <b>mai ritardare</b> l'antibiotico.",
+        "La terapia empirica inizia prima che il patogeno sia noto; la terapia mirata segue identificazione e antibiogramma; la terapia <b>definitiva</b> è lo schema più ristretto, idealmente orale.",
+        "<b>Colture prima della prima dose</b>: almeno due set di emocolture più campioni dalla sede. Una sola dose può sterilizzare sangue e liquor in poche ore.",
+        "Nello <b>shock settico</b> o nella meningite, le colture non devono mai ritardare l'antibiotico.",
         "<b>Diagnostic stewardship</b>: non eseguire colture in pazienti senza sintomi (ad es. urine di pazienti asintomatici)."
       ],
       visuals: [
@@ -30,11 +30,11 @@ window.REVISION[0] = {
     },
     "2": {
       summary: [
-        "Bersagli: <b>parete cellulare</b> (β-lattamici, glicopeptidi, fosfomicina), <b>membrana</b> (daptomicina, polimixine), <b>30S</b> (aminoglicosidi, tetracicline), <b>50S</b> (macrolidi, clindamicina, linezolid), <b>acidi nucleici</b> (fluorochinoloni, rifamicine, metronidazolo), <b>folati</b> (cotrimossazolo).",
+        "Bersagli: <b>parete cellulare</b> (β-lattamici, glicopeptidi, fosfomicina), membrana (daptomicina, polimixine), 30S (aminoglicosidi, tetracicline), 50S (macrolidi, clindamicina, linezolid), acidi nucleici (fluorochinoloni, rifamicine, metronidazolo), folati (cotrimossazolo).",
         "La distinzione battericida/batteriostatico conta soprattutto dove le difese sono deboli: <b>endocardite, meningite, neutropenia febbrile</b>.",
         "Impara i <b>buchi</b> di ogni classe: spiegano la maggior parte dei fallimenti terapeutici.",
         "La <b>resistenza intrinseca</b> (fenotipi attesi EUCAST) viene refertata come R senza eseguire il test.",
-        "EUCAST <b>\"I\" = sensibile, esposizione aumentata</b>, non \"intermedio\". Confronta ogni MIC con il <b>proprio breakpoint</b>.",
+        "EUCAST <b>\"I\" = sensibile, esposizione aumentata</b>, non \"intermedio\". Confronta ogni MIC con il proprio breakpoint.",
         "<b>AWaRe</b> dell'OMS: Access, Watch, Reserve. Obiettivo: ≥70% dell'uso dal gruppo Access entro il 2030."
       ],
       visuals: [
@@ -114,7 +114,7 @@ window.REVISION[0] = {
     },
     "4": {
       summary: [
-        "<b>La gravità decide tempi e ampiezza</b>: shock settico o sepsi probabile → terapia ad ampio spettro <b>entro 1 ora</b>; sepsi possibile senza shock → valutazione rapida, antibiotici entro 3 h se il sospetto persiste.",
+        "<b>La gravità decide tempi e ampiezza</b>: shock settico o sepsi probabile → terapia ad ampio spettro entro 1 ora; sepsi possibile senza shock → valutazione rapida, antibiotici entro 3 h se il sospetto persiste.",
         "Infezione localizzata e paziente stabile → c'è <b>tempo</b> per campionare e scegliere un farmaco a spettro ristretto.",
         "Fattori dell'ospite: età, immunodepressione, <b>antibiotici negli ultimi 90 giorni</b> (scegliere un'altra classe), funzione renale ed epatica, gravidanza, allergia, QT, interazioni, dispositivi.",
         "<b>Non ridurre mai la dose di carico</b> per l'insufficienza renale.",
@@ -145,7 +145,7 @@ window.REVISION[0] = {
     },
     "5": {
       summary: [
-        "<b>MDR</b> = non sensibile ad ≥1 farmaco in ≥3 categorie; <b>XDR</b> = a tutte tranne ≤2; <b>PDR</b> = a tutte; <b>DTR</b> = resistente a tutti i β-lattamici e fluorochinoloni di prima linea.",
+        "<b>MDR</b> = non sensibile ad ≥1 farmaco in ≥3 categorie; XDR = a tutte tranne ≤2; PDR = a tutte; DTR = resistente a tutti i β-lattamici e fluorochinoloni di prima linea.",
         "Il più forte predittore di un'infezione da MDR: <b>precedente colonizzazione o infezione da quel microrganismo</b>. Inoltre antibiotici negli ultimi 90 giorni, contatti con l'assistenza sanitaria, dispositivi, prevalenza locale.",
         "<b>Italia</b>: tra i tassi più alti in UE di <i>K. pneumoniae</i> e <i>A. baumannii</i> resistenti ai carbapenemi.",
         "Batteriemia da ESBL → <b>carbapenemico</b> (piperacillina-tazobactam non preferita).",
@@ -179,12 +179,12 @@ window.REVISION[0] = {
     },
     "6": {
       summary: [
-        "<b>PK</b>: ciò che l'organismo fa al farmaco. <b>PD</b>: ciò che il farmaco fa al batterio, in rapporto alla <b>MIC</b>.",
+        "PK: ciò che l'organismo fa al farmaco. PD: ciò che il farmaco fa al batterio, in rapporto alla <b>MIC</b>.",
         "Solo la <b>frazione libera</b> è attiva. I farmaci idrofili (β-lattamici, aminoglicosidi, glicopeptidi) restano extracellulari e sono eliminati per via renale; i farmaci lipofili entrano nelle cellule.",
-        "<b>β-lattamici: tempo-dipendenti</b> (%fT&gt;MIC) → dosi frequenti, <b>infusione prolungata</b>.",
+        "<b>β-lattamici: tempo-dipendenti</b> (%fT&gt;MIC) → dosi frequenti, infusione prolungata.",
         "<b>Aminoglicosidi, fluorochinoloni: concentrazione-dipendenti</b> (Cmax/MIC, AUC/MIC) → dose elevata una volta al giorno.",
         "<b>Vancomicina: AUC/MIC</b> 400–600 → TDM guidato dall'AUC.",
-        "Nella sepsi: <b>↑ volume di distribuzione</b> e <b>aumentata clearance renale</b> → sottodosaggio. Somministrare una dose di carico piena."
+        "Nella sepsi: ↑ volume di distribuzione e <b>aumentata clearance renale</b> → sottodosaggio. Somministrare una dose di carico piena."
       ],
       visuals: [
         { type: "pkpd" },
@@ -214,7 +214,7 @@ window.REVISION[0] = {
         "<b>E.v. → orale</b> quando il paziente migliora, è apiretico, stabile, l'intestino funziona ed esiste un farmaco attivo biodisponibile.",
         "<b>Più breve è di solito meglio</b>: ogni giorno in più aggiunge eventi avversi.",
         "Cicli lunghi servono ancora per <b>endocardite, batteriemia da <i>S. aureus</i>, infezioni osteoarticolari, infezioni protesiche, TB, brucellosi</b>, ascessi non drenati.",
-        "La <b>procalcitonina</b> aiuta a <b>sospendere</b> gli antibiotici, non a decidere di iniziarli nella sepsi sospetta.",
+        "La <b>procalcitonina</b> aiuta a sospendere gli antibiotici, non a decidere di iniziarli nella sepsi sospetta.",
         "Danni collaterali: eventi avversi in ~20% dei ricoverati in terapia antibiotica, <i>C. difficile</i>, selezione di resistenze, <i>Candida</i>."
       ],
       visuals: [

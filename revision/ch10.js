@@ -5,9 +5,9 @@ window.REVISION[10] = {
     "1": {
       summary: [
         "First question: <b>purulent or nonpurulent?</b>",
-        "<b>Nonpurulent</b> (erysipelas, cellulitis): <b>β-hemolytic streptococci</b> (A, B, C, G).",
-        "<b>Purulent</b> (abscess, furuncle, carbuncle): <b><i>S. aureus</i></b>, incl. CA-MRSA (often PVL+).",
-        "NSTI <b>type I</b>: polymicrobial (anaerobes + Enterobacterales), diabetics, perineum (Fournier). <b>Type II</b>: GAS ± <i>S. aureus</i>, healthy hosts.",
+        "Nonpurulent (erysipelas, cellulitis): <b>β-hemolytic streptococci</b> (A, B, C, G).",
+        "Purulent (abscess, furuncle, carbuncle): <b><i>S. aureus</i></b>, incl. CA-MRSA (often PVL+).",
+        "NSTI type I: polymicrobial (anaerobes + Enterobacterales), diabetics, perineum (Fournier). <b>Type II</b>: GAS ± <i>S. aureus</i>, healthy hosts.",
         "Gas gangrene: <i>C. perfringens</i> (trauma); <b><i>C. septicum</i> → think colon cancer, neutropenia</b>.",
         "Exposure clues: seawater + cirrhosis → <i>Vibrio vulnificus</i>; dog bite + asplenia → <i>Capnocytophaga</i>."
       ],
@@ -36,7 +36,7 @@ window.REVISION[10] = {
       summary: [
         "<b>ABSSSI</b> is a regulatory definition (lesion ≥75 cm²): cellulitis/erysipelas, wound infection, major abscess.",
         "Excludes diabetic foot, bites, burns, osteomyelitis, NSTI.",
-        "Severity: <b>mild</b> (no systemic signs), <b>moderate</b> (systemic signs), <b>severe</b> (hypotension, organ dysfunction, immunocompromise, deeper infection, failed I&amp;D).",
+        "Severity: mild (no systemic signs), <b>moderate</b> (systemic signs), severe (hypotension, organ dysfunction, immunocompromise, deeper infection, failed I&amp;D).",
         "Cellulitis risk factors: <b>tinea pedis / intertrigo</b>, lymphedema, venous insufficiency, obesity, previous cellulitis.",
         "CA-MRSA epidemic in the US; in Italy MRSA is mostly healthcare-associated.",
         "Recurrence is common: about <b>1 in 3 within a year</b> after ≥2 episodes."
@@ -59,7 +59,7 @@ window.REVISION[10] = {
         "<b>Depth defines the syndrome</b>: erysipelas = upper dermis + lymphatics (sharp border); cellulitis = deep dermis + fat.",
         "Abscess: walled off by fibrin → antibiotics penetrate poorly → <b>drain</b>.",
         "GAS: M protein, <b>superantigens</b> → toxic shock.",
-        "NSTI spreads along fascia, <b>thrombosis of perforators</b> → ischemic skin, bullae, <b>anesthesia</b>; deep tissue worse than skin suggests.",
+        "NSTI spreads along fascia, <b>thrombosis of perforators</b> → ischemic skin, bullae, anesthesia; deep tissue worse than skin suggests.",
         "Clostridia: α-toxin → myonecrosis, hemolysis, gas."
       ],
       visuals: [
@@ -81,7 +81,7 @@ window.REVISION[10] = {
     },
     "4": {
       summary: [
-        "<b>Erysipelas</b>: raised, sharp border, bright red, abrupt onset with high fever. <b>Cellulitis</b>: flat, poorly demarcated.",
+        "<b>Erysipelas</b>: raised, sharp border, bright red, abrupt onset with high fever. Cellulitis: flat, poorly demarcated.",
         "Look for the <b>portal of entry</b> (between the toes).",
         "Abscess: fluctuant nodule; recurrent abscesses in a household → CA-MRSA.",
         "<b>NSTI early clue: pain out of proportion</b>, tense edema beyond erythema, rapid progression, toxicity.",
@@ -97,7 +97,7 @@ window.REVISION[10] = {
           { h: "Late (obvious)", tone: "warn", items: ["Hemorrhagic bullae", "Necrosis, dusky skin", "Crepitus", "Anesthesia", "Shock, toxic shock syndrome"] }
         ]},
         { type: "table", title: "Mimics (pseudocellulitis)", head: ["Mimic", "Clue"], rows: [
-          ["Stasis dermatitis", "<b>Bilateral</b>, chronic, itchy, no fever"],
+          ["Stasis dermatitis", "Bilateral, chronic, itchy, no fever"],
           ["Deep vein thrombosis", "Whole-leg swelling; ultrasound"],
           ["Gout", "Joint-centered, very painful"],
           ["Contact dermatitis", "Itch, vesicles, geometric shape"]
@@ -106,11 +106,11 @@ window.REVISION[10] = {
     },
     "5": {
       summary: [
-        "Diagnosis is <b>clinical</b>. <b>Mark the border</b> with date and time.",
-        "<b>Culture pus</b> from abscesses. <b>Blood cultures not routine</b> in typical cellulitis.",
+        "Diagnosis is clinical. <b>Mark the border</b> with date and time.",
+        "Culture pus from abscesses. <b>Blood cultures not routine</b> in typical cellulitis.",
         "Blood cultures in: chemotherapy, neutropenia, immunodeficiency, immersion injury, animal bites, sepsis, NSTI.",
         "Ultrasound finds occult abscesses. CT/MRI for deep infection, but <b>imaging must never delay surgery</b>.",
-        "NSTI: <b>surgical exploration is the gold standard</b>. LRINEC ≥6 is suggestive; <b>a low score doesn't exclude</b>."
+        "NSTI: <b>surgical exploration is the gold standard</b>. LRINEC ≥6 is suggestive; a low score doesn't exclude."
       ],
       visuals: [
         { type: "table", title: "Which test, when", head: ["Test", "When"], rows: [
@@ -128,11 +128,11 @@ window.REVISION[10] = {
       summary: [
         "<b>Source control first</b>: drain abscesses, debride NSTI. Elevate the limb, treat tinea and edema.",
         "<b>Abscess: incision and drainage</b>; adding an anti-staphylococcal oral agent gives a modest gain.",
-        "<b>Nonpurulent: anti-streptococcal β-lactam</b> (penicillin, amoxicillin, cephalexin, flucloxacillin). <b>No routine MRSA coverage</b>.",
+        "<b>Nonpurulent: anti-streptococcal β-lactam</b> (penicillin, amoxicillin, cephalexin, flucloxacillin). No routine MRSA coverage.",
         "Cover MRSA in nonpurulent disease only with penetrating trauma, IDU, MRSA colonization, severe disease.",
         "TMP-SMX and doxycycline are weak on streptococci.",
         "<b>5–6 days</b> if improving; longer in severe disease.",
-        "<b>NSTI: urgent debridement</b> + anti-MRSA + pip-tazo/carbapenem + <b>clindamycin</b> (toxin suppression, Eagle effect)."
+        "<b>NSTI: urgent debridement</b> + anti-MRSA + pip-tazo/carbapenem + clindamycin (toxin suppression, Eagle effect)."
       ],
       visuals: [
         { type: "algo", title: "Antibiotic choice", nodes: [
@@ -181,8 +181,8 @@ window.REVISION[10] = {
     },
     "8": {
       summary: [
-        "<b>No vaccine</b> for GAS or <i>S. aureus</i>. Check <b>tetanus</b>; rabies after animal bites.",
-        "Recurrent cellulitis: treat tinea, <b>compression</b> for edema, <b>penicillin prophylaxis</b> (benefit fades after stopping).",
+        "<b>No vaccine</b> for GAS or <i>S. aureus</i>. Check tetanus; rabies after animal bites.",
+        "Recurrent cellulitis: treat tinea, compression for edema, <b>penicillin prophylaxis</b> (benefit fades after stopping).",
         "Recurrent abscesses: <b>decolonization</b> (nasal mupirocin, chlorhexidine), hygiene, household contacts."
       ],
       visuals: [

@@ -5,18 +5,13 @@ window.REVISION[4] = {
   sections: {
     "1": {
       summary: [
-        "In circa la <b>metà</b> dei pazienti ricoverati <b>non si identifica alcun patogeno</b>, anche con indagini estese.",
+        "In circa la metà dei pazienti ricoverati <b>non si identifica alcun patogeno</b>, anche con indagini estese.",
         "<b><i>S. pneumoniae</i></b> è la causa batterica più frequente.",
-        "I <b>batteri atipici</b> (<i>Mycoplasma</i>, <i>Chlamydia</i>, <i>Legionella</i>) non si vedono alla colorazione di Gram e <b>non sono coperti dai β-lattamici</b>.",
+        "I batteri atipici (<i>Mycoplasma</i>, <i>Chlamydia</i>, <i>Legionella</i>) non si vedono alla colorazione di Gram e <b>non sono coperti dai β-lattamici</b>.",
         "I <b>virus respiratori</b> si trovano in circa un quarto-un terzo dei casi e possono essere seguiti da una sovrainfezione batterica.",
-        "<i>S. aureus</i> (compreso CA-MRSA) segue tipicamente l'<b>influenza</b> e causa polmonite <b>necrotizzante/escavata</b>."
+        "<i>S. aureus</i> (compreso CA-MRSA) segue tipicamente l'influenza e causa polmonite <b>necrotizzante/escavata</b>."
       ],
       visuals: [
-        { type: "stats", items: [
-          { v: "≈ 1/2", l: "CAP ricoverate senza patogeno identificato" },
-          { v: "1/4 – 1/3", l: "casi con un virus respiratorio" },
-          { v: "N. 1", l: "<i>S. pneumoniae</i>: causa batterica più frequente" }
-        ]},
         { type: "cards", title: "Gruppi di patogeni e l'indizio che orienta verso ciascuno", items: [
           { h: "Batteri tipici", p: "<i>S. pneumoniae</i>, <i>H. influenzae</i>, <i>M. catarrhalis</i>", tag: "BPCO, fumatori" },
           { h: "Batteri atipici", p: "<i>Mycoplasma</i>, <i>Chlamydia pneumoniae</i>, <i>Legionella</i>", tag: "Nessuna copertura con β-lattamici" },
@@ -34,9 +29,9 @@ window.REVISION[4] = {
     },
     "2": {
       summary: [
-        "La CAP è acquisita <b>fuori dall'ospedale</b>. La polmonite che inizia <b>≥48 h dopo il ricovero</b> è una HAP, con più gram-negativi resistenti e MRSA.",
+        "La CAP è acquisita fuori dall'ospedale. La polmonite che inizia <b>≥48 h dopo il ricovero</b> è una HAP, con più gram-negativi resistenti e MRSA.",
         "Tra le principali cause di ricovero e di morte per infezione; incidenza e mortalità <b>aumentano con l'età</b>.",
-        "La CAP virale ha il picco in <b>inverno</b>; <i>Legionella</i> in <b>estate</b> e nei <b>focolai</b> legati all'acqua."
+        "La CAP virale ha il picco in <b>inverno</b>; <i>Legionella</i> in estate e nei focolai legati all'acqua."
       ],
       visuals: [
         { type: "timeline", title: "Dove è iniziata la polmonite decide la categoria", points: [
@@ -52,9 +47,9 @@ window.REVISION[4] = {
     },
     "3": {
       summary: [
-        "Difese: <b>riflesso della tosse</b>, <b>clearance mucociliare</b>, IgA secretorie, <b>macrofagi alveolari</b>.",
+        "Difese: riflesso della tosse, <b>clearance mucociliare</b>, IgA secretorie, macrofagi alveolari.",
         "La <b>microaspirazione</b> della flora orofaringea è la via più frequente; le altre sono l'inalazione e la diffusione ematogena.",
-        "L'essudato infiammatorio che riempie gli alveoli produce il <b>consolidamento</b> all'imaging e i <b>segni sistemici</b>.",
+        "L'essudato infiammatorio che riempie gli alveoli produce il consolidamento all'imaging e i <b>segni sistemici</b>.",
         "CAP grave = risposta dell'ospite non controllata: <b>sepsi, shock settico, ARDS</b>."
       ],
       visuals: [
@@ -79,7 +74,7 @@ window.REVISION[4] = {
       summary: [
         "Sindrome compatibile: <b>febbre, dispnea, tosse, espettorato</b>; anche dolore pleuritico, brividi, mialgie.",
         "Sopra il consolidamento: <b>crepitii, soffio bronchiale, ottusità, aumento del fremito vocale tattile, egofonia</b>.",
-        "Gli <b>anziani</b> possono presentarsi con confusione, cadute o declino funzionale, talvolta <b>senza febbre</b>.",
+        "Gli anziani possono presentarsi con confusione, cadute o declino funzionale, talvolta <b>senza febbre</b>.",
         "Le presentazioni \"tipiche\" e \"atipiche\" si <b>sovrappongono troppo</b> per predire il patogeno."
       ],
       visuals: [
@@ -96,10 +91,10 @@ window.REVISION[4] = {
     },
     "5": {
       summary: [
-        "Diagnosi = <b>opacità all'imaging del torace</b> + <b>sindrome clinica compatibile</b>. L'imaging non identifica il patogeno.",
-        "Passo successivo: <b>gravità e luogo di cura</b>. Giudizio clinico, supportato da <b>PSI (preferito)</b> o CURB-65.",
+        "Diagnosi = <b>opacità all'imaging del torace</b> + sindrome clinica compatibile. L'imaging non identifica il patogeno.",
+        "Passo successivo: <b>gravità e luogo di cura</b>. Giudizio clinico, supportato da PSI (preferito) o CURB-65.",
         "Una nuova <b>SpO₂ &lt;92% in aria ambiente</b> (senza malattia polmonare di base) depone per il ricovero.",
-        "Terapia intensiva: <b>1 criterio maggiore</b> (ventilazione meccanica o vasopressori) o <b>≥3 criteri minori</b>.",
+        "Terapia intensiva: <b>1 criterio maggiore</b> (ventilazione meccanica o vasopressori) o ≥3 criteri minori.",
         "Le indagini microbiologiche sono <b>graduate per gravità</b>: quasi nessuna per i pazienti ambulatoriali, colture e antigeni in reparto e in terapia intensiva.",
         "<b>Escavazione</b> → ricercare anche TB (isolamento per via aerea), funghi, <i>Nocardia</i>."
       ],
@@ -142,10 +137,10 @@ window.REVISION[4] = {
       summary: [
         "La terapia ambulatoriale è mirata a <b><i>S. pneumoniae</i>, <i>H. influenzae</i> e atipici</b>.",
         "<b>Comorbidità o antibiotici recenti</b> → ampliare ad alcuni gram-negativi e MSSA.",
-        "Ricoverati: <b>β-lattamico + macrolide</b> o un <b>fluorochinolone respiratorio</b>; i β-lattamici da soli non coprono gli atipici.",
-        "Aggiungere farmaci <b>anti-MRSA</b> o <b>antipseudomonas</b> solo con fattori di rischio; <b>oseltamivir</b> per l'influenza.",
-        "Almeno <b>5 giorni</b> e fino alla <b>stabilità clinica</b>; passaggio e.v. → orale quando stabile.",
-        "<b>Idrocortisone</b> in casi selezionati di CAP <b>grave</b>; non nella CAP non grave né nell'influenza."
+        "Ricoverati: β-lattamico + macrolide o un <b>fluorochinolone respiratorio</b>; i β-lattamici da soli non coprono gli atipici.",
+        "Aggiungere farmaci anti-MRSA o <b>antipseudomonas</b> solo con fattori di rischio; oseltamivir per l'influenza.",
+        "Almeno 5 giorni e fino alla <b>stabilità clinica</b>; passaggio e.v. → orale quando stabile.",
+        "<b>Idrocortisone</b> in casi selezionati di CAP grave; non nella CAP non grave né nell'influenza."
       ],
       visuals: [
         { type: "ladder", title: "Schemi empirici per contesto (da adattare alle resistenze locali)", steps: [
