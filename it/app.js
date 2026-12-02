@@ -86,6 +86,11 @@ var S = {
     if (correct >= PASS) return { label: correct + "/30", cls: "", note: "" };
     return { label: S.insufficient, cls: "fail", note: fmt(S.passMark, { n: PASS }) };
   }
+  /* Sticker bands (by correct answers): 31, 27-30, 24-26, 21-23, 18-20, <18. Images in stickers/, English for both apps. */
+  function stickerOf(correct) {
+    var bands = [[31, "lode", "30 e lode"], [27, "outstanding", "Outstanding!"], [24, "great", "Great job"], [21, "welldone", "Well done"], [18, "passed", "Passed"], [0, "tryagain", "Try again!"]];
+    for (var i = 0; i < bands.length; i++) if (correct >= bands[i][0]) return { src: "stickers/" + bands[i][1] + ".webp", alt: bands[i][2] };
+  }
   function secLabel(id) { return /^\d/.test(id) ? "§" + id : id; }
   function sectionMatches(qsec, secId) {
     return qsec.some(function (s) {
@@ -380,9 +385,10 @@ var S = {
     var weakList = Object.keys(weak).sort(function (a, b) { return weak[b] - weak[a] || a - b; });
     var list = items.filter(function (i) { return resFilter === "all" || !i.ok; });
     view.innerHTML = "";
-    view.appendChild(h('<div class="stack"><div class="grade ' + g.cls + '"><div class="g">' + g.label + "</div>" +
+    var st = stickerOf(correct);
+    view.appendChild(h('<div class="stack"><div class="grade has-sticker ' + g.cls + '"><img class="sticker" src="' + st.src + '" alt="' + st.alt + '" width="340" height="320"><div class="gtext"><div class="g">' + g.label + "</div>" +
       '<p>' + fmt(S.score, { c: correct, n: QUIZ_SIZE, m: mins }) + (g.note ? " · " + g.note : "") + "</p>" +
-      '<div class="actions" style="margin-top:16px"><button class="btn" id="again">' + S.newQuiz + "</button></div></div>" +
+      '<div class="actions" style="margin-top:16px"><button class="btn" id="again">' + S.newQuiz + "</button></div></div></div>" +
       (weakList.length ? '<div><h2 style="font-size:20px;margin-bottom:8px">' + S.toRevise + '</h2><ul class="weak">' + weakList.map(function (c) { return '<li><a href="#ch-' + c + '">' + c + " · " + chByNum[c].title + "<span>" + weak[c] + "</span></a></li>"; }).join("") + "</ul></div>" : "") +
       '<div><div class="h-row" style="margin:0 0 16px"><h2 style="font-size:20px">' + S.review + '</h2><div class="tabs"><button data-f="wrong" class="' + (resFilter === "wrong" ? "active" : "") + '">' + fmt(S.fWrong, { n: QUIZ_SIZE - correct }) + '</button><button data-f="all" class="' + (resFilter === "all" ? "active" : "") + '">' + fmt(S.fAll, { n: QUIZ_SIZE }) + "</button></div></div>" +
       '<div class="revlist">' + (list.length ? list.map(function (it) {
