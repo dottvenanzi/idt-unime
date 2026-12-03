@@ -2,6 +2,7 @@
 var S = {
   keyHistory: "itd-history", keyQuiz: "itd-quiz",
   course: "Infectious and Tropical Diseases",
+  eyebrow: "Lecture notes", affil: "University of Messina",
   homeMeta: "{c} chapters · {q} questions",
   examSim: "Exam simulation", recent: "Recent grades:", chapters: "Chapters",
   loading: "Loading…", loadFail: "Could not load the chapter.", secNotFound: "Section not found.",
@@ -235,11 +236,13 @@ var S = {
     var hist = sget("localStorage", S.keyHistory, []);
     view.innerHTML = "";
     view.appendChild(h(
-      '<section class="intro"><h1>' + S.course + "</h1>" +
-      '<p class="meta" style="margin:0">' + fmt(S.homeMeta, { c: CH.length, q: QB.length }) + "</p>" +
+      '<section class="hero"><div class="hero-box"><img class="hero-band" src="art/hero-band.svg" alt="" width="400" height="90">' +
+      '<p class="eyebrow">' + S.eyebrow + "</p><h1>" + S.course + '</h1><hr class="rule">' +
+      '<p class="byline">' + S.affil + "</p>" +
+      '<p class="meta">' + fmt(S.homeMeta, { c: CH.length, q: QB.length }) + "</p>" +
       '<div class="actions"><a class="btn" href="#quiz">' + S.examSim + "</a>" +
       (hist.length ? '<span class="history">' + S.recent + " " + hist.slice(-5).reverse().map(function (r) { return "<b>" + esc(r.grade) + "</b>"; }).join(" · ") + "</span>" : "") +
-      "</div></section>" +
+      "</div></div></section>" +
       '<div class="h-row"><h2>' + S.chapters + "</h2></div>" +
       '<ul class="chlist">' + CH.map(function (c) {
         return '<li><a href="#ch-' + c.num + '"><span class="chnum">' + c.num + '</span><span class="t">' + c.title + "</span></a></li>";
@@ -261,7 +264,7 @@ var S = {
         secs.map(function (s) { return '<button data-go="s-' + s.id + '">' + strip(s.title) + "</button>"; }).join("") +
         (d.redFlags ? '<button data-go="rf">' + S.redFlagsShort + "</button>" : "") +
         (d.open.length ? '<button data-go="oq">' + S.openQ + "</button>" : "") + "</div></nav>";
-      var html = '<header class="chhead"><span class="meta">' + S.chapter + " " + n + "</span><h1>" + d.title + "</h1></header>";
+      var html = '<header class="chhead"><span class="eyebrow">' + S.chapter + " " + n + "</span><h1>" + d.title + '</h1><hr class="rule"></header>';
       html += '<div class="stack">';
       if (d.keyPoints) html += '<section class="keypts sec" id="kp"><h2>' + S.keyPoints + "</h2>" + d.keyPoints + "</section>";
       if (d.intro && !rev) html += '<div class="prose">' + d.intro + "</div>";
@@ -389,7 +392,7 @@ var S = {
     view.appendChild(h('<div class="stack"><div class="grade has-sticker ' + g.cls + '"><img class="sticker" src="' + st.src + '" alt="' + st.alt + '" width="340" height="320"><div class="gtext"><div class="g">' + g.label + "</div>" +
       '<p>' + fmt(S.score, { c: correct, n: QUIZ_SIZE, m: mins }) + (g.note ? " · " + g.note : "") + "</p>" +
       '<div class="actions" style="margin-top:16px"><button class="btn" id="again">' + S.newQuiz + "</button></div></div></div>" +
-      (weakList.length ? '<div><h2 style="font-size:20px;margin-bottom:8px">' + S.toRevise + '</h2><ul class="weak">' + weakList.map(function (c) { return '<li><a href="#ch-' + c + '">' + c + " · " + chByNum[c].title + "<span>" + weak[c] + "</span></a></li>"; }).join("") + "</ul></div>" : "") +
+      (weakList.length ? '<div><h2 style="font-size:20px;margin-bottom:8px">' + S.toRevise + '</h2><ul class="weak">' + weakList.map(function (c) { return '<li><a href="#ch-' + c + '">' + "<i class=\"wt\">" + c + " · " + chByNum[c].title + "</i><span>" + weak[c] + "</span></a></li>"; }).join("") + "</ul></div>" : "") +
       '<div><div class="h-row" style="margin:0 0 16px"><h2 style="font-size:20px">' + S.review + '</h2><div class="tabs"><button data-f="wrong" class="' + (resFilter === "wrong" ? "active" : "") + '">' + fmt(S.fWrong, { n: QUIZ_SIZE - correct }) + '</button><button data-f="all" class="' + (resFilter === "all" ? "active" : "") + '">' + fmt(S.fAll, { n: QUIZ_SIZE }) + "</button></div></div>" +
       '<div class="revlist">' + (list.length ? list.map(function (it) {
         var q = it.q, c = chByNum[q.ch];
