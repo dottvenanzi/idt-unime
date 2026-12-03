@@ -8,7 +8,7 @@ window.REVISION[21] = {
         "Flavivirus E protein → neutralizing antibodies and <b>cross-reactivity</b>; NS1 secreted → diagnostic antigen.",
         "Dengue: <b>4 serotypes</b>; lifelong immunity only to the same one.",
         "Chikungunya <b>E1-A226V</b> mutation adapted it to <i>Ae. albopictus</i>.",
-        "<i>Aedes</i> (day biters): dengue, chikungunya, Zika, urban YF. <i>Culex</i> (night): <b>West Nile</b>, JE. Sandflies: Toscana.",
+        "<i>Aedes</i> (day biters): dengue, chikungunya, Zika, urban YF. <i>Culex</i> (night): <b>West Nile</b>, JE. Sand flies: Toscana.",
         "Humans are dead-end hosts for WNV, JEV, Toscana; <b>amplifying hosts</b> for dengue, chikungunya, Zika (a viremic traveller can start a local outbreak)."
       ],
       visuals: [
@@ -19,12 +19,12 @@ window.REVISION[21] = {
           ["Yellow fever", "<i>Aedes</i>, <i>Haemagogus</i>", "Primates", "Amplifying (urban)"],
           ["West Nile", "<i>Culex pipiens</i>", "Birds", "Dead-end"],
           ["Japanese encephalitis", "<i>Culex</i> (rice fields)", "Pigs, wading birds", "Dead-end"],
-          ["Toscana", "Sandflies", "Unclear", "Dead-end"],
+          ["Toscana", "Sand flies", "Unclear", "Dead-end"],
           ["Oropouche", "Biting midges", "Sloths, primates", "Amplifying"]
         ]},
         { type: "compare", title: "When they bite", cols: [
           { h: "Day", tone: "accent", items: ["<i>Aedes</i> (tiger mosquito)", "Peaks after dawn, before dusk", "Breeds in small containers"] },
-          { h: "Dusk and night", items: ["<i>Culex</i>", "Sandflies (pass through ordinary nets)"] }
+          { h: "Dusk and night", items: ["<i>Culex</i>", "Sand flies (pass through ordinary nets)"] }
         ]}
       ]
     },
@@ -160,7 +160,7 @@ window.REVISION[21] = {
     },
     "8": {
       summary: [
-        "Bite prevention: <b>DEET</b>, icaridin, IR3535; long clothes; permethrin; screens. <i>Aedes</i> by day; <i>Culex</i>, sandflies at night.",
+        "Bite prevention: <b>DEET</b>, icaridin, IR3535; long clothes; permethrin; screens. <i>Aedes</i> by day; <i>Culex</i>, sand flies at night.",
         "Vector control: <b>empty standing water</b>, larvicides; <i>Wolbachia</i> reduces dengue.",
         "Vaccines: yellow fever (live, one dose for life), JE (inactivated, 2 doses), <b>dengue TAK-003</b> (live, from age 4), chikungunya (VLP Vimkunya; live Ixchiq restricted).",
         "<b>Dengvaxia only for seropositive</b> people.",

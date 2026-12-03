@@ -98,15 +98,15 @@ window.REVISION[12] = {
       summary: [
         "Three rules: combination, <b>intracellular activity</b>, long duration.",
         "<b>Never monotherapy, never &lt;6 weeks</b>: relapses.",
-        "Uncomplicated: <b>doxycycline + aminoglycoside</b> (fewer relapses) or doxycycline + rifampin; 6 weeks.",
-        "Spondylitis: doxy + rifampin + aminoglycoside, ≥12 weeks. Neurobrucellosis: ceftriaxone + rifampin + doxy. Endocarditis: + aminoglycoside first month; <b>surgical consult for all</b>."
+        "Uncomplicated: <b>doxycycline + aminoglycoside</b> (fewer relapses) or doxycycline + rifampicin; 6 weeks.",
+        "Spondylitis: doxy + rifampicin + aminoglycoside, ≥12 weeks. Neurobrucellosis: ceftriaxone + rifampicin + doxy. Endocarditis: + aminoglycoside first month; <b>surgical consult for all</b>."
       ],
       visuals: [
         { type: "table", title: "Regimens", head: ["Form", "Regimen", "Duration"], rows: [
-          ["Uncomplicated", "Doxycycline + aminoglycoside (or + rifampin)", "6 weeks"],
-          ["Spondylitis", "Doxycycline + rifampin + aminoglycoside", "≥12 weeks"],
-          ["Neurobrucellosis", "Ceftriaxone + rifampin + doxycycline", "≥12 weeks (often 4–6 months)"],
-          ["Endocarditis", "Aminoglycoside (1st month) + rifampin + doxycycline + surgery", "≥12 weeks (often 4–6 months)"]
+          ["Uncomplicated", "Doxycycline + aminoglycoside (or + rifampicin)", "6 weeks"],
+          ["Spondylitis", "Doxycycline + rifampicin + aminoglycoside", "≥12 weeks"],
+          ["Neurobrucellosis", "Ceftriaxone + rifampicin + doxycycline", "≥12 weeks (often 4–6 months)"],
+          ["Endocarditis", "Aminoglycoside (1st month) + rifampicin + doxycycline + surgery", "≥12 weeks (often 4–6 months)"]
         ]},
         { type: "ranges", title: "Minimum duration (weeks)", max: 26, unit: " wk", ticks: [0, 6, 12, 26], rows: [
           { label: "Uncomplicated", from: 6, to: 6, tone: "good", txt: "6 wk" },
@@ -134,7 +134,7 @@ window.REVISION[12] = {
         "<b>No human vaccine</b>.",
         "<b>Pasteurize or boil milk</b>; occupational precautions; control disease in animals.",
         "Patients: no unprotected sex, no breastfeeding until treatment ends.",
-        "Lab exposure: PEP with <b>doxycycline + rifampin for 3 weeks</b> and serologic monitoring."
+        "Lab exposure: PEP with <b>doxycycline + rifampicin for 3 weeks</b> and serologic monitoring."
       ],
       visuals: [
         { type: "compare", title: "Prevention", cols: [

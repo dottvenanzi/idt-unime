@@ -8,11 +8,11 @@ window.REVISION[7] = {
         "Aerobic, non-motile bacillus; <b>mycolic acids</b> → acid-fast (Ziehl-Neelsen, auramine).",
         "<b>Very slow growth</b> (doubling 15–20 h): liquid culture 1–3 weeks, solid 3–8 weeks.",
         "Obligate human pathogen. <b>AFB on smear may be NTM</b>: confirm with culture or NAAT.",
-        "<b>MDR</b> = isoniazid + rifampin resistant; pre-XDR + fluoroquinolone; XDR + bedaquiline or linezolid."
+        "<b>MDR</b> = isoniazid + rifampicin resistant; pre-XDR + fluoroquinolone; XDR + bedaquiline or linezolid."
       ],
       visuals: [
         { type: "ladder", title: "Resistance levels", steps: [
-          { h: "MDR-TB", p: "Isoniazid + rifampin" },
+          { h: "MDR-TB", p: "Isoniazid + rifampicin" },
           { h: "Pre-XDR", p: "MDR + fluoroquinolone" },
           { h: "XDR", p: "Pre-XDR + bedaquiline or linezolid", tone: "warn" }
         ]},
@@ -80,7 +80,7 @@ window.REVISION[7] = {
       summary: [
         "Suspect: <b>cough &gt;2–3 weeks + fever, night sweats, weight loss + epidemiologic risk</b>.",
         "Chest X-ray first, then <b>3 sputum samples ≥8 h apart</b> (one early morning) for smear, culture, NAAT. Bronchoscopy/BAL if needed.",
-        "Definitive: culture. A positive NAAT in an untreated at-risk patient is sufficient. Xpert MTB/RIF also detects <b>rifampin resistance</b>.",
+        "Definitive: culture. A positive NAAT in an untreated at-risk patient is sufficient. Xpert MTB/RIF also detects <b>rifampicin resistance</b>.",
         "Smear needs ~10,000 bacilli/mL; cannot tell <i>M. tuberculosis</i> from NTM.",
         "<b>IGRA/TST can neither confirm nor exclude active TB</b>.",
         "TB infection: test only people at risk who would benefit; IGRA preferred after BCG. <b>Always exclude TB disease before preventive treatment</b>."
@@ -96,7 +96,7 @@ window.REVISION[7] = {
         ]},
         { type: "table", title: "Three tests", head: ["Test", "Strength", "Limit"], rows: [
           ["AFB smear", "Fast; positive = most infectious", "~10,000 bacilli/mL needed; cannot exclude NTM"],
-          ["NAAT", "Fast identification; rifampin resistance", "Detects dead bacilli: not for follow-up"],
+          ["NAAT", "Fast identification; rifampicin resistance", "Detects dead bacilli: not for follow-up"],
           ["Culture", "Definitive; species; susceptibility", "Weeks"]
         ]},
         { type: "compare", title: "IGRA vs TST", cols: [
@@ -108,23 +108,23 @@ window.REVISION[7] = {
     },
     "6": {
       summary: [
-        "<b>2 months HRZE</b> (isoniazid, rifampin, pyrazinamide, ethambutol) then ≥4 months HR.",
+        "<b>2 months HRZE</b> (isoniazid, rifampicin, pyrazinamide, ethambutol) then ≥4 months HR.",
         "4-month <b>rifapentine-moxifloxacin</b> regimen for selected patients.",
         "<b>DOT</b> and case management to ensure adherence and prevent resistance.",
         "<b>Multiple drugs</b> because a big population (cavity) always contains resistant mutants.",
         "Hepatotoxicity: H, R, Z (Z worst) → stop, then reintroduce stepwise.",
-        "HIV: start ART during TB treatment (2–8 weeks); watch IRIS and rifampin interactions. DR-TB: bedaquiline, pretomanid, linezolid, moxifloxacin."
+        "HIV: start ART during TB treatment (2–8 weeks); watch IRIS and rifampicin interactions. DR-TB: bedaquiline, pretomanid, linezolid, moxifloxacin."
       ],
       visuals: [
         { type: "ranges", title: "Standard regimen (months, to scale)", max: 6, unit: " mo", ticks: [0, 2, 4, 6], rows: [
           { label: "Isoniazid", from: 0, to: 6 },
-          { label: "Rifampin", from: 0, to: 6 },
+          { label: "Rifampicin", from: 0, to: 6 },
           { label: "Pyrazinamide", from: 0, to: 2, tone: "warn" },
           { label: "Ethambutol", from: 0, to: 2, tone: "warn" }
         ], caption: "Intensive phase 2 months (HRZE), continuation ≥4 months (HR). Extend to 9 months in total if cavitary and culture still positive at 2 months." },
         { type: "table", title: "Side effects to know", head: ["Drug", "Watch for"], rows: [
           ["Isoniazid", "Hepatitis; peripheral neuropathy → pyridoxine"],
-          ["Rifampin", "Hepatitis; orange body fluids; enzyme inducer (pill, anticoagulants, ART)"],
+          ["Rifampicin", "Hepatitis; orange body fluids; enzyme inducer (pill, anticoagulants, ART)"],
           ["Pyrazinamide", "Most hepatotoxic; hyperuricemia, gout"],
           ["Ethambutol", "Optic neuritis: acuity, red-green vision"]
         ]}
@@ -160,8 +160,8 @@ window.REVISION[7] = {
         ]},
         { type: "table", title: "Preventive treatment of TB infection", head: ["Regimen", "What"], rows: [
           ["3HP", "Isoniazid + rifapentine weekly, 3 months"],
-          ["4R", "Rifampin daily, 4 months"],
-          ["3HR", "Isoniazid + rifampin daily, 3 months"],
+          ["4R", "Rifampicin daily, 4 months"],
+          ["3HR", "Isoniazid + rifampicin daily, 3 months"],
           ["6–9H", "Isoniazid alone (alternative)"]
         ]}
       ]
