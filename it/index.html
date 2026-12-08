@@ -298,10 +298,10 @@ tbody th { font-weight: 600; }
 .grade.lode .g { color: var(--good); }
 .grade p { margin: 4px 0 0; color: var(--muted); }
 .grade.has-sticker { grid-template-columns: minmax(0, 240px) 1fr; align-items: center; gap: 8px 28px; }
-.grade .sticker { width: 100%; max-width: 240px; height: auto; filter: drop-shadow(0 6px 14px rgba(15, 25, 50, .22)); animation: sticker-pop .6s cubic-bezier(.2, 1.4, .4, 1) both; }
-@keyframes sticker-pop { from { transform: scale(.4) rotate(-12deg); opacity: 0; } to { transform: scale(1) rotate(-3deg); opacity: 1; } }
+.grade .sticker { width: 100%; max-width: 240px; height: auto; transform: rotate(-3deg); filter: sepia(.35) saturate(.6) contrast(.96); animation: sticker-in .3s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes sticker-in { from { opacity: 0; transform: translateY(8px) rotate(-3deg); } to { opacity: 1; transform: rotate(-3deg); } }
 @media (max-width: 560px) { .grade.has-sticker { grid-template-columns: 1fr; justify-items: center; text-align: center; } .grade.has-sticker .actions { justify-content: center; } .grade .sticker { max-width: 220px; } }
-@media (prefers-reduced-motion: reduce) { .grade .sticker { animation: none; transform: rotate(-3deg); } }
+@media (prefers-reduced-motion: reduce) { .grade .sticker { animation: none; } }
 .tabs { display: flex; gap: 20px; }
 .tabs button { border: 0; border-bottom: 2px solid transparent; background: none; padding: 4px 0; font-weight: 600; font-size: 15px; cursor: pointer; color: var(--muted); }
 .tabs button.active { color: var(--ink); border-bottom-color: var(--accent); }

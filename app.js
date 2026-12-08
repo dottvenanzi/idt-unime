@@ -89,7 +89,7 @@ var S = {
   }
   /* Sticker bands (by correct answers): 31, 27-30, 24-26, 21-23, 18-20, <18. Images in stickers/, English for both apps. */
   function stickerOf(correct) {
-    var bands = [[31, "lode", "30 e lode"], [27, "outstanding", "Outstanding!"], [24, "great", "Great job"], [21, "welldone", "Well done"], [18, "passed", "Passed"], [0, "tryagain", "Try again!"]];
+    var bands = [[31, "lode", "30 e lode"], [27, "outstanding", "Outstanding"], [24, "great", "Great job"], [21, "welldone", "Well done"], [18, "passed", "Passed"], [0, "tryagain", "Try again"]];
     for (var i = 0; i < bands.length; i++) if (correct >= bands[i][0]) return { src: "stickers/" + bands[i][1] + ".webp", alt: bands[i][2] };
   }
   function secLabel(id) { return /^\d/.test(id) ? "§" + id : id; }
